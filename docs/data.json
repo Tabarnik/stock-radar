@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03T13:51:36.149896+00:00",
+ "generated_at": "2026-12-03T14:46:34.952866+00:00",
  "watch": [
   {
    "sym": "NVDA",
    "name": "NVIDIA",
-   "price": 151.72000122070312,
-   "pct": 0.8642475872245297,
-   "mentions": 1099,
-   "mentions_prev": 814,
+   "price": 147.89999389648438,
+   "pct": -1.3352141929971506,
+   "mentions": 1090,
+   "mentions_prev": 786,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -17,25 +17,25 @@
    "analyst_target": 239.10759,
    "earnings": null,
    "headlines": [
-    "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
     "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
-    "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress"
+    "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears",
+    "Nvidia stock falls ahead of Jensen Huang's testimony before Congress"
    ],
    "band": [
-    149.06175231933594,
+    147.86500549316406,
     156.4199981689453
    ],
    "spark": [
-    149.06175231933594,
     150.24986267089844,
     152.30657958984375,
     156.4199981689453,
-    151.72000122070312
+    151.72000122070312,
+    147.86500549316406
    ],
    "stats": [
     [
      "Market cap",
-     "$3.7T"
+     "$3.6T"
     ],
     [
      "Float",
@@ -51,17 +51,17 @@
     ],
     [
      "Vol today",
-     "201.6M"
+     "42.5M"
     ],
     [
      "52w range",
      "$124.50 \u2013 $243.37"
     ]
    ],
-   "reason": "1,099 mentions, up from 814 yesterday. Price is +0.9% \u2014 the attention has moved further than the price; analyst consensus is buy with a $239.11 mean target (+58%); the scan flagged squeeze/penny sub.",
+   "reason": "1,090 mentions, up from 786 yesterday. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $239.11 mean target (+62%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "negative",
-    "score": -0.3
+    "score": -0.2
    },
    "read": [
     "negative buzz",
@@ -132,7 +132,179 @@
      162.59,
      125.33,
      150.25,
-     151.72
+     147.98
+    ],
+    "dates": [
+     "2025-12-01",
+     "2025-12-08",
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30"
+    ]
+   },
+   "tag": "1x Reddit mentions",
+   "source": "reddit"
+  },
+  {
+   "sym": "QQQ",
+   "name": "Invesco QQQ ETF",
+   "price": 666.02001953125,
+   "pct": 0.7336729435143007,
+   "mentions": 291,
+   "mentions_prev": 251,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [
+    "squeeze/penny sub"
+   ],
+   "analyst_rec": null,
+   "analyst_target": null,
+   "earnings": null,
+   "headlines": [
+    "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
+    "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+    "Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have."
+   ],
+   "band": [
+    650.989990234375,
+    670.010009765625
+   ],
+   "spark": [
+    650.989990234375,
+    658.1500244140625,
+    670.010009765625,
+    666.260009765625,
+    666.010009765625
+   ],
+   "stats": [
+    [
+     "Avg vol",
+     "44.9M"
+    ],
+    [
+     "Vol today",
+     "5.7M"
+    ],
+    [
+     "52w range",
+     "$555.60 \u2013 $762.86"
+    ]
+   ],
+   "reason": "291 mentions, up from 251 yesterday. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "tone": {
+    "label": "mixed",
+    "score": -0.1
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": null,
+   "chart": {
+    "period": "1y",
+    "closes": [
+     622.55,
+     610.75,
+     614.16,
+     621.77,
+     611.04,
+     624.52,
+     619.15,
+     620.61,
+     619.76,
+     607.58,
+     599.88,
+     606.74,
+     605.23,
+     597.71,
+     591.7,
+     580.08,
+     561.38,
+     583.73,
+     609.76,
+     647.46,
+     662.46,
+     672.71,
+     709.71,
+     707.41,
+     716.01,
+     736.73,
+     703.55,
+     719.8,
+     739.04,
+     705.78,
+     711.86,
+     724.75,
+     694.61,
+     683.52,
+     687.27,
+     722.28,
+     730.31,
+     712.7,
+     715.68,
+     718.21,
+     714.14,
+     720.7,
+     744.5,
+     749.58,
+     751.27,
+     709.8,
+     704.4,
+     690.49,
+     656.1,
+     679.89,
+     608.45,
+     650.99,
+     666.09
     ],
     "dates": [
      "2025-12-01",
@@ -196,10 +368,10 @@
   {
    "sym": "MU",
    "name": "Micron Technology",
-   "price": 719.510009765625,
-   "pct": 0.42009906010118636,
-   "mentions": 282,
-   "mentions_prev": 210,
+   "price": 737.5599975585938,
+   "pct": 4.057547051502067,
+   "mentions": 274,
+   "mentions_prev": 208,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -209,25 +381,25 @@
    "analyst_target": 1499.6888,
    "earnings": null,
    "headlines": [
-    "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
-    "Is the Memory Chip Boom Over? NAND Prices Just Cracked",
-    "Micron upgraded at Goldman Sachs on \u2019favorable\u2019 risk-reward after pullback"
+    "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+    "Nvidia stock falls ahead of Jensen Huang's testimony before Congress",
+    "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy."
    ],
    "band": [
-    601.25,
-    731.5800170898438
+    646.9500122070312,
+    737.760009765625
    ],
    "spark": [
-    601.25,
     646.9500122070312,
     690.4600219726562,
     731.5800170898438,
-    719.510009765625
+    719.510009765625,
+    737.760009765625
    ],
    "stats": [
     [
      "Market cap",
-     "$816.6B"
+     "$839.3B"
     ],
     [
      "Float",
@@ -243,22 +415,22 @@
     ],
     [
      "Vol today",
-     "32.4M"
+     "6.5M"
     ],
     [
      "52w range",
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "282 mentions, up from 210 yesterday. Price is +0.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,499.69 mean target (+108%); the scan flagged squeeze/penny sub.",
+   "reason": "274 mentions, up from 208 yesterday. Price is +4.1% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,499.69 mean target (+103%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": 0.0
+    "label": "positive",
+    "score": 0.21
    },
    "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
+    "moving with attention",
+    "good",
+    "Up on the day with attention still building."
    ],
    "er": {
     "date": "Dec 17",
@@ -326,7 +498,7 @@
      778.31,
      594.51,
      646.95,
-     719.51
+     739.28
     ],
     "dates": [
      "2025-12-01",
@@ -390,36 +562,36 @@
   {
    "sym": "MSTR",
    "name": "MicroStrategy",
-   "price": 83.97000122070312,
-   "pct": 1.0469328768990742,
-   "mentions": 196,
+   "price": 70.45999908447266,
+   "pct": -14.438373910780012,
+   "mentions": 214,
    "mentions_prev": 46,
    "mom": "\u2191",
-   "label": "chatter rising",
+   "label": "\ud83d\udd3b already dumped today (crowd still piling in)",
    "flags": [],
    "analyst_rec": "STRONG_BUY",
    "analyst_target": 222.375,
    "earnings": null,
    "headlines": [
-    "Sandisk, Strategy Suffer Brutal November Stock Selloff",
-    "Bitcoin selloff spurs haven demand as Nvidia testimony adds pressure",
-    "Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears"
+    "Bitcoin hits two-year lows as quantum computing fears mount",
+    "Bitcoin Slumps 11%. Crypto\u2019s Existential Threat Could Come Faster Than Anyone Imagined.",
+    "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears"
    ],
    "band": [
-    79.55000305175781,
+    70.45999908447266,
     85.38999938964844
    ],
    "spark": [
-    79.95999908447266,
     81.62000274658203,
     79.55000305175781,
     85.38999938964844,
-    83.97000122070312
+    83.97000122070312,
+    70.49500274658203
    ],
    "stats": [
     [
      "Market cap",
-     "$35.7B"
+     "$30.1B"
     ],
     [
      "Float",
@@ -435,22 +607,22 @@
     ],
     [
      "Vol today",
-     "13.2M"
+     "28.2M"
     ],
     [
      "52w range",
-     "$70.37 \u2013 $198.40"
+     "$70.20 \u2013 $198.40"
     ]
    ],
-   "reason": "196 mentions today, 4x yesterday's 46. Price is +1.0% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $222.38 mean target (+165%).",
+   "reason": "214 mentions today, 5x yesterday's 46. Down 14% today while chatter keeps climbing; analyst consensus is strong buy with a $222.38 mean target (+216%).",
    "tone": {
     "label": "negative",
-    "score": -0.46
+    "score": -0.56
    },
    "read": [
-    "negative buzz",
+    "falling knife",
     "bad",
-    "Attention is rising but the coverage around it is negative."
+    "Price is dropping while chatter climbs \u2014 the crowd is arriving into a decline."
    ],
    "er": {
     "eps_estimate": -0.94,
@@ -516,7 +688,7 @@
      111.62,
      77.8,
      81.62,
-     83.97
+     70.64
     ],
     "dates": [
      "2025-12-01",
@@ -574,204 +746,14 @@
      "2026-11-30"
     ]
    },
-   "tag": "4x Reddit mentions",
-   "source": "reddit"
-  },
-  {
-   "sym": "CRM",
-   "name": "Salesforce",
-   "price": 192.3699951171875,
-   "pct": 11.979739866806863,
-   "mentions": 165,
-   "mentions_prev": 2,
-   "mom": "\u2191",
-   "label": "\ud83d\udcc8 running today + chatter rising",
-   "flags": [],
-   "analyst_rec": "BUY",
-   "analyst_target": 281.8352,
-   "earnings": null,
-   "headlines": [
-    "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
-    "Salesforce announces OpenAI partnership, stock sinks on guidance",
-    "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
-   ],
-   "band": [
-    192.3699951171875,
-    198.2100067138672
-   ],
-   "spark": [
-    197.2100067138672,
-    198.2100067138672,
-    193.55999755859375,
-    194.49000549316406,
-    192.3699951171875
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$158.3B"
-    ],
-    [
-     "Float",
-     "797.6M"
-    ],
-    [
-     "Short interest",
-     "3.1%"
-    ],
-    [
-     "Avg vol",
-     "8.9M"
-    ],
-    [
-     "Vol today",
-     "14.5M"
-    ],
-    [
-     "52w range",
-     "$146.32 \u2013 $269.11"
-    ]
-   ],
-   "reason": "165 mentions today, 82x yesterday's 2. Already up 12% today \u2014 the crowd is arriving after the move; analyst consensus is buy with a $281.84 mean target (+47%).",
-   "tone": {
-    "label": "mixed",
-    "score": 0.11
-   },
-   "read": [
-    "chasing",
-    "warn",
-    "Already run hard today and the crowd is still piling in \u2014 late-arrival risk."
-   ],
-   "er": {
-    "eps_estimate": 3.56,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 37.4,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     258.38,
-     260.02,
-     258.14,
-     264.27,
-     251.89,
-     258.17,
-     225.56,
-     226.5,
-     210.84,
-     190.05,
-     188.43,
-     183.9,
-     193.46,
-     200.73,
-     191.52,
-     194.05,
-     178.09,
-     185.91,
-     164.25,
-     181.35,
-     177.39,
-     183.02,
-     181.03,
-     172.76,
-     179.29,
-     190.27,
-     184.86,
-     165.6,
-     151.51,
-     158.09,
-     165.82,
-     163.03,
-     170.47,
-     163.37,
-     183.7,
-     192.4,
-     195.87,
-     208.8,
-     255.55,
-     258.77,
-     247.28,
-     237.92,
-     234.02,
-     234.69,
-     229.13,
-     240.7,
-     248.57,
-     229.17,
-     213.65,
-     217.84,
-     180.62,
-     198.21,
-     192.37
-    ],
-    "dates": [
-     "2025-12-01",
-     "2025-12-08",
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30"
-    ]
-   },
-   "tag": "82x Reddit mentions",
+   "tag": "5x Reddit mentions",
    "source": "reddit"
   },
   {
    "sym": "ANT",
    "name": "Anthropic, PBC",
-   "price": 111.78,
-   "pct": 0.920907,
+   "price": 119.53,
+   "pct": 6.933262,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -783,23 +765,23 @@
    "headlines": [
     "Why Jeff Bezos gave his AI away for free",
     "Anthropic stock eyes an all-time high",
-    "Jensen Huang returns to offense ahead of his Senate testimony"
+    "Tech Threats Test Wall Street's Gusto"
    ],
    "band": [
-    82.79000091552734,
-    111.78
+    91.87999725341797,
+    119.53
    ],
    "spark": [
-    82.79000091552734,
     91.87999725341797,
     106.44999694824219,
     110.76000213623047,
-    111.77999877929688
+    111.77999877929688,
+    119.52999877929688
    ],
    "stats": [
     [
      "Market cap",
-     "$1.5T"
+     "$1.6T"
     ],
     [
      "Float",
@@ -811,17 +793,17 @@
     ],
     [
      "Vol today",
-     "130.2M"
+     "38.3M"
     ],
     [
      "52w range",
-     "$73.85 \u2013 $115.10"
+     "$73.85 \u2013 $119.98"
     ]
    ],
-   "reason": "Price is +0.9% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $131.09 mean target (+17%).",
+   "reason": "Price is +6.9% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $131.09 mean target (+10%).",
    "tone": {
     "label": "mixed",
-    "score": 0.09
+    "score": 0.03
    },
    "read": [
     "quiet",
@@ -836,200 +818,10 @@
    "source": "yahoo"
   },
   {
-   "sym": "RKT",
-   "name": "Rocket Companies, Inc.",
-   "price": 15.58,
-   "pct": 3.38421,
-   "mentions": null,
-   "mentions_prev": null,
-   "mom": null,
-   "label": "",
-   "flags": [],
-   "analyst_rec": "BUY",
-   "analyst_target": 14.65,
-   "earnings": null,
-   "headlines": [
-    "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners",
-    "Stock Market Today: Dow Jumps 300 Points As Nvidia Slides; Salesforce Slumps On Weak Outlook (Live Coverage)",
-    "RKT Stock Eyes Third Straight Week Of Gains On Upcoming S&P 500 Inclusion"
-   ],
-   "band": [
-    14.609999656677246,
-    15.58
-   ],
-   "spark": [
-    15.300000190734863,
-    15.0600004196167,
-    14.609999656677246,
-    15.069999694824219,
-    15.579999923706055
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$44.2B"
-    ],
-    [
-     "Float",
-     "719.8M"
-    ],
-    [
-     "Short interest",
-     "8.9%"
-    ],
-    [
-     "Avg vol",
-     "38.8M"
-    ],
-    [
-     "Vol today",
-     "117.9M"
-    ],
-    [
-     "52w range",
-     "$10.18 \u2013 $24.36"
-    ]
-   ],
-   "reason": "Price is +3.4% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $14.65 mean target (-6%).",
-   "tone": {
-    "label": "mixed",
-    "score": 0.12
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 0.1,
-    "beat_record": "beat 3 of last 4",
-    "avg_surprise": 15.5,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     19.03,
-     18.71,
-     19.08,
-     19.41,
-     19.88,
-     23.29,
-     23.24,
-     21.07,
-     17.93,
-     18.88,
-     18.68,
-     17.98,
-     18.19,
-     14.95,
-     14.14,
-     13.65,
-     13.67,
-     14.96,
-     14.85,
-     16.63,
-     15.6,
-     14.64,
-     15.69,
-     13.35,
-     13.79,
-     14.51,
-     12.65,
-     13.07,
-     14.42,
-     15.0,
-     15.77,
-     14.39,
-     14.54,
-     13.05,
-     12.9,
-     13.72,
-     14.76,
-     13.93,
-     13.77,
-     14.06,
-     13.18,
-     12.29,
-     12.17,
-     11.7,
-     11.48,
-     10.78,
-     11.73,
-     12.8,
-     15.06,
-     13.71,
-     13.75,
-     15.06,
-     15.58
-    ],
-    "dates": [
-     "2025-12-01",
-     "2025-12-08",
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30"
-    ]
-   },
-   "tag": "Yahoo most-active",
-   "source": "yahoo"
-  },
-  {
    "sym": "SNDK",
    "name": "Sandisk Corporation",
-   "price": 90.07,
-   "pct": -4.04815,
+   "price": 95.4148,
+   "pct": 5.93503,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -1039,21 +831,25 @@
    "analyst_target": 238.91667,
    "earnings": null,
    "headlines": [
-    "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
-    "Sandisk, Strategy Suffer Brutal November Stock Selloff",
-    "Is the Memory Chip Boom Over? NAND Prices Just Cracked"
+    "Nvidia stock falls ahead of Jensen Huang's testimony before Congress",
+    "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy.",
+    "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip."
    ],
    "band": [
-    90.06999969482422,
-    90.07
+    85.36000061035156,
+    95.41480255126953
    ],
    "spark": [
-    90.06999969482422
+    85.36000061035156,
+    89.83000183105469,
+    93.87000274658203,
+    90.06999969482422,
+    95.41480255126953
    ],
    "stats": [
     [
      "Market cap",
-     "$102.5B"
+     "$108.7B"
     ],
     [
      "Float",
@@ -1069,17 +865,17 @@
     ],
     [
      "Vol today",
-     "117.1M"
+     "28.1M"
     ],
     [
      "52w range",
      "$23.71 \u2013 $294.30"
     ]
    ],
-   "reason": "Price is -4.0% \u2014 the attention has moved further than the price. Analyst consensus is strong buy with a $238.92 mean target (+165%).",
+   "reason": "Price is +5.9% \u2014 the attention has moved further than the price. Analyst consensus is strong buy with a $238.92 mean target (+150%).",
    "tone": {
-    "label": "negative",
-    "score": -0.27
+    "label": "mixed",
+    "score": 0.15
    },
    "read": [
     "quiet",
@@ -1148,8 +944,9 @@
      143.86,
      104.38,
      110.63,
-     94.39,
-     90.07
+     79.24,
+     85.36,
+     95.45
     ],
     "dates": [
      "2025-12-01",
@@ -1203,6 +1000,7 @@
      "2026-11-02",
      "2026-11-09",
      "2026-11-16",
+     "2026-11-23",
      "2026-11-30"
     ]
    },
@@ -1210,74 +1008,264 @@
    "source": "yahoo"
   },
   {
-   "sym": "F",
-   "name": "Ford Motor Company",
-   "price": 11.47,
-   "pct": -6.89935,
+   "sym": "RGTI",
+   "name": "Rigetti Computing, Inc.",
+   "price": 10.8477,
+   "pct": 4.7075334,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
    "label": "",
    "flags": [],
    "analyst_rec": "BUY",
-   "analyst_target": 14.96368,
+   "analyst_target": 18.99077,
    "earnings": null,
    "headlines": [
-    "Chinese Car Ban Vote Nears. Buy Ford Or GM?",
-    "Ford's Recall Woes Deepen: Should Investors Be Concerned?",
-    "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners"
+    "Quantum stocks surge as encryption risk fears grip crypto market",
+    "Encryption Panic Proves Quantum Is No Longer Theory\u2014and Lights a Fire Under the Stocks",
+    "IonQ Expands Superion 256's Commercial Reach With Global Deals"
    ],
    "band": [
-    11.47,
-    12.329999923706055
+    8.529999732971191,
+    10.8477
    ],
    "spark": [
-    12.170000076293945,
-    12.329999923706055,
-    12.3100004196167,
-    12.319999694824219,
-    11.470000267028809
+    8.529999732971191,
+    8.90999984741211,
+    9.920000076293945,
+    10.359999656677246,
+    10.84000015258789
    ],
    "stats": [
     [
      "Market cap",
-     "$45.8B"
+     "$3.7B"
     ],
     [
      "Float",
-     "3.9B"
+     "337.0M"
     ],
     [
      "Short interest",
-     "0.0%"
+     "20.2%"
     ],
     [
      "Avg vol",
-     "46.2M"
+     "16.8M"
     ],
     [
      "Vol today",
-     "88.1M"
+     "13.3M"
     ],
     [
      "52w range",
-     "$11.05 \u2013 $17.78"
+     "$6.87 \u2013 $30.20"
     ]
    ],
-   "reason": "Price is -6.9% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $14.96 mean target (+30%).",
+   "reason": "Price is +4.7% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $18.99 mean target (+75%).",
    "tone": {
     "label": "negative",
-    "score": -0.23
+    "score": -0.42
    },
    "read": [
-    "fading",
+    "quiet",
     "muted",
-    "Down on the day and the chatter is cooling with it."
+    "No strong pattern between price and attention today."
    ],
    "er": {
-    "eps_estimate": 0.35,
-    "beat_record": "beat 3 of last 4",
-    "avg_surprise": 0.7,
+    "eps_estimate": -0.06,
+    "beat_record": "beat 2 of last 4",
+    "avg_surprise": -2.5,
+    "expect": [
+     "mixed",
+     "Mixed record against estimates"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     28.11,
+     25.84,
+     23.76,
+     22.38,
+     23.6,
+     24.72,
+     25.62,
+     23.45,
+     18.17,
+     17.71,
+     16.09,
+     15.92,
+     17.42,
+     17.01,
+     16.17,
+     14.88,
+     13.32,
+     14.19,
+     14.68,
+     19.81,
+     16.61,
+     17.5,
+     18.94,
+     17.85,
+     26.42,
+     25.54,
+     20.68,
+     20.98,
+     21.36,
+     18.36,
+     17.94,
+     16.54,
+     14.11,
+     14.15,
+     14.95,
+     17.94,
+     18.82,
+     17.91,
+     15.59,
+     15.2,
+     15.27,
+     15.76,
+     16.66,
+     15.25,
+     14.03,
+     11.8,
+     11.52,
+     11.25,
+     11.75,
+     9.62,
+     7.16,
+     8.53,
+     10.84
+    ],
+    "dates": [
+     "2025-12-01",
+     "2025-12-08",
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30"
+    ]
+   },
+   "tag": "Yahoo most-active",
+   "source": "yahoo"
+  },
+  {
+   "sym": "IREN",
+   "name": "IREN LIMITED",
+   "price": 15.8501,
+   "pct": -2.5209143,
+   "mentions": null,
+   "mentions_prev": null,
+   "mom": null,
+   "label": "",
+   "flags": [],
+   "analyst_rec": "BUY",
+   "analyst_target": 50.903,
+   "earnings": null,
+   "headlines": [
+    "CRWV Stock Crashes 42% in 3 Months: Should You Bet, Hold or Fold?",
+    "IREN Soars 27% in a Week, CoreWeave Up 22%: Aschenbrenner Says the Market Prices Little Beyond \u201cContracts Already Signed\u201d",
+    "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% \u2014 Here\u2019s Why"
+   ],
+   "band": [
+    13.609999656677246,
+    16.260000228881836
+   ],
+   "spark": [
+    13.609999656677246,
+    14.890000343322754,
+    15.779999732971191,
+    16.260000228881836,
+    15.854999542236328
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$6.7B"
+    ],
+    [
+     "Float",
+     "408.1M"
+    ],
+    [
+     "Short interest",
+     "28.3%"
+    ],
+    [
+     "Avg vol",
+     "60.9M"
+    ],
+    [
+     "Vol today",
+     "13.3M"
+    ],
+    [
+     "52w range",
+     "$11.34 \u2013 $70.71"
+    ]
+   ],
+   "reason": "Price is -2.5% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $50.90 mean target (+221%).",
+   "tone": {
+    "label": "mixed",
+    "score": -0.03
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": -0.71,
+    "beat_record": "beat 4 of last 4",
+    "avg_surprise": 57.7,
     "expect": [
      "good",
      "Beaten estimates in most recent quarters"
@@ -1286,59 +1274,59 @@
    "chart": {
     "period": "1y",
     "closes": [
-     12.44,
-     13.14,
-     12.86,
-     12.71,
-     12.74,
-     13.56,
-     12.99,
-     12.95,
-     13.25,
-     13.18,
-     13.63,
-     13.52,
-     13.6,
-     11.73,
-     11.26,
-     11.12,
-     10.98,
-     11.2,
-     11.71,
-     12.42,
-     11.95,
-     11.47,
-     11.89,
-     13.1,
-     14.59,
-     17.05,
-     14.56,
-     14.51,
-     13.74,
-     13.81,
-     13.06,
-     13.68,
-     13.91,
-     14.05,
-     14.35,
-     13.66,
-     14.2,
-     14.24,
-     13.71,
-     14.44,
-     13.8,
-     13.05,
-     12.56,
-     11.96,
-     12.02,
-     12.28,
-     11.46,
-     12.1,
-     12.29,
-     11.91,
-     11.17,
-     12.33,
-     11.47
+     44.71,
+     40.13,
+     39.92,
+     40.3,
+     42.7,
+     46.03,
+     57.82,
+     56.68,
+     53.74,
+     41.83,
+     42.22,
+     39.98,
+     40.95,
+     36.7,
+     41.58,
+     41.29,
+     35.09,
+     34.77,
+     39.32,
+     48.12,
+     50.64,
+     45.66,
+     61.2,
+     52.94,
+     56.83,
+     63.54,
+     54.35,
+     59.77,
+     59.96,
+     47.21,
+     38.82,
+     41.14,
+     33.62,
+     37.07,
+     36.8,
+     41.23,
+     44.06,
+     41.88,
+     35.45,
+     44.68,
+     43.83,
+     46.68,
+     44.12,
+     41.76,
+     35.19,
+     26.99,
+     24.91,
+     23.95,
+     21.64,
+     18.17,
+     11.82,
+     13.61,
+     15.86
     ],
     "dates": [
      "2025-12-01",
@@ -1404,10 +1392,10 @@
   {
    "sym": "NVDA",
    "name": "NVIDIA",
-   "price": 151.72000122070312,
-   "pct": 0.8642475872245297,
-   "mentions": 1099,
-   "mentions_prev": 814,
+   "price": 147.89999389648438,
+   "pct": -1.3352141929971506,
+   "mentions": 1090,
+   "mentions_prev": 786,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1417,25 +1405,25 @@
    "analyst_target": 239.10759,
    "earnings": null,
    "headlines": [
-    "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
     "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
-    "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress"
+    "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears",
+    "Nvidia stock falls ahead of Jensen Huang's testimony before Congress"
    ],
    "band": [
-    149.06175231933594,
+    147.86500549316406,
     156.4199981689453
    ],
    "spark": [
-    149.06175231933594,
     150.24986267089844,
     152.30657958984375,
     156.4199981689453,
-    151.72000122070312
+    151.72000122070312,
+    147.86500549316406
    ],
    "stats": [
     [
      "Market cap",
-     "$3.7T"
+     "$3.6T"
     ],
     [
      "Float",
@@ -1451,17 +1439,17 @@
     ],
     [
      "Vol today",
-     "201.6M"
+     "42.5M"
     ],
     [
      "52w range",
      "$124.50 \u2013 $243.37"
     ]
    ],
-   "reason": "1,099 mentions, up from 814 yesterday. Price is +0.9% \u2014 the attention has moved further than the price; analyst consensus is buy with a $239.11 mean target (+58%); the scan flagged squeeze/penny sub.",
+   "reason": "1,090 mentions, up from 786 yesterday. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $239.11 mean target (+62%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "negative",
-    "score": -0.3
+    "score": -0.2
    },
    "read": [
     "negative buzz",
@@ -1532,7 +1520,7 @@
      162.59,
      125.33,
      150.25,
-     151.72
+     147.98
     ],
     "dates": [
      "2025-12-01",
@@ -1594,10 +1582,10 @@
   {
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
-   "price": 738.8599853515625,
-   "pct": 0.34086852061689105,
-   "mentions": 556,
-   "mentions_prev": 529,
+   "price": 734.3619995117188,
+   "pct": -0.092239944531075,
+   "mentions": 542,
+   "mentions_prev": 558,
    "mom": "\u2192",
    "label": "",
    "flags": [
@@ -1607,20 +1595,20 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Realty Income Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $10,000 Has Grown in 10 Years",
-    "Trump\u2019s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
-    "Stock Market: Will S&P 500 Open Up or Down Today?"
+    "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
+    "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+    "Realty Income Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $10,000 Has Grown in 10 Years"
    ],
    "band": [
-    716.7000122070312,
+    728.3200073242188,
     739.0499877929688
    ],
    "spark": [
-    716.7000122070312,
     728.3200073242188,
     732.9199829101562,
     739.0499877929688,
-    738.8599853515625
+    738.8599853515625,
+    734.3619995117188
    ],
    "stats": [
     [
@@ -1629,17 +1617,17 @@
     ],
     [
      "Vol today",
-     "33.8M"
+     "4.3M"
     ],
     [
      "52w range",
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "556 mentions, flat against yesterday. Price is +0.3% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "542 mentions, flat against yesterday. Price is -0.1% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.0
+    "score": -0.1
    },
    "read": [
     "quiet",
@@ -1702,7 +1690,7 @@
      754.37,
      689.81,
      728.32,
-     738.86
+     734.4
     ],
     "dates": [
      "2025-12-01",
@@ -1764,12 +1752,12 @@
   {
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
-   "price": 666.260009765625,
-   "pct": 0.4135256630697146,
-   "mentions": 293,
-   "mentions_prev": 261,
-   "mom": "\u2192",
-   "label": "",
+   "price": 666.02001953125,
+   "pct": 0.7336729435143007,
+   "mentions": 291,
+   "mentions_prev": 251,
+   "mom": "\u2191",
+   "label": "chatter rising",
    "flags": [
     "squeeze/penny sub"
    ],
@@ -1777,20 +1765,20 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have.",
-    "Alphabet Stock (GOOGL) Looks Attractive Heading into 2027",
-    "Can Berkshire Hathaway Protect You If Tech Crashes Again?"
+    "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
+    "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+    "Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have."
    ],
    "band": [
-    633.9299926757812,
+    650.989990234375,
     670.010009765625
    ],
    "spark": [
-    633.9299926757812,
     650.989990234375,
     658.1500244140625,
     670.010009765625,
-    666.260009765625
+    666.260009765625,
+    666.010009765625
    ],
    "stats": [
     [
@@ -1799,17 +1787,17 @@
     ],
     [
      "Vol today",
-     "35.6M"
+     "5.7M"
     ],
     [
      "52w range",
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "293 mentions, flat against yesterday. Price is +0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "291 mentions, up from 251 yesterday. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "positive",
-    "score": 0.27
+    "label": "mixed",
+    "score": -0.1
    },
    "read": [
     "quiet",
@@ -1872,7 +1860,7 @@
      679.89,
      608.45,
      650.99,
-     666.26
+     666.09
     ],
     "dates": [
      "2025-12-01",
@@ -1934,10 +1922,10 @@
   {
    "sym": "MU",
    "name": "Micron Technology",
-   "price": 719.510009765625,
-   "pct": 0.42009906010118636,
-   "mentions": 282,
-   "mentions_prev": 210,
+   "price": 737.5599975585938,
+   "pct": 4.057547051502067,
+   "mentions": 274,
+   "mentions_prev": 208,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1947,25 +1935,25 @@
    "analyst_target": 1499.6888,
    "earnings": null,
    "headlines": [
-    "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
-    "Is the Memory Chip Boom Over? NAND Prices Just Cracked",
-    "Micron upgraded at Goldman Sachs on \u2019favorable\u2019 risk-reward after pullback"
+    "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+    "Nvidia stock falls ahead of Jensen Huang's testimony before Congress",
+    "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy."
    ],
    "band": [
-    601.25,
-    731.5800170898438
+    646.9500122070312,
+    737.760009765625
    ],
    "spark": [
-    601.25,
     646.9500122070312,
     690.4600219726562,
     731.5800170898438,
-    719.510009765625
+    719.510009765625,
+    737.760009765625
    ],
    "stats": [
     [
      "Market cap",
-     "$816.6B"
+     "$839.3B"
     ],
     [
      "Float",
@@ -1981,22 +1969,22 @@
     ],
     [
      "Vol today",
-     "32.4M"
+     "6.5M"
     ],
     [
      "52w range",
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "282 mentions, up from 210 yesterday. Price is +0.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,499.69 mean target (+108%); the scan flagged squeeze/penny sub.",
+   "reason": "274 mentions, up from 208 yesterday. Price is +4.1% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,499.69 mean target (+103%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": 0.0
+    "label": "positive",
+    "score": 0.21
    },
    "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
+    "moving with attention",
+    "good",
+    "Up on the day with attention still building."
    ],
    "er": {
     "date": "Dec 17",
@@ -2064,7 +2052,7 @@
      778.31,
      594.51,
      646.95,
-     719.51
+     739.28
     ],
     "dates": [
      "2025-12-01",
@@ -2126,36 +2114,36 @@
   {
    "sym": "MSTR",
    "name": "MicroStrategy",
-   "price": 83.97000122070312,
-   "pct": 1.0469328768990742,
-   "mentions": 196,
+   "price": 70.45999908447266,
+   "pct": -14.438373910780012,
+   "mentions": 214,
    "mentions_prev": 46,
    "mom": "\u2191",
-   "label": "chatter rising",
+   "label": "\ud83d\udd3b already dumped today (crowd still piling in)",
    "flags": [],
    "analyst_rec": "STRONG_BUY",
    "analyst_target": 222.375,
    "earnings": null,
    "headlines": [
-    "Sandisk, Strategy Suffer Brutal November Stock Selloff",
-    "Bitcoin selloff spurs haven demand as Nvidia testimony adds pressure",
-    "Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears"
+    "Bitcoin hits two-year lows as quantum computing fears mount",
+    "Bitcoin Slumps 11%. Crypto\u2019s Existential Threat Could Come Faster Than Anyone Imagined.",
+    "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears"
    ],
    "band": [
-    79.55000305175781,
+    70.45999908447266,
     85.38999938964844
    ],
    "spark": [
-    79.95999908447266,
     81.62000274658203,
     79.55000305175781,
     85.38999938964844,
-    83.97000122070312
+    83.97000122070312,
+    70.49500274658203
    ],
    "stats": [
     [
      "Market cap",
-     "$35.7B"
+     "$30.1B"
     ],
     [
      "Float",
@@ -2171,22 +2159,22 @@
     ],
     [
      "Vol today",
-     "13.2M"
+     "28.2M"
     ],
     [
      "52w range",
-     "$70.37 \u2013 $198.40"
+     "$70.20 \u2013 $198.40"
     ]
    ],
-   "reason": "196 mentions today, 4x yesterday's 46. Price is +1.0% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $222.38 mean target (+165%).",
+   "reason": "214 mentions today, 5x yesterday's 46. Down 14% today while chatter keeps climbing; analyst consensus is strong buy with a $222.38 mean target (+216%).",
    "tone": {
     "label": "negative",
-    "score": -0.46
+    "score": -0.56
    },
    "read": [
-    "negative buzz",
+    "falling knife",
     "bad",
-    "Attention is rising but the coverage around it is negative."
+    "Price is dropping while chatter climbs \u2014 the crowd is arriving into a decline."
    ],
    "er": {
     "eps_estimate": -0.94,
@@ -2252,7 +2240,7 @@
      111.62,
      77.8,
      81.62,
-     83.97
+     70.64
     ],
     "dates": [
      "2025-12-01",
@@ -2314,36 +2302,36 @@
   {
    "sym": "CRM",
    "name": "Salesforce",
-   "price": 192.3699951171875,
-   "pct": 11.979739866806863,
-   "mentions": 165,
-   "mentions_prev": 2,
+   "price": 170.97999572753906,
+   "pct": -0.3613078510844591,
+   "mentions": 170,
+   "mentions_prev": 4,
    "mom": "\u2191",
-   "label": "\ud83d\udcc8 running today + chatter rising",
+   "label": "chatter rising",
    "flags": [],
    "analyst_rec": "BUY",
-   "analyst_target": 281.8352,
+   "analyst_target": 262.0686,
    "earnings": null,
    "headlines": [
+    "Salesforce stock slides as outlook renews AI competition fears",
     "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
-    "Salesforce announces OpenAI partnership, stock sinks on guidance",
-    "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
+    "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
    ],
    "band": [
-    192.3699951171875,
+    170.97999572753906,
     198.2100067138672
    ],
    "spark": [
-    197.2100067138672,
     198.2100067138672,
     193.55999755859375,
     194.49000549316406,
-    192.3699951171875
+    192.3699951171875,
+    170.97999572753906
    ],
    "stats": [
     [
      "Market cap",
-     "$158.3B"
+     "$140.7B"
     ],
     [
      "Float",
@@ -2359,27 +2347,27 @@
     ],
     [
      "Vol today",
-     "14.5M"
+     "4.7M"
     ],
     [
      "52w range",
      "$146.32 \u2013 $269.11"
     ]
    ],
-   "reason": "165 mentions today, 82x yesterday's 2. Already up 12% today \u2014 the crowd is arriving after the move; analyst consensus is buy with a $281.84 mean target (+47%).",
+   "reason": "170 mentions today, 42x yesterday's 4. Price is -0.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $262.07 mean target (+53%).",
    "tone": {
     "label": "mixed",
-    "score": 0.11
+    "score": -0.03
    },
    "read": [
-    "chasing",
-    "warn",
-    "Already run hard today and the crowd is still piling in \u2014 late-arrival risk."
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
    ],
    "er": {
-    "eps_estimate": 3.56,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 37.4,
+    "eps_estimate": 3.45,
+    "beat_record": "beat 3 of last 3",
+    "avg_surprise": 19.3,
     "expect": [
      "good",
      "Beaten estimates in most recent quarters"
@@ -2440,7 +2428,7 @@
      217.84,
      180.62,
      198.21,
-     192.37
+     170.9
     ],
     "dates": [
      "2025-12-01",
@@ -2502,15 +2490,16 @@
   {
    "sym": "LAES",
    "name": "SEALSQ",
-   "price": 3.009999990463257,
-   "pct": 2.380952056573364,
-   "mentions": 151,
-   "mentions_prev": 37,
+   "price": 3.733829975128174,
+   "pct": 28.75275776304048,
+   "mentions": 157,
+   "mentions_prev": 39,
    "mom": "\u2191",
-   "label": "chatter rising",
+   "label": "\ud83d\udcc8 running today + chatter rising",
    "flags": [
     "penny <$5",
-    "vol 10x normal",
+    "already +29% (chasing risk)",
+    "vol 9x normal",
     "squeeze/penny sub"
    ],
    "analyst_rec": "NONE",
@@ -2522,20 +2511,20 @@
     "SEALSQ to Present Quantum Highway Strategy at Maxim Group\u2019s Emerging Quantum Technology Conference on December 1"
    ],
    "band": [
-    1.0700000524520874,
-    3.009999990463257
+    1.3700000047683716,
+    3.75
    ],
    "spark": [
-    1.0700000524520874,
     1.3700000047683716,
     1.7400000095367432,
     2.2200000286102295,
-    3.009999990463257
+    3.009999990463257,
+    3.75
    ],
    "stats": [
     [
      "Market cap",
-     "$677.0M"
+     "$847.8M"
     ],
     [
      "Float",
@@ -2551,22 +2540,22 @@
     ],
     [
      "Vol today",
-     "91.3M"
+     "82.8M"
     ],
     [
      "52w range",
      "$0.88 \u2013 $5.48"
     ]
    ],
-   "reason": "151 mentions today, 4x yesterday's 37. Price is +2.4% \u2014 the attention has moved further than the price; analyst consensus is none with a $5.88 mean target (+95%); the scan flagged penny <$5, vol 10x normal, squeeze/penny sub.",
+   "reason": "157 mentions today, 4x yesterday's 39. Already up 29% today \u2014 the crowd is arriving after the move; analyst consensus is none with a $5.88 mean target (+57%); the scan flagged penny <$5, already +29% (chasing risk), vol 9x normal, squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.2
    },
    "read": [
-    "moving with attention",
-    "good",
-    "Up on the day with attention still building."
+    "chasing",
+    "warn",
+    "Already run hard today and the crowd is still piling in \u2014 late-arrival risk."
    ],
    "er": null,
    "chart": {
@@ -2624,7 +2613,7 @@
      1.25,
      0.96,
      1.37,
-     3.01
+     3.76
     ],
     "dates": [
      "2025-12-01",
@@ -2686,10 +2675,10 @@
   {
    "sym": "DTE",
    "name": "DTE Energy",
-   "price": 139.30999755859375,
-   "pct": 1.125143407806155,
+   "price": 138.83999633789062,
+   "pct": -0.34453844465502126,
    "mentions": 134,
-   "mentions_prev": 123,
+   "mentions_prev": 130,
    "mom": "\u2192",
    "label": "",
    "flags": [
@@ -2708,16 +2697,16 @@
     139.30999755859375
    ],
    "spark": [
-    137.75999450683594,
     137.89999389648438,
     137.44000244140625,
     137.75999450683594,
-    139.30999755859375
+    139.30999755859375,
+    138.83999633789062
    ],
    "stats": [
     [
      "Market cap",
-     "$29.0B"
+     "$28.9B"
     ],
     [
      "Float",
@@ -2733,14 +2722,14 @@
     ],
     [
      "Vol today",
-     "1.3M"
+     "53.0K"
     ],
     [
      "52w range",
      "$119.68 \u2013 $155.75"
     ]
    ],
-   "reason": "134 mentions, flat against yesterday. Price is +1.1% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+9%); the scan flagged squeeze/penny sub.",
+   "reason": "134 mentions, flat against yesterday. Price is -0.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+10%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.09
@@ -2814,195 +2803,7 @@
      139.72,
      135.92,
      137.9,
-     139.31
-    ],
-    "dates": [
-     "2025-12-01",
-     "2025-12-08",
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30"
-    ]
-   }
-  },
-  {
-   "sym": "GOOGL",
-   "name": "Alphabet (Google)",
-   "price": 291.6300048828125,
-   "pct": 0.39389356822692084,
-   "mentions": 121,
-   "mentions_prev": 108,
-   "mom": "\u2192",
-   "label": "",
-   "flags": [],
-   "analyst_rec": "STRONG_BUY",
-   "analyst_target": 394.38742,
-   "earnings": null,
-   "headlines": [
-    "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
-    "Shots Fired: Jim Chanos Says Tesla\u2019s FSD Is \u201cStill at Level 2\u201d After 12 Years",
-    "Gold and Silver Climb Amid Crypto Chaos: Are They the Safest Bets Now?"
-   ],
-   "band": [
-    273.1000061035156,
-    299.9800109863281
-   ],
-   "spark": [
-    273.1000061035156,
-    274.9599914550781,
-    295.1600036621094,
-    299.9800109863281,
-    291.6300048828125
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$3.6T"
-    ],
-    [
-     "Float",
-     "11.0B"
-    ],
-    [
-     "Short interest",
-     "1.3%"
-    ],
-    [
-     "Avg vol",
-     "33.6M"
-    ],
-    [
-     "Vol today",
-     "35.6M"
-    ],
-    [
-     "52w range",
-     "$262.73 \u2013 $408.61"
-    ]
-   ],
-   "reason": "121 mentions, flat against yesterday. Price is +0.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $394.39 mean target (+35%).",
-   "tone": {
-    "label": "negative",
-    "score": -0.27
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 3.25,
-    "beat_record": "beat 3 of last 4",
-    "avg_surprise": 0.7,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     320.44,
-     308.69,
-     306.56,
-     312.9,
-     314.54,
-     327.93,
-     329.36,
-     327.29,
-     337.34,
-     322.23,
-     305.13,
-     314.37,
-     311.15,
-     297.94,
-     301.91,
-     300.63,
-     274.0,
-     295.4,
-     316.85,
-     341.26,
-     343.97,
-     385.21,
-     400.3,
-     396.29,
-     382.5,
-     379.87,
-     368.07,
-     359.45,
-     367.79,
-     337.17,
-     359.68,
-     356.95,
-     346.55,
-     319.53,
-     355.9,
-     354.07,
-     345.68,
-     344.6,
-     346.37,
-     338.46,
-     338.5,
-     349.54,
-     343.92,
-     343.5,
-     351.66,
-     340.59,
-     320.21,
-     279.84,
-     284.78,
-     295.77,
-     265.29,
-     274.96,
-     291.63
+     138.84
     ],
     "dates": [
      "2025-12-01",
@@ -3064,9 +2865,9 @@
   {
    "sym": "SNOW",
    "name": "Snowflake",
-   "price": 298.75,
-   "pct": -6.816392579496916,
-   "mentions": 118,
+   "price": 290.70001220703125,
+   "pct": -8.479048343640462,
+   "mentions": 120,
    "mentions_prev": 10,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -3076,24 +2877,24 @@
    "earnings": null,
    "headlines": [
     "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
-    "Snowflake Earnings Mixed As AI Drives Revenue Beat, Impacts Margins",
-    "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)"
+    "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+    "Salesforce CEO Marc Benioff delivers a troubling update to Wall Street"
    ],
    "band": [
-    267.7200012207031,
+    276.2900085449219,
     299.7200012207031
    ],
    "spark": [
-    267.7200012207031,
     276.2900085449219,
     291.2099914550781,
     299.7200012207031,
-    298.75
+    298.75,
+    290.70001220703125
    ],
    "stats": [
     [
      "Market cap",
-     "$105.4B"
+     "$102.5B"
     ],
     [
      "Float",
@@ -3109,17 +2910,17 @@
     ],
     [
      "Vol today",
-     "10.7M"
+     "3.8M"
     ],
     [
      "52w range",
      "$118.30 \u2013 $384.56"
     ]
    ],
-   "reason": "118 mentions today, 12x yesterday's 10. Price is -6.8% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $427.94 mean target (+43%).",
+   "reason": "120 mentions today, 12x yesterday's 10. Price is -8.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $427.94 mean target (+47%).",
    "tone": {
     "label": "mixed",
-    "score": 0.05
+    "score": -0.13
    },
    "read": [
     "falling knife",
@@ -3190,7 +2991,195 @@
      291.0,
      254.82,
      276.29,
-     298.75
+     290.48
+    ],
+    "dates": [
+     "2025-12-01",
+     "2025-12-08",
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30"
+    ]
+   }
+  },
+  {
+   "sym": "GOOGL",
+   "name": "Alphabet (Google)",
+   "price": 290.260009765625,
+   "pct": 0.16910300087138705,
+   "mentions": 115,
+   "mentions_prev": 104,
+   "mom": "\u2192",
+   "label": "",
+   "flags": [],
+   "analyst_rec": "STRONG_BUY",
+   "analyst_target": 394.38742,
+   "earnings": null,
+   "headlines": [
+    "Tech Threats Test Wall Street's Gusto",
+    "Quantum stocks surge as encryption risk fears grip crypto market",
+    "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings"
+   ],
+   "band": [
+    274.9599914550781,
+    299.9800109863281
+   ],
+   "spark": [
+    274.9599914550781,
+    295.1600036621094,
+    299.9800109863281,
+    291.6300048828125,
+    290.260009765625
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$3.6T"
+    ],
+    [
+     "Float",
+     "11.0B"
+    ],
+    [
+     "Short interest",
+     "1.3%"
+    ],
+    [
+     "Avg vol",
+     "33.6M"
+    ],
+    [
+     "Vol today",
+     "3.0M"
+    ],
+    [
+     "52w range",
+     "$262.73 \u2013 $408.61"
+    ]
+   ],
+   "reason": "115 mentions, flat against yesterday. Price is +0.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $394.39 mean target (+36%).",
+   "tone": {
+    "label": "negative",
+    "score": -0.33
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": 3.25,
+    "beat_record": "beat 3 of last 4",
+    "avg_surprise": 0.7,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     320.44,
+     308.69,
+     306.56,
+     312.9,
+     314.54,
+     327.93,
+     329.36,
+     327.29,
+     337.34,
+     322.23,
+     305.13,
+     314.37,
+     311.15,
+     297.94,
+     301.91,
+     300.63,
+     274.0,
+     295.4,
+     316.85,
+     341.26,
+     343.97,
+     385.21,
+     400.3,
+     396.29,
+     382.5,
+     379.87,
+     368.07,
+     359.45,
+     367.79,
+     337.17,
+     359.68,
+     356.95,
+     346.55,
+     319.53,
+     355.9,
+     354.07,
+     345.68,
+     344.6,
+     346.37,
+     338.46,
+     338.5,
+     349.54,
+     343.92,
+     343.5,
+     351.66,
+     340.59,
+     320.21,
+     279.84,
+     284.78,
+     295.77,
+     265.29,
+     274.96,
+     290.45
     ],
     "dates": [
      "2025-12-01",
@@ -3252,10 +3241,10 @@
  ],
  "gainers": [
   {
-   "sym": "MAAS",
-   "name": "Maase Inc.",
-   "price": 12.83,
-   "pct": 26.7787,
+   "sym": "NTSK",
+   "name": "Netskope, Inc.",
+   "price": 35.79,
+   "pct": 26.377123,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3265,8 +3254,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Maase (MAAS) Stock Looks Stretched Despite Fresh AI Contract News",
-    "Maase (MAAS) Secures $50 Million Private Placement"
+    "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+    "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing"
    ],
    "band": null,
    "spark": [],
@@ -3278,10 +3267,10 @@
    "chart": null
   },
   {
-   "sym": "SMMT",
-   "name": "Summit Therapeutics Inc.",
-   "price": 27.69,
-   "pct": 17.9302,
+   "sym": "LSCC",
+   "name": "Lattice Semiconductor Corporati",
+   "price": 141.99,
+   "pct": 16.446781,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3291,8 +3280,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Summit Therapeutics (SMMT) Is on a Winning Streak. Is There More Room to Run?",
-    "Sector Update: Healthcare Stocks Gain Late Afternoon"
+    "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+    "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average"
    ],
    "band": null,
    "spark": [],
@@ -3304,10 +3293,10 @@
    "chart": null
   },
   {
-   "sym": "NWL",
-   "name": "Newell Brands Inc.",
-   "price": 6.9,
-   "pct": 17.7474,
+   "sym": "FFIV",
+   "name": "F5, Inc.",
+   "price": 381.6,
+   "pct": 15.035873,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3317,8 +3306,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Why Has Newell Brands Stock Doubled In A Year?",
-    "Newell Brands (NWL): Wall Street Has a New Reason to Pay Attention"
+    "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+    "Quantum Computing Risk Is Putting Cloudflare Stock And Cybersecurity Shares On The Radar"
    ],
    "band": null,
    "spark": [],
@@ -3330,10 +3319,10 @@
    "chart": null
   },
   {
-   "sym": "ARGX",
-   "name": "argenx SE",
-   "price": 1145.67,
-   "pct": 16.1019,
+   "sym": "PANW",
+   "name": "Palo Alto Networks, Inc.",
+   "price": 460.68,
+   "pct": 13.866233,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3343,8 +3332,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "AstraZeneca tops JPMorgan's pharma picks as $20 billion drug pipeline offers growth potential",
-    "Argenx climbs on rare autoimmune drug\u2019s Phase III success, potential filing"
+    "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+    "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears"
    ],
    "band": null,
    "spark": [],
@@ -3356,10 +3345,10 @@
    "chart": null
   },
   {
-   "sym": "INFQ",
-   "name": "Infleqtion, Inc.",
-   "price": 9.18,
-   "pct": 13.8958,
+   "sym": "OKTA",
+   "name": "Okta, Inc.",
+   "price": 237.615,
+   "pct": 12.9637165,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3369,8 +3358,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "CrowdStrike, Rigetti, IonQ and D-Wave Stocks Soar as Tech Companies Back New Cybersecurity Standards",
-    "Infleqtion (INFQ) Just Delivered Something Investors Were Waiting For"
+    "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+    "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today\u2019s Market"
    ],
    "band": null,
    "spark": [],
@@ -3384,26 +3373,26 @@
  ],
  "standouts": [
   {
-   "sym": "CRM",
-   "name": "Salesforce",
+   "sym": "MU",
+   "name": "Micron Technology",
    "why": [
-    "up +12% today",
-    "mentions 82x vs yesterday"
+    "up +4% today",
+    "mentions rising"
    ]
   },
   {
    "sym": "LAES",
    "name": "SEALSQ",
    "why": [
-    "up +2% today",
+    "up +29% today",
     "mentions 4x vs yesterday"
    ]
   }
  ],
  "session": {
   "tracked": 10,
-  "up": 9,
-  "down": 1,
+  "up": 4,
+  "down": 6,
   "flagged": 8,
   "standouts": 2
  },
@@ -3413,8 +3402,8 @@
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "flag_price": 90.07,
-   "last_price": 90.07,
-   "pct": 0.0,
+   "last_price": 95.4148,
+   "pct": 5.934051293438444,
    "outcome": "flat",
    "note": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
    "age_days": 0
@@ -3435,8 +3424,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 151.72000122070312,
-   "last_price": 151.72000122070312,
-   "pct": 0.0,
+   "last_price": 147.89999389648438,
+   "pct": -2.5178007470892947,
    "outcome": "flat",
    "note": "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia C",
    "age_days": 0
@@ -3446,8 +3435,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 719.510009765625,
-   "last_price": 719.510009765625,
-   "pct": 0.0,
+   "last_price": 737.5599975585938,
+   "pct": 2.5086499906858,
    "outcome": "flat",
    "note": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
    "age_days": 0
@@ -3457,9 +3446,9 @@
    "sym": "MSTR",
    "name": "MicroStrategy",
    "flag_price": 83.97000122070312,
-   "last_price": 83.97000122070312,
-   "pct": 0.0,
-   "outcome": "flat",
+   "last_price": 70.45999908447266,
+   "pct": -16.08908174327801,
+   "outcome": "faded",
    "note": "Sandisk, Strategy Suffer Brutal November Stock Selloff",
    "age_days": 0
   },
@@ -3479,9 +3468,9 @@
    "sym": "CRM",
    "name": "Salesforce",
    "flag_price": 192.3699951171875,
-   "last_price": 192.3699951171875,
-   "pct": 0.0,
-   "outcome": "flat",
+   "last_price": 170.97999572753906,
+   "pct": -11.119197345000776,
+   "outcome": "faded",
    "note": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
    "age_days": 0
   },
@@ -3490,8 +3479,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 111.78,
-   "last_price": 111.78,
-   "pct": 0.0,
+   "last_price": 119.53,
+   "pct": 6.933261764179638,
    "outcome": "flat",
    "note": "Why Jeff Bezos gave his AI away for free",
    "age_days": 0
@@ -3501,8 +3490,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 739.0499877929688,
-   "last_price": 738.8599853515625,
-   "pct": -0.02570901083073635,
+   "last_price": 734.3619995117188,
+   "pct": -0.6343262781520069,
    "outcome": "flat",
    "note": "Is Jensen Huang Nvidia's biggest risk?",
    "age_days": 1
@@ -3512,8 +3501,8 @@
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "flag_price": 88.065,
-   "last_price": 90.07,
-   "pct": 2.276727417248618,
+   "last_price": 95.4148,
+   "pct": 8.345880883438372,
    "outcome": "flat",
    "note": "Does SanDisk Stock's Wild Year Change Anything?",
    "age_days": 1
@@ -3534,8 +3523,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 670.010009765625,
-   "last_price": 666.260009765625,
-   "pct": -0.5596931307506556,
+   "last_price": 666.02001953125,
+   "pct": -0.5955120335845029,
    "outcome": "flat",
    "note": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
    "age_days": 1
@@ -3545,8 +3534,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 156.67,
-   "last_price": 151.72000122070312,
-   "pct": -3.159506465371075,
+   "last_price": 147.89999389648438,
+   "pct": -5.597757135070921,
    "outcome": "flat",
    "note": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
    "age_days": 1
@@ -3567,8 +3556,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 732.9299926757812,
-   "last_price": 719.510009765625,
-   "pct": -1.831004740461305,
+   "last_price": 737.5599975585938,
+   "pct": 0.6317117499734559,
    "outcome": "flat",
    "note": "Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of \u201cWillful ",
    "age_days": 1
@@ -3589,8 +3578,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 15.78,
-   "last_price": 16.260000228881836,
-   "pct": 3.0418265455122726,
+   "last_price": 15.8501,
+   "pct": 0.4442332065906214,
    "outcome": "flat",
    "note": "The 1 Simple Reason to Buy IREN Stock",
    "age_days": 1
@@ -3600,8 +3589,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 138.75,
-   "last_price": 139.30999755859375,
-   "pct": 0.40360184403153154,
+   "last_price": 138.83999633789062,
+   "pct": 0.06486222550675676,
    "outcome": "flat",
    "note": "DTE Energy Stock Outlook: Is Wall Street Bullish or Bearish?",
    "age_days": 1
@@ -3611,8 +3600,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 110.76,
-   "last_price": 111.78,
-   "pct": 0.9209100758396496,
+   "last_price": 119.53,
+   "pct": 7.918020946189956,
    "outcome": "flat",
    "note": "Nvidia is playing nice with Washington: Microsoft shows the risk",
    "age_days": 1
@@ -3633,8 +3622,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 732.9199829101562,
-   "last_price": 738.8599853515625,
-   "pct": 0.8104571549298847,
+   "last_price": 734.3619995117188,
+   "pct": 0.19674952725900327,
    "outcome": "flat",
    "note": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month  \u2014 ANT, ",
    "age_days": 2
@@ -3644,8 +3633,8 @@
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "flag_price": 89.83,
-   "last_price": 90.07,
-   "pct": 0.26717132361126006,
+   "last_price": 95.4148,
+   "pct": 6.217076700434155,
    "outcome": "flat",
    "note": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hear",
    "age_days": 2
@@ -3666,8 +3655,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 658.1500244140625,
-   "last_price": 666.260009765625,
-   "pct": 1.2322396187377875,
+   "last_price": 666.02001953125,
+   "pct": 1.1957752526400034,
    "outcome": "flat",
    "note": "QQQE\u2019s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
    "age_days": 2
@@ -3677,8 +3666,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 152.5500030517578,
-   "last_price": 151.72000122070312,
-   "pct": -0.5440850963294186,
+   "last_price": 147.89999389648438,
+   "pct": -3.0481868647985295,
    "outcome": "flat",
    "note": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
    "age_days": 2
@@ -3688,8 +3677,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 690.4600219726562,
-   "last_price": 719.510009765625,
-   "pct": 4.207338132332764,
+   "last_price": 737.5599975585938,
+   "pct": 6.82153551068345,
    "outcome": "flat",
    "note": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hear",
    "age_days": 2
@@ -3699,8 +3688,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 14.89,
-   "last_price": 16.260000228881836,
-   "pct": 9.200807447158061,
+   "last_price": 15.8501,
+   "pct": 6.4479516453995895,
    "outcome": "flat",
    "note": "Does Applied Digital Stock's Rise Mean Anything?",
    "age_days": 2
@@ -3732,8 +3721,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 732.9199829101562,
-   "last_price": 738.8599853515625,
-   "pct": 0.8104571549298847,
+   "last_price": 734.3619995117188,
+   "pct": 0.19674952725900327,
    "outcome": "flat",
    "note": "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027\u2014But How Reliable Are His Calls?",
    "age_days": 3
@@ -3743,8 +3732,8 @@
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "flag_price": 89.83,
-   "last_price": 90.07,
-   "pct": 0.26717132361126006,
+   "last_price": 95.4148,
+   "pct": 6.217076700434155,
    "outcome": "flat",
    "note": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hear",
    "age_days": 3
@@ -3765,8 +3754,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 152.5500030517578,
-   "last_price": 151.72000122070312,
-   "pct": -0.5440850963294186,
+   "last_price": 147.89999389648438,
+   "pct": -3.0481868647985295,
    "outcome": "flat",
    "note": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
    "age_days": 3
@@ -3776,8 +3765,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 690.4600219726562,
-   "last_price": 719.510009765625,
-   "pct": 4.207338132332764,
+   "last_price": 737.5599975585938,
+   "pct": 6.82153551068345,
    "outcome": "flat",
    "note": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hear",
    "age_days": 3
@@ -3787,8 +3776,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 14.89,
-   "last_price": 16.260000228881836,
-   "pct": 9.200807447158061,
+   "last_price": 15.8501,
+   "pct": 6.4479516453995895,
    "outcome": "flat",
    "note": "Does Applied Digital Stock's Rise Mean Anything?",
    "age_days": 3
@@ -3809,8 +3798,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 728.3200073242188,
-   "last_price": 738.8599853515625,
-   "pct": 1.4471630493945467,
+   "last_price": 734.3619995117188,
+   "pct": 0.829579323201312,
    "outcome": "flat",
    "note": "Fidelity Counted 654,000 401(k) Millionaires in the Third Quarter of 2025, Up From 544,000",
    "age_days": 6
@@ -3831,9 +3820,9 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 85.36000061035156,
-   "last_price": 90.07,
-   "pct": 5.517806180846315,
-   "outcome": "flat",
+   "last_price": 95.4148,
+   "pct": 11.779286923328696,
+   "outcome": "worked",
    "note": "How Leopold Aschenbrenner made a $225 million bet on AI infrastructure",
    "age_days": 6
   },
@@ -3853,8 +3842,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 650.989990234375,
-   "last_price": 666.260009765625,
-   "pct": 2.3456611868567068,
+   "last_price": 666.02001953125,
+   "pct": 2.308795760663503,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Higher as US Equities Advance in Friday Trading",
    "age_days": 6
@@ -3864,8 +3853,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 150.49000549316406,
-   "last_price": 151.72000122070312,
-   "pct": 0.8173271862860916,
+   "last_price": 147.89999389648438,
+   "pct": -1.721052230805678,
    "outcome": "flat",
    "note": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and Spa",
    "age_days": 6
@@ -3886,8 +3875,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 646.9500122070312,
-   "last_price": 719.510009765625,
-   "pct": 11.21570387039018,
+   "last_price": 737.5599975585938,
+   "pct": 14.00571661517587,
    "outcome": "worked",
    "note": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and Spa",
    "age_days": 6
@@ -3897,8 +3886,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 91.88,
-   "last_price": 111.78,
-   "pct": 21.65868524161951,
+   "last_price": 119.53,
+   "pct": 30.093600348280376,
    "outcome": "worked",
    "note": "Anthropic's Dario and Daniela Amodei may have just made a $560 million misstep",
    "age_days": 6
@@ -3919,8 +3908,8 @@
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "flag_price": 73.61,
-   "last_price": 90.07,
-   "pct": 22.36109224290177,
+   "last_price": 95.4148,
+   "pct": 29.622062219807095,
    "outcome": "worked",
    "note": "This AI Investing Prodigy Lost 65% in a Single Quarter and Is Still Up 88.5% in 2026. Here",
    "age_days": 7
@@ -3930,8 +3919,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 149.3,
-   "last_price": 151.72000122070312,
-   "pct": 1.6208983393858765,
+   "last_price": 147.89999389648438,
+   "pct": -0.9377133982020336,
    "outcome": "flat",
    "note": "Will Jensen Huang's second act as Nvidia CEO be different?",
    "age_days": 7
@@ -3941,8 +3930,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 82.79,
-   "last_price": 111.78,
-   "pct": 35.016306317188054,
+   "last_price": 119.53,
+   "pct": 44.37734025848531,
    "outcome": "worked",
    "note": "AI's self-improvement era is nearly here. It will be felt everywhere",
    "age_days": 7
@@ -3952,8 +3941,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 713.943115234375,
-   "last_price": 738.8599853515625,
-   "pct": 3.490035772528982,
+   "last_price": 734.3619995117188,
+   "pct": 2.8600155728990524,
    "outcome": "flat",
    "note": "Nvidia is cheap on paper, so why won't the market buy it?",
    "age_days": 8
@@ -3985,8 +3974,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 73.61,
-   "last_price": 90.07,
-   "pct": 22.36109224290177,
+   "last_price": 95.4148,
+   "pct": 29.622062219807095,
    "outcome": "worked",
    "note": "Nvidia, AMD, and Micron stocks trim steep losses amid jittery AI trade",
    "age_days": 8
@@ -4007,8 +3996,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 629.4400024414062,
-   "last_price": 666.260009765625,
-   "pct": 5.8496452690336085,
+   "last_price": 666.02001953125,
+   "pct": 5.811517690003971,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
    "age_days": 8
@@ -4018,8 +4007,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 147.545,
-   "last_price": 151.72000122070312,
-   "pct": 2.8296460203349065,
+   "last_price": 147.89999389648438,
+   "pct": 0.2406004246056373,
    "outcome": "flat",
    "note": "Why Nvidia's 'Jensen put' failed to stop the AI trade meltdown",
    "age_days": 8
@@ -4029,8 +4018,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 592.0800170898438,
-   "last_price": 719.510009765625,
-   "pct": 21.522427543175247,
+   "last_price": 737.5599975585938,
+   "pct": 24.570999910418273,
    "outcome": "worked",
    "note": "Nvidia, AMD, and Micron stocks sink as investors flee AI trade",
    "age_days": 8
@@ -4062,8 +4051,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 81.701,
-   "last_price": 111.78,
-   "pct": 36.8159508451549,
+   "last_price": 119.53,
+   "pct": 46.301758852400845,
    "outcome": "worked",
    "note": "How retail investors are flipping the 'balance of power' in markets",
    "age_days": 8
@@ -4084,8 +4073,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 77.95,
-   "last_price": 90.07,
-   "pct": 15.548428479794726,
+   "last_price": 95.4148,
+   "pct": 22.40513149454778,
    "outcome": "worked",
    "note": "Dow Jones Futures Fall After AI Stocks Tumble; Trump Says 'Not Too Late' For Nvidia Stake",
    "age_days": 9
@@ -4095,8 +4084,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 155.38,
-   "last_price": 151.72000122070312,
-   "pct": -2.3555147247373345,
+   "last_price": 147.89999389648438,
+   "pct": -4.814008304489394,
    "outcome": "flat",
    "note": "Why HubSpot's CEO thinks Jensen Huang came back to Nvidia too soon",
    "age_days": 9
@@ -4106,8 +4095,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 629.7899780273438,
-   "last_price": 719.510009765625,
-   "pct": 14.246024050637695,
+   "last_price": 737.5599975585938,
+   "pct": 17.112056922342916,
    "outcome": "worked",
    "note": "Stocks give back gains as Anthropic dips below IPO price",
    "age_days": 9
@@ -4139,8 +4128,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 81.905,
-   "last_price": 111.78,
-   "pct": 36.47518466516086,
+   "last_price": 119.53,
+   "pct": 45.93736646114401,
    "outcome": "worked",
    "note": "Anthropic and 'Grand Theft Auto VI' launched on the same day. The video game trade is winn",
    "age_days": 9
@@ -4172,8 +4161,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 722.2899780273438,
-   "last_price": 738.8599853515625,
-   "pct": 2.2940934843749776,
+   "last_price": 734.3619995117188,
+   "pct": 1.671353867783832,
    "outcome": "flat",
    "note": "Why stocks had their best Monday since 2020",
    "age_days": 10
@@ -4194,8 +4183,8 @@
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "flag_price": 87.71,
-   "last_price": 90.07,
-   "pct": 2.6906852126325385,
+   "last_price": 95.4148,
+   "pct": 8.784403146733561,
    "outcome": "flat",
    "note": "Jensen Huang back as Nvidia CEO after 12 days: Shares surge 30%",
    "age_days": 10
@@ -4205,8 +4194,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 651.030029296875,
-   "last_price": 666.260009765625,
-   "pct": 2.339366816181839,
+   "last_price": 666.02001953125,
+   "pct": 2.3025036572528736,
    "outcome": "flat",
    "note": "Retiring On $2 Million? Sell BND Before SCHD",
    "age_days": 10
@@ -4249,8 +4238,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 87.64,
-   "last_price": 111.78,
-   "pct": 27.5445002282063,
+   "last_price": 119.53,
+   "pct": 36.38749429484254,
    "outcome": "worked",
    "note": "Anthropic stock falls as Monday's tech rally takes off",
    "age_days": 10
@@ -4271,8 +4260,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 697.8400268554688,
-   "last_price": 738.8599853515625,
-   "pct": 5.87813208149344,
+   "last_price": 734.3619995117188,
+   "pct": 5.233573777764134,
    "outcome": "flat",
    "note": "Warren Buffett\u2019s 3 Biggest Investing Lessons for Anyone Retiring in 2027",
    "age_days": 13
@@ -4293,8 +4282,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 617.5872192382812,
-   "last_price": 666.260009765625,
-   "pct": 7.881120109217241,
+   "last_price": 666.02001953125,
+   "pct": 7.842260782647789,
    "outcome": "flat",
    "note": "Is Your VOO 60/40 Carrying Too Much Stock Risk?",
    "age_days": 13
@@ -4304,8 +4293,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 132.63999938964844,
-   "last_price": 151.72000122070312,
-   "pct": 14.384802411680154,
+   "last_price": 147.89999389648438,
+   "pct": 11.504821002002256,
    "outcome": "worked",
    "note": "Is today's market showing warning signs of a 2000 bubble?",
    "age_days": 13
@@ -4337,8 +4326,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 605.3800048828125,
-   "last_price": 719.510009765625,
-   "pct": 18.852622148447967,
+   "last_price": 737.5599975585938,
+   "pct": 21.834218442904838,
    "outcome": "worked",
    "note": "Broadcom sinks 10%, Nvidia and AMD extend declines as the AI trade melts down",
    "age_days": 13
@@ -4359,8 +4348,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC Class A Common Stock",
    "flag_price": 88.91,
-   "last_price": 111.78,
-   "pct": 25.722640872792716,
+   "last_price": 119.53,
+   "pct": 34.43932066134294,
    "outcome": "worked",
    "note": "Nasdaq turns negative: Why Anthropic & other tech stocks are getting crushed",
    "age_days": 13
@@ -4370,8 +4359,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 720.6849975585938,
-   "last_price": 738.8599853515625,
-   "pct": 2.521904556711835,
+   "last_price": 734.3619995117188,
+   "pct": 1.8977780860511142,
    "outcome": "flat",
    "note": "$1,000 Invested in Eli Lilly 10 Years Ago Would Be Worth a Fortune Today",
    "age_days": 14
@@ -4392,8 +4381,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 650.5,
-   "last_price": 666.260009765625,
-   "pct": 2.4227532306879325,
+   "last_price": 666.02001953125,
+   "pct": 2.385860035549577,
    "outcome": "flat",
    "note": "Amazon Beat QQQ, But The Ride Was Much Harder",
    "age_days": 14
@@ -4403,8 +4392,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 148.25,
-   "last_price": 151.72000122070312,
-   "pct": 2.3406416328520234,
+   "last_price": 147.89999389648438,
+   "pct": -0.2360918067559022,
    "outcome": "flat",
    "note": "Nvidia will not be the leader 5 years from now: Tiernan Ray",
    "age_days": 14
@@ -4414,9 +4403,9 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 14.555,
-   "last_price": 16.260000228881836,
-   "pct": 11.714189136941506,
-   "outcome": "worked",
+   "last_price": 15.8501,
+   "pct": 8.897973205084162,
+   "outcome": "flat",
    "note": "Why CoreWeave Can't Pay Down Debt From Its Cash",
    "age_days": 14
   },
@@ -4469,8 +4458,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 150.97000122070312,
-   "last_price": 151.72000122070312,
-   "pct": 0.4967874371965955,
+   "last_price": 147.89999389648438,
+   "pct": -2.0335214276978806,
    "outcome": "flat",
    "note": "Jensen Huang and Howard Lutnick will appear publicly before a powerful Senate panel",
    "age_days": 15
@@ -4502,8 +4491,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 15.2088,
-   "last_price": 16.260000228881836,
-   "pct": 6.911789417191598,
+   "last_price": 15.8501,
+   "pct": 4.216637736047547,
    "outcome": "flat",
    "note": "CoreWeave Sinks 5% After Nvidia Earnings as Kress Vows \u201cA Very Strong Look\u201d at Neocloud Fi",
    "age_days": 15
@@ -4524,8 +4513,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 282.44000244140625,
-   "last_price": 291.6300048828125,
-   "pct": 3.25378925151113,
+   "last_price": 290.260009765625,
+   "pct": 2.768732210955512,
    "outcome": "flat",
    "note": "Dan Ives\u2019 Top 10 AI Revolution Stock Picks: Inside The IVES ETF",
    "age_days": 15
@@ -4579,8 +4568,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 728.02001953125,
-   "last_price": 738.8599853515625,
-   "pct": 1.4889653484106145,
+   "last_price": 734.3619995117188,
+   "pct": 0.8711271407827711,
    "outcome": "flat",
    "note": "Bill Ackman Cut His Microsoft Stake. Your S&P 500 Fund Can\u2019t.",
    "age_days": 16
@@ -4601,8 +4590,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 651.3400268554688,
-   "last_price": 666.260009765625,
-   "pct": 2.290659608651223,
+   "last_price": 666.02001953125,
+   "pct": 2.2538139943054225,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Fall as US Equities Drop After Midday",
    "age_days": 16
@@ -4612,8 +4601,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 152.15870666503906,
-   "last_price": 151.72000122070312,
-   "pct": -0.28832096036521926,
+   "last_price": 147.89999389648438,
+   "pct": -2.7988623601604234,
    "outcome": "flat",
    "note": "Memo to Nvidia interim CEO Colette Kress: Remind the world why you've been Jensen Huang's ",
    "age_days": 16
@@ -4634,8 +4623,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 692.239990234375,
-   "last_price": 719.510009765625,
-   "pct": 3.939388061359625,
+   "last_price": 737.5599975585938,
+   "pct": 6.546863510279801,
    "outcome": "flat",
    "note": "SK hynix Stocks Fall 1.96% as DRAM Price-Fixing Suit Advances and Kospi Drops",
    "age_days": 16
@@ -4656,8 +4645,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 15.685,
-   "last_price": 16.260000228881836,
-   "pct": 3.665924315472333,
+   "last_price": 15.8501,
+   "pct": 1.0525980235894097,
    "outcome": "flat",
    "note": "CleanSpark Sank 26% in Two Days After the Texas Election. Is It Time to Sell, or Load Up?",
    "age_days": 16
@@ -4700,8 +4689,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 739.9600219726562,
-   "last_price": 738.8599853515625,
-   "pct": -0.14866162879464312,
+   "last_price": 734.3619995117188,
+   "pct": -0.7565303928195682,
    "outcome": "flat",
    "note": "Stock Market Today: Nasdaq-100 Sinks 1% as Nvidia Faces Its First Earnings Without Jensen ",
    "age_days": 17
@@ -4711,8 +4700,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 661.75,
-   "last_price": 666.260009765625,
-   "pct": 0.6815277318662637,
+   "last_price": 666.02001953125,
+   "pct": 0.6452617349829997,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
    "age_days": 17
@@ -4722,8 +4711,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 156.13999938964844,
-   "last_price": 151.72000122070312,
-   "pct": -2.830791716551232,
+   "last_price": 147.89999389648438,
+   "pct": -5.277318768652658,
    "outcome": "flat",
    "note": "Should Nvidia bring Jensen Huang back, as Silicon Valley's elite are demanding?",
    "age_days": 17
@@ -4755,8 +4744,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 719.02001953125,
-   "last_price": 719.510009765625,
-   "pct": 0.06814695294498738,
+   "last_price": 737.5599975585938,
+   "pct": 2.5785065121594943,
    "outcome": "flat",
    "note": "AMD, Broadcom stocks sink on tighter US chip rules, CoreWeave and Nebius shares drop",
    "age_days": 17
@@ -4766,8 +4755,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 16.39,
-   "last_price": 16.260000228881836,
-   "pct": -0.7931651685061905,
+   "last_price": 15.8501,
+   "pct": -3.294081757169012,
    "outcome": "flat",
    "note": "CoreWeave, Oracle and Nebius Plunge as Nvidia Fallout Rattles AI Stocks",
    "age_days": 17
@@ -4821,8 +4810,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 679.8900146484375,
-   "last_price": 666.260009765625,
-   "pct": -2.004736735229212,
+   "last_price": 666.02001953125,
+   "pct": -2.040035126028362,
    "outcome": "flat",
    "note": "S&P 500, Dow, Nasdaq End Lower Amid Nvidia Turmoil, But Record Best Week Since August \u2014  S",
    "age_days": 20
@@ -4832,8 +4821,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 161.93,
-   "last_price": 151.72000122070312,
-   "pct": -6.305192848327599,
+   "last_price": 147.89999389648438,
+   "pct": -8.66424140277628,
    "outcome": "flat",
    "note": "How Nvidia's stock decline could impact your 401(k) and portfolio",
    "age_days": 20
@@ -4876,8 +4865,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 759.0,
-   "last_price": 738.8599853515625,
-   "pct": -2.653493366065547,
+   "last_price": 734.3619995117188,
+   "pct": -3.2461133713150527,
    "outcome": "flat",
    "note": "NVIDIA\u2019s Leadership Crisis Is Dragging the S&P 500 Lower. Here\u2019s What Else Is Moving",
    "age_days": 21
@@ -4909,8 +4898,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 164.16000366210938,
-   "last_price": 151.72000122070312,
-   "pct": -7.577974027712325,
+   "last_price": 147.89999389648438,
+   "pct": -9.904976488117647,
    "outcome": "flat",
    "note": "Nvidia CFO solid pick for interim CEO, but company outlook is clouded, Wall Street says",
    "age_days": 21
@@ -4997,8 +4986,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 690.3800048828125,
-   "last_price": 666.260009765625,
-   "pct": -3.4937273598011735,
+   "last_price": 666.02001953125,
+   "pct": -3.5284894086261156,
    "outcome": "flat",
    "note": "Apple Shares (AAPL) Look Expensive Heading into 2027",
    "age_days": 22
@@ -5008,8 +4997,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 177.145,
-   "last_price": 151.72000122070312,
-   "pct": -14.352648270793352,
+   "last_price": 147.89999389648438,
+   "pct": -16.50907793249351,
    "outcome": "faded",
    "note": "Stock market today: Nasdaq, S&P 500, Dow rise as Nvidia stock recovers, chip stocks rally ",
    "age_days": 22
@@ -5052,8 +5041,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 826.3599243164062,
-   "last_price": 719.510009765625,
-   "pct": -12.930190756669527,
+   "last_price": 737.5599975585938,
+   "pct": -10.745913995196572,
    "outcome": "faded",
    "note": "AI Trade bounces back, Kalshi possibly facing charges, OpenAI continues to see heavy losse",
    "age_days": 22
@@ -5074,8 +5063,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 21.355,
-   "last_price": 16.260000228881836,
-   "pct": -23.858580056746263,
+   "last_price": 15.8501,
+   "pct": -25.778037930227114,
    "outcome": "faded",
    "note": "Nebius Stock Dropped 30% in a Week. Is It Time to Sell or Load Up?",
    "age_days": 22
@@ -5140,8 +5129,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 670.6345825195312,
-   "last_price": 666.260009765625,
-   "pct": -0.6523034850769639,
+   "last_price": 666.02001953125,
+   "pct": -0.6880890291915206,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
    "age_days": 23
@@ -5151,9 +5140,9 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 168.1843,
-   "last_price": 151.72000122070312,
-   "pct": -9.789438597596138,
-   "outcome": "flat",
+   "last_price": 147.89999389648438,
+   "pct": -12.06076078653931,
+   "outcome": "faded",
    "note": "Alleged plot to spy on Jensen Huang: Why it's bullish for AI.",
    "age_days": 23
   },
@@ -5195,8 +5184,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 19.355,
-   "last_price": 16.260000228881836,
-   "pct": -15.99069889495306,
+   "last_price": 15.8501,
+   "pct": -18.108499095840873,
    "outcome": "faded",
    "note": "IREN Sinks 10% as Analyst Target Cuts Pile Up After Microsoft Delay; Cipher Digital Falls ",
    "age_days": 23
@@ -5239,8 +5228,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 752.6900024414062,
-   "last_price": 738.8599853515625,
-   "pct": -1.837412087975801,
+   "last_price": 734.3619995117188,
+   "pct": -2.43500018204563,
    "outcome": "flat",
    "note": "Winmark Stock Is Down More Than 30% in 2026. Here\u2019s What $1,000 Became in 10 Years",
    "age_days": 24
@@ -5261,8 +5250,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 679.3499755859375,
-   "last_price": 666.260009765625,
-   "pct": -1.9268368721177094,
+   "last_price": 666.02001953125,
+   "pct": -1.9621633228426114,
    "outcome": "flat",
    "note": "Defensive healthcare ETFs: broad funds, income options, and key caveats",
    "age_days": 24
@@ -5272,8 +5261,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 178.6699981689453,
-   "last_price": 151.72000122070312,
-   "pct": -15.08367225859544,
+   "last_price": 147.89999389648438,
+   "pct": -17.22169619286932,
    "outcome": "faded",
    "note": "Jensen Huang's stance against cutting China off from US chips holds a lot less weight",
    "age_days": 24
@@ -5283,8 +5272,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 21.41,
-   "last_price": 16.260000228881836,
-   "pct": -24.054179220542572,
+   "last_price": 15.8501,
+   "pct": -25.968706212050446,
    "outcome": "faded",
    "note": "Could IREN Actually Climb 117%? Or Is Cantor Fitzgerald Totally Wrong?",
    "age_days": 24
@@ -5338,8 +5327,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 737.3200073242188,
-   "last_price": 738.8599853515625,
-   "pct": 0.20886155428393002,
+   "last_price": 734.3619995117188,
+   "pct": -0.4011837171264074,
    "outcome": "flat",
    "note": "Jobless Claims Just Matched a 57-Year Low on the Day Stocks Crashed",
    "age_days": 27
@@ -5360,8 +5349,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 656.8599853515625,
-   "last_price": 666.260009765625,
-   "pct": 1.431054505326801,
+   "last_price": 666.02001953125,
+   "pct": 1.3945185250986016,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
    "age_days": 27
@@ -5371,8 +5360,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 186.3204,
-   "last_price": 151.72000122070312,
-   "pct": -18.57037596489535,
+   "last_price": 147.89999389648438,
+   "pct": -20.620611647203223,
    "outcome": "faded",
    "note": "What the AI stock crash cost your 401(k) for every $1,000 invested",
    "age_days": 27
@@ -5382,8 +5371,8 @@
    "sym": "IREN",
    "name": "Iris Energy",
    "flag_price": 20.940000534057617,
-   "last_price": 16.260000228881836,
-   "pct": -22.349571087947442,
+   "last_price": 15.8501,
+   "pct": -24.307069743284913,
    "outcome": "faded",
    "note": "Iren stock rebounds as company's Q1 AI cloud revenue surges",
    "age_days": 27
@@ -5404,8 +5393,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 134.58999633789062,
-   "last_price": 139.30999755859375,
-   "pct": 3.5069480266969295,
+   "last_price": 138.83999633789062,
+   "pct": 3.1577384022883086,
    "outcome": "flat",
    "note": "DTE expands investment plan 30%, will sell unregulated subsidiary to fund growth",
    "age_days": 27
@@ -5437,8 +5426,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 736.7100219726562,
-   "last_price": 738.8599853515625,
-   "pct": 0.2918330570757524,
+   "last_price": 734.3619995117188,
+   "pct": -0.3187173230859956,
    "outcome": "flat",
    "note": "Wall Street Is Already Bracing for a 2027 Debt Ceiling Fight",
    "age_days": 28
@@ -5459,8 +5448,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 652.8800048828125,
-   "last_price": 666.260009765625,
-   "pct": 2.0493819358450285,
+   "last_price": 666.02001953125,
+   "pct": 2.0126232309405836,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
    "age_days": 28
@@ -5470,8 +5459,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 183.23989868164062,
-   "last_price": 151.72000122070312,
-   "pct": -17.20143794430922,
+   "last_price": 147.89999389648438,
+   "pct": -19.286140758326596,
    "outcome": "faded",
    "note": "Nvidia has lost nearly $1.4 trillion since its October record",
    "age_days": 28
@@ -5514,8 +5503,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 675.677490234375,
-   "last_price": 719.510009765625,
-   "pct": 6.487195468957481,
+   "last_price": 737.5599975585938,
+   "pct": 9.158586488171053,
    "outcome": "flat",
    "note": "Micron and Sandisk valuation multiples are unbelievable as chip stocks get crushed",
    "age_days": 28
@@ -5591,8 +5580,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 203.29,
-   "last_price": 151.72000122070312,
-   "pct": -25.367700712920886,
+   "last_price": 147.89999389648438,
+   "pct": -27.24679330194088,
    "outcome": "faded",
    "note": "Wall Street reacts to the stunning election day Blue Wave: winners, losers and those in be",
    "age_days": 29
@@ -5734,8 +5723,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 852.1400146484375,
-   "last_price": 719.510009765625,
-   "pct": -15.564344192606763,
+   "last_price": 737.5599975585938,
+   "pct": -13.446149121059097,
    "outcome": "faded",
    "note": "",
    "age_days": 30
@@ -5756,8 +5745,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 280.0299987792969,
-   "last_price": 291.6300048828125,
-   "pct": 4.142415510510381,
+   "last_price": 290.260009765625,
+   "pct": 3.6531839556199897,
    "outcome": "flat",
    "note": "Do You Know How Much of Your 401(k) Is Riding on the AI Trade Voters Want Paused?",
    "age_days": 30
@@ -5767,8 +5756,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 134.25999450683594,
-   "last_price": 139.30999755859375,
-   "pct": 3.7613609849363487,
+   "last_price": 138.83999633789062,
+   "pct": 3.411293027292276,
    "outcome": "flat",
    "note": "Otter Tail (OTTR) Lags Q3 Earnings and Revenue Estimates",
    "age_days": 30
@@ -5811,8 +5800,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 752.717529296875,
-   "last_price": 738.8599853515625,
-   "pct": -1.8410018906105514,
+   "last_price": 734.3619995117188,
+   "pct": -2.4385681309032927,
    "outcome": "flat",
    "note": "",
    "age_days": 31
@@ -5844,8 +5833,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 681.6400146484375,
-   "last_price": 666.260009765625,
-   "pct": -2.2563236535849334,
+   "last_price": 666.02001953125,
+   "pct": -2.2915314215001983,
    "outcome": "flat",
    "note": "",
    "age_days": 31
@@ -5866,8 +5855,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 202.38,
-   "last_price": 151.72000122070312,
-   "pct": -25.03211719502761,
+   "last_price": 147.89999389648438,
+   "pct": -26.919659108368226,
    "outcome": "faded",
    "note": "",
    "age_days": 31
@@ -5888,8 +5877,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 833.0050048828125,
-   "last_price": 719.510009765625,
-   "pct": -13.62476749262197,
+   "last_price": 737.5599975585938,
+   "pct": -11.457915230370794,
    "outcome": "faded",
    "note": "",
    "age_days": 31
@@ -5932,8 +5921,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 755.64990234375,
-   "last_price": 738.8599853515625,
-   "pct": -2.2219174435292466,
+   "last_price": 734.3619995117188,
+   "pct": -2.8171647698231617,
    "outcome": "flat",
    "note": "",
    "age_days": 34
@@ -5965,8 +5954,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 690.489990234375,
-   "last_price": 666.260009765625,
-   "pct": -3.5090994527705677,
+   "last_price": 666.02001953125,
+   "pct": -3.5438559644896643,
    "outcome": "flat",
    "note": "",
    "age_days": 34
@@ -5976,8 +5965,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 203.96,
-   "last_price": 151.72000122070312,
-   "pct": -25.612864669198316,
+   "last_price": 147.89999389648438,
+   "pct": -27.485784518295564,
    "outcome": "faded",
    "note": "",
    "age_days": 34
@@ -6097,8 +6086,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 283.3999938964844,
-   "last_price": 291.6300048828125,
-   "pct": 2.9040265220803945,
+   "last_price": 290.260009765625,
+   "pct": 2.4206125677075128,
    "outcome": "flat",
    "note": "",
    "age_days": 35
@@ -6196,8 +6185,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 965.0599975585938,
-   "last_price": 719.510009765625,
-   "pct": -25.44401264316835,
+   "last_price": 737.5599975585938,
+   "pct": -23.573663873285486,
    "outcome": "faded",
    "note": "",
    "age_days": 36
@@ -6240,8 +6229,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 324.8900146484375,
-   "last_price": 291.6300048828125,
-   "pct": -10.237313634158795,
+   "last_price": 290.260009765625,
+   "pct": -10.658993296634716,
    "outcome": "faded",
    "note": "",
    "age_days": 36
@@ -6273,8 +6262,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 769.1300048828125,
-   "last_price": 738.8599853515625,
-   "pct": -3.9356180800490357,
+   "last_price": 734.3619995117188,
+   "pct": -4.520432846250893,
    "outcome": "flat",
    "note": "",
    "age_days": 37
@@ -6295,8 +6284,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 218.05,
-   "last_price": 151.72000122070312,
-   "pct": -30.41962796574037,
+   "last_price": 147.89999389648438,
+   "pct": -32.17152309264647,
    "outcome": "faded",
    "note": "",
    "age_days": 37
@@ -6317,8 +6306,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 929.2100219726562,
-   "last_price": 719.510009765625,
-   "pct": -22.567558167512107,
+   "last_price": 737.5599975585938,
+   "pct": -20.625049222693615,
    "outcome": "faded",
    "note": "",
    "age_days": 37
@@ -6361,8 +6350,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 321.3699951171875,
-   "last_price": 291.6300048828125,
-   "pct": -9.254127854571587,
+   "last_price": 290.260009765625,
+   "pct": -9.680426245212548,
    "outcome": "flat",
    "note": "",
    "age_days": 37
@@ -6405,8 +6394,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 765.385009765625,
-   "last_price": 738.8599853515625,
-   "pct": -3.465579293509413,
+   "last_price": 734.3619995117188,
+   "pct": -4.053255532585628,
    "outcome": "flat",
    "note": "",
    "age_days": 38
@@ -6416,8 +6405,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 216.0,
-   "last_price": 151.72000122070312,
-   "pct": -29.759258694118923,
+   "last_price": 147.89999389648438,
+   "pct": -31.527780603479457,
    "outcome": "faded",
    "note": "",
    "age_days": 38
@@ -6449,8 +6438,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 911.0399780273438,
-   "last_price": 719.510009765625,
-   "pct": -21.02322322632149,
+   "last_price": 737.5599975585938,
+   "pct": -19.041972323144662,
    "outcome": "faded",
    "note": "",
    "age_days": 38
@@ -6460,8 +6449,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 26.23,
-   "last_price": 16.260000228881836,
-   "pct": -38.009911441548475,
+   "last_price": 15.8501,
+   "pct": -39.572626763248195,
    "outcome": "faded",
    "note": "",
    "age_days": 38
@@ -6515,8 +6504,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 762.530029296875,
-   "last_price": 738.8599853515625,
-   "pct": -3.104145808806838,
+   "last_price": 734.3619995117188,
+   "pct": -3.694022360159356,
    "outcome": "flat",
    "note": "",
    "age_days": 41
@@ -6537,8 +6526,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 707.8189697265625,
-   "last_price": 666.260009765625,
-   "pct": -5.871410874590171,
+   "last_price": 666.02001953125,
+   "pct": -5.9053164697549505,
    "outcome": "flat",
    "note": "",
    "age_days": 41
@@ -6548,8 +6537,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 210.9600067138672,
-   "last_price": 151.72000122070312,
-   "pct": -28.081154535377628,
+   "last_price": 147.89999389648438,
+   "pct": -29.891927763783883,
    "outcome": "faded",
    "note": "",
    "age_days": 41
@@ -6581,8 +6570,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 887.1849975585938,
-   "last_price": 719.510009765625,
-   "pct": -18.89966447295506,
+   "last_price": 737.5599975585938,
+   "pct": -16.86514091330969,
    "outcome": "faded",
    "note": "",
    "age_days": 41
@@ -6647,8 +6636,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 764.9000244140625,
-   "last_price": 738.8599853515625,
-   "pct": -3.404371582083226,
+   "last_price": 734.3619995117188,
+   "pct": -3.9924204376561288,
    "outcome": "flat",
    "note": "",
    "age_days": 42
@@ -6669,8 +6658,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 709.3903198242188,
-   "last_price": 666.260009765625,
-   "pct": -6.079912405526072,
+   "last_price": 666.02001953125,
+   "pct": -6.113742897382017,
    "outcome": "flat",
    "note": "",
    "age_days": 42
@@ -6680,8 +6669,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 213.505,
-   "last_price": 151.72000122070312,
-   "pct": -28.93843178346965,
+   "last_price": 147.89999389648438,
+   "pct": -30.727620478918816,
    "outcome": "faded",
    "note": "",
    "age_days": 42
@@ -6691,8 +6680,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 856.489990234375,
-   "last_price": 719.510009765625,
-   "pct": -15.993179375192229,
+   "last_price": 737.5599975585938,
+   "pct": -13.885742277412552,
    "outcome": "faded",
    "note": "",
    "age_days": 42
@@ -6768,8 +6757,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 221.97,
-   "last_price": 151.72000122070312,
-   "pct": -31.6484204078465,
+   "last_price": 147.89999389648438,
+   "pct": -33.369376989465074,
    "outcome": "faded",
    "note": "",
    "age_days": 43
@@ -6801,8 +6790,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 913.4500122070312,
-   "last_price": 719.510009765625,
-   "pct": -21.23159448789303,
+   "last_price": 737.5599975585938,
+   "pct": -19.255570890350203,
    "outcome": "faded",
    "note": "",
    "age_days": 43
@@ -6867,8 +6856,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 769.3499755859375,
-   "last_price": 738.8599853515625,
-   "pct": -3.963084578140631,
+   "last_price": 734.3619995117188,
+   "pct": -4.547732135504636,
    "outcome": "flat",
    "note": "",
    "age_days": 44
@@ -6900,8 +6889,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 719.1710205078125,
-   "last_price": 666.260009765625,
-   "pct": -7.357222306430897,
+   "last_price": 666.02001953125,
+   "pct": -7.390592704782812,
    "outcome": "flat",
    "note": "",
    "age_days": 44
@@ -6911,8 +6900,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 217.12,
-   "last_price": 151.72000122070312,
-   "pct": -30.12159118427454,
+   "last_price": 147.89999389648438,
+   "pct": -31.880990283490984,
    "outcome": "faded",
    "note": "",
    "age_days": 44
@@ -6944,8 +6933,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 910.5,
-   "last_price": 719.510009765625,
-   "pct": -20.97638552821252,
+   "last_price": 737.5599975585938,
+   "pct": -18.99395963112644,
    "outcome": "faded",
    "note": "",
    "age_days": 44
@@ -6955,8 +6944,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 26.65,
-   "last_price": 16.260000228881836,
-   "pct": -38.986865932901175,
+   "last_price": 15.8501,
+   "pct": -40.5249530956848,
    "outcome": "faded",
    "note": "",
    "age_days": 44
@@ -6977,8 +6966,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 340.2749938964844,
-   "last_price": 291.6300048828125,
-   "pct": -14.295787197477768,
+   "last_price": 290.260009765625,
+   "pct": -14.698401301294128,
    "outcome": "faded",
    "note": "",
    "age_days": 44
@@ -7010,8 +6999,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 767.0900268554688,
-   "last_price": 738.8599853515625,
-   "pct": -3.6801471164511974,
+   "last_price": 734.3619995117188,
+   "pct": -4.266517122887383,
    "outcome": "flat",
    "note": "",
    "age_days": 45
@@ -7021,8 +7010,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 718.8800048828125,
-   "last_price": 666.260009765625,
-   "pct": -7.319718834823524,
+   "last_price": 666.02001953125,
+   "pct": -7.353102742116109,
    "outcome": "flat",
    "note": "",
    "age_days": 45
@@ -7054,8 +7043,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 903.0,
-   "last_price": 719.510009765625,
-   "pct": -20.32004321532392,
+   "last_price": 737.5599975585938,
+   "pct": -18.321151986866692,
    "outcome": "faded",
    "note": "",
    "age_days": 45
@@ -7065,8 +7054,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 27.8878,
-   "last_price": 16.260000228881836,
-   "pct": -41.69493388190593,
+   "last_price": 15.8501,
+   "pct": -43.16475304613487,
    "outcome": "faded",
    "note": "",
    "age_days": 45
@@ -7131,8 +7120,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 217.27,
-   "last_price": 151.72000122070312,
-   "pct": -30.169834205963493,
+   "last_price": 147.89999389648438,
+   "pct": -31.92801864201944,
    "outcome": "faded",
    "note": "",
    "age_days": 48
@@ -7197,8 +7186,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 769.8150024414062,
-   "last_price": 738.8599853515625,
-   "pct": -4.021098184846022,
+   "last_price": 734.3619995117188,
+   "pct": -4.605392570585291,
    "outcome": "flat",
    "note": "",
    "age_days": 49
@@ -7219,8 +7208,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 723.75,
-   "last_price": 666.260009765625,
-   "pct": -7.943349255181348,
+   "last_price": 666.02001953125,
+   "pct": -7.976508527633852,
    "outcome": "flat",
    "note": "",
    "age_days": 49
@@ -7241,8 +7230,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 910.905029296875,
-   "last_price": 719.510009765625,
-   "pct": -21.011522977207324,
+   "last_price": 737.5599975585938,
+   "pct": -19.02997855573218,
    "outcome": "faded",
    "note": "",
    "age_days": 49
@@ -7252,8 +7241,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 27.89,
-   "last_price": 16.260000228881836,
-   "pct": -41.69953306245308,
+   "last_price": 15.8501,
+   "pct": -43.16923628540696,
    "outcome": "faded",
    "note": "",
    "age_days": 49
@@ -7296,8 +7285,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 769.5999755859375,
-   "last_price": 738.8599853515625,
-   "pct": -3.9942816020713887,
+   "last_price": 734.3619995117188,
+   "pct": -4.578739240134487,
    "outcome": "flat",
    "note": "",
    "age_days": 50
@@ -7307,8 +7296,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 728.9500122070312,
-   "last_price": 666.260009765625,
-   "pct": -8.60004134599033,
+   "last_price": 666.02001953125,
+   "pct": -8.632964074621391,
    "outcome": "flat",
    "note": "",
    "age_days": 50
@@ -7318,8 +7307,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 222.53,
-   "last_price": 151.72000122070312,
-   "pct": -31.8204281576852,
+   "last_price": 147.89999389648438,
+   "pct": -33.537053926893286,
    "outcome": "faded",
    "note": "",
    "age_days": 50
@@ -7428,8 +7417,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 777.9199829101562,
-   "last_price": 738.8599853515625,
-   "pct": -5.021081655785783,
+   "last_price": 734.3619995117188,
+   "pct": -5.59928840437926,
    "outcome": "flat",
    "note": "",
    "age_days": 51
@@ -7439,8 +7428,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 181.17688,
-   "last_price": 90.07,
-   "pct": -50.28615130142434,
+   "last_price": 95.4148,
+   "pct": -47.33610601970848,
    "outcome": "faded",
    "note": "",
    "age_days": 51,
@@ -7452,8 +7441,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 742.9199829101562,
-   "last_price": 666.260009765625,
-   "pct": -10.318738882785173,
+   "last_price": 666.02001953125,
+   "pct": -10.35104252784731,
    "outcome": "faded",
    "note": "",
    "age_days": 51
@@ -7474,8 +7463,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 228.52,
-   "last_price": 151.72000122070312,
-   "pct": -33.607561167205006,
+   "last_price": 147.89999389648438,
+   "pct": -35.27919048814792,
    "outcome": "faded",
    "note": "",
    "age_days": 51
@@ -7507,8 +7496,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 941.030029296875,
-   "last_price": 719.510009765625,
-   "pct": -23.540164780582696,
+   "last_price": 737.5599975585938,
+   "pct": -21.622055131472408,
    "outcome": "faded",
    "note": "",
    "age_days": 51
@@ -7562,8 +7551,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 778.0999755859375,
-   "last_price": 738.8599853515625,
-   "pct": -5.043052495256264,
+   "last_price": 734.3619995117188,
+   "pct": -5.621125491140449,
    "outcome": "flat",
    "note": "",
    "age_days": 52
@@ -7584,8 +7573,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 185.916245,
-   "last_price": 90.07,
-   "pct": -51.55345354570818,
+   "last_price": 95.4148,
+   "pct": -48.67861062921102,
    "outcome": "faded",
    "note": "",
    "age_days": 52,
@@ -7597,8 +7586,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 746.0399780273438,
-   "last_price": 666.260009765625,
-   "pct": -10.693792639996387,
+   "last_price": 666.02001953125,
+   "pct": -10.72596118879314,
    "outcome": "faded",
    "note": "",
    "age_days": 52
@@ -7641,8 +7630,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 989.0399780273438,
-   "last_price": 719.510009765625,
-   "pct": -27.25167579163995,
+   "last_price": 737.5599975585938,
+   "pct": -25.426674963162853,
    "outcome": "faded",
    "note": "",
    "age_days": 52
@@ -7696,8 +7685,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 750.3099975585938,
-   "last_price": 666.260009765625,
-   "pct": -11.202034901101669,
+   "last_price": 666.02001953125,
+   "pct": -11.23402037845848,
    "outcome": "faded",
    "note": "",
    "age_days": 55
@@ -7729,8 +7718,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1030.77001953125,
-   "last_price": 719.510009765625,
-   "pct": -30.196843511918665,
+   "last_price": 737.5599975585938,
+   "pct": -28.445726633182016,
    "outcome": "faded",
    "note": "",
    "age_days": 55
@@ -7751,8 +7740,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 126.9000015258789,
-   "last_price": 139.30999755859375,
-   "pct": 9.779350578009295,
+   "last_price": 138.83999633789062,
+   "pct": 9.40897925015137,
    "outcome": "flat",
    "note": "",
    "age_days": 55
@@ -7795,8 +7784,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 745.8486938476562,
-   "last_price": 666.260009765625,
-   "pct": -10.670888712220187,
+   "last_price": 666.02001953125,
+   "pct": -10.703065511127878,
    "outcome": "faded",
    "note": "",
    "age_days": 56
@@ -7817,8 +7806,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 230.2,
-   "last_price": 151.72000122070312,
-   "pct": -34.09209330117153,
+   "last_price": 147.89999389648438,
+   "pct": -35.75152306842555,
    "outcome": "faded",
    "note": "",
    "age_days": 56
@@ -7872,8 +7861,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 127.61000061035156,
-   "last_price": 139.30999755859375,
-   "pct": 9.168558022319372,
+   "last_price": 138.83999633789062,
+   "pct": 8.800247373894377,
    "outcome": "flat",
    "note": "",
    "age_days": 56
@@ -7927,8 +7916,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 215.397736,
-   "last_price": 90.07,
-   "pct": -58.184333005245705,
+   "last_price": 95.4148,
+   "pct": -55.702969877083575,
    "outcome": "faded",
    "note": "",
    "age_days": 57,
@@ -7940,8 +7929,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 237.47000122070312,
-   "last_price": 151.72000122070312,
-   "pct": -36.10982421325062,
+   "last_price": 147.89999389648438,
+   "pct": -37.71845153652606,
    "outcome": "faded",
    "note": "",
    "age_days": 57
@@ -7973,8 +7962,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1082.8800048828125,
-   "last_price": 719.510009765625,
-   "pct": -33.55588740014743,
+   "last_price": 737.5599975585938,
+   "pct": -31.88903717559996,
    "outcome": "faded",
    "note": "",
    "age_days": 57
@@ -8039,8 +8028,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 779.3095092773438,
-   "last_price": 738.8599853515625,
-   "pct": -5.190431201499162,
+   "last_price": 734.3619995117188,
+   "pct": -5.767606994466804,
    "outcome": "flat",
    "note": "",
    "age_days": 58
@@ -8061,8 +8050,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 759.6599731445312,
-   "last_price": 666.260009765625,
-   "pct": -12.29496968127557,
+   "last_price": 666.02001953125,
+   "pct": -12.326561477981876,
    "outcome": "faded",
    "note": "",
    "age_days": 58
@@ -8072,8 +8061,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 239.83999633789062,
-   "last_price": 151.72000122070312,
-   "pct": -36.74115929898638,
+   "last_price": 147.89999389648438,
+   "pct": -38.33389086275653,
    "outcome": "faded",
    "note": "",
    "age_days": 58
@@ -8105,8 +8094,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1064.2099609375,
-   "last_price": 719.510009765625,
-   "pct": -32.390220334737016,
+   "last_price": 737.5599975585938,
+   "pct": -30.69412760346171,
    "outcome": "faded",
    "note": "",
    "age_days": 58
@@ -8182,8 +8171,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 774.0800170898438,
-   "last_price": 738.8599853515625,
-   "pct": -4.5499213208850255,
+   "last_price": 734.3619995117188,
+   "pct": -5.130996370045181,
    "outcome": "flat",
    "note": "",
    "age_days": 59
@@ -8204,8 +8193,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 755.2000122070312,
-   "last_price": 666.260009765625,
-   "pct": -11.777012844780536,
+   "last_price": 666.02001953125,
+   "pct": -11.808791212166105,
    "outcome": "faded",
    "note": "",
    "age_days": 59
@@ -8226,8 +8215,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1062.7099609375,
-   "last_price": 719.510009765625,
-   "pct": -32.29479009203145,
+   "last_price": 737.5599975585938,
+   "pct": -30.59630334998139,
    "outcome": "faded",
    "note": "",
    "age_days": 59
@@ -8303,8 +8292,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 214.881256,
-   "last_price": 90.07,
-   "pct": -58.08382653906305,
+   "last_price": 95.4148,
+   "pct": -55.59649930564442,
    "outcome": "faded",
    "note": "",
    "age_days": 62,
@@ -8316,8 +8305,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 235.0,
-   "last_price": 151.72000122070312,
-   "pct": -35.43829735289229,
+   "last_price": 147.89999389648438,
+   "pct": -37.06383238447473,
    "outcome": "faded",
    "note": "",
    "age_days": 62
@@ -8393,8 +8382,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 742.6199951171875,
-   "last_price": 666.260009765625,
-   "pct": -10.282511358923575,
+   "last_price": 666.02001953125,
+   "pct": -10.314828053323533,
    "outcome": "faded",
    "note": "Citadel Strategist Flags Key Date for S&P 500 Investors",
    "age_days": 63
@@ -8404,8 +8393,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 230.8000030517578,
-   "last_price": 151.72000122070312,
-   "pct": -34.263431882763314,
+   "last_price": 147.89999389648438,
+   "pct": -35.918547685929965,
    "outcome": "faded",
    "note": "AMD Doesn\u2019t Need to Beat Nvidia to Be a Big AI Winner",
    "age_days": 63
@@ -8448,8 +8437,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1073.6700439453125,
-   "last_price": 719.510009765625,
-   "pct": -32.98592860785139,
+   "last_price": 737.5599975585938,
+   "pct": -31.304780112114084,
    "outcome": "faded",
    "note": "Micron stock dips after earnings despite answer to analyst's key question",
    "age_days": 63
@@ -8470,8 +8459,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 338.239990234375,
-   "last_price": 291.6300048828125,
-   "pct": -13.780152169252746,
+   "last_price": 290.260009765625,
+   "pct": -14.185188580304613,
    "outcome": "faded",
    "note": "",
    "age_days": 63
@@ -8514,8 +8503,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 739.77001953125,
-   "last_price": 666.260009765625,
-   "pct": -9.93687332884943,
+   "last_price": 666.02001953125,
+   "pct": -9.969314523820682,
    "outcome": "flat",
    "note": "Stock Market Today: Dow Knocked Down, Nasdaq Pares Gain; Micron Holds Firm After Earnings ",
    "age_days": 64
@@ -8525,8 +8514,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 230.555,
-   "last_price": 151.72000122070312,
-   "pct": -34.19357584060067,
+   "last_price": 147.89999389648438,
+   "pct": -35.85045047971877,
    "outcome": "faded",
    "note": "Breaking down Jensen Huang's biggest moves of Q3 2026",
    "age_days": 64
@@ -8547,8 +8536,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1073.1783447265625,
-   "last_price": 719.510009765625,
-   "pct": -32.95522470228837,
+   "last_price": 737.5599975585938,
+   "pct": -31.273305953027002,
    "outcome": "faded",
    "note": "Robinhood expands AI agentic trading with automation and 24/7 cycle",
    "age_days": 64
@@ -8602,8 +8591,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 762.6400146484375,
-   "last_price": 738.8599853515625,
-   "pct": -3.1181197996589702,
+   "last_price": 734.3619995117188,
+   "pct": -3.707911281019575,
    "outcome": "flat",
    "note": "",
    "age_days": 65
@@ -8635,8 +8624,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 735.8350219726562,
-   "last_price": 666.260009765625,
-   "pct": -9.45524609857679,
+   "last_price": 666.02001953125,
+   "pct": -9.4878607781189,
    "outcome": "flat",
    "note": "",
    "age_days": 65
@@ -8646,8 +8635,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 229.31,
-   "last_price": 151.72000122070312,
-   "pct": -33.83629095080759,
+   "last_price": 147.89999389648438,
+   "pct": -35.50216131155014,
    "outcome": "faded",
    "note": "",
    "age_days": 65
@@ -8668,8 +8657,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1065.0799560546875,
-   "last_price": 719.510009765625,
-   "pct": -32.445446402835024,
+   "last_price": 737.5599975585938,
+   "pct": -30.750739100311915,
    "outcome": "faded",
    "note": "",
    "age_days": 65
@@ -8712,8 +8701,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 766.9500122070312,
-   "last_price": 738.8599853515625,
-   "pct": -3.6625629321831346,
+   "last_price": 734.3619995117188,
+   "pct": -4.24903998652205,
    "outcome": "flat",
    "note": "Cleveland-Cliffs Sinks 9% as Selloff Outruns Steel Group; Nucor and Steel Dynamics Pull Ba",
    "age_days": 66
@@ -8734,8 +8723,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 229.72000122070312,
-   "last_price": 151.72000122070312,
-   "pct": -33.95437906386812,
+   "last_price": 147.89999389648438,
+   "pct": -35.617276201217805,
    "outcome": "faded",
    "note": "Chip stocks fall as AI breach fuels safety concerns, but Nvidia bucks the trend: Chart of ",
    "age_days": 66
@@ -8756,8 +8745,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1052.3900146484375,
-   "last_price": 719.510009765625,
-   "pct": -31.63085930590236,
+   "last_price": 737.5599975585938,
+   "pct": -29.915716864247916,
    "outcome": "faded",
    "note": "Chip stocks fall as AI breach fuels safety concerns, but Nvidia bucks the trend: Chart of ",
    "age_days": 66
@@ -8822,8 +8811,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 768.5900268554688,
-   "last_price": 738.8599853515625,
-   "pct": -3.868127410596352,
+   "last_price": 734.3619995117188,
+   "pct": -4.453353042295784,
    "outcome": "flat",
    "note": "Comcast Slips as KeyBanc Cuts to Underweight on Broadband Share Losses; AT&T and Verizon H",
    "age_days": 69
@@ -8833,8 +8822,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 220.08313,
-   "last_price": 90.07,
-   "pct": -59.07455514650306,
+   "last_price": 95.4148,
+   "pct": -56.646018256828675,
    "outcome": "faded",
    "note": "Stock Market Today: Dow Rises On U.S.-Iran Peace Hopes; Software Name Soars On Anthropic D",
    "age_days": 69,
@@ -8857,8 +8846,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 224.395,
-   "last_price": 151.72000122070312,
-   "pct": -32.38708472973858,
+   "last_price": 147.89999389648438,
+   "pct": -34.08944321554207,
    "outcome": "faded",
    "note": "AMD CEO Lisa Su is having a September to remember",
    "age_days": 69
@@ -8868,8 +8857,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1082.280029296875,
-   "last_price": 719.510009765625,
-   "pct": -33.51905326821293,
+   "last_price": 737.5599975585938,
+   "pct": -31.85127900421812,
    "outcome": "faded",
    "note": "Stock Market Today: Dow Gains 400 Points On U.S-Iran Peace Hopes; Micron Rises (Live Cover",
    "age_days": 69
@@ -8923,8 +8912,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 121.44000244140625,
-   "last_price": 139.30999755859375,
-   "pct": 14.715081322408254,
+   "last_price": 138.83999633789062,
+   "pct": 14.328057927106617,
    "outcome": "worked",
    "note": "America Needs More Electricity. Here\u2019s What It Could Mean for DTE Energy",
    "age_days": 69
@@ -8967,8 +8956,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 219.202499,
-   "last_price": 90.07,
-   "pct": -58.91013997974539,
+   "last_price": 95.4148,
+   "pct": -56.47184660974143,
    "outcome": "faded",
    "note": "Stock Market Today: Nasdaq Trims Losses As Yields, Oil Jump; Costco Slides (Live Coverage)",
    "age_days": 70,
@@ -9046,8 +9035,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 338.5150146484375,
-   "last_price": 291.6300048828125,
-   "pct": -13.850200947310153,
+   "last_price": 290.260009765625,
+   "pct": -14.254908289054006,
    "outcome": "faded",
    "note": "This is Humanity's Last Decision",
    "age_days": 70
@@ -9057,8 +9046,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 121.88999938964844,
-   "last_price": 139.30999755859375,
-   "pct": 14.291572939678524,
+   "last_price": 138.83999633789062,
+   "pct": 13.90597836829727,
    "outcome": "worked",
    "note": "Can PPL's Financing Strategy Support Growth and Capital Investments?",
    "age_days": 70
@@ -9101,8 +9090,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 225.51,
-   "last_price": 151.72000122070312,
-   "pct": -32.72138653687059,
+   "last_price": 147.89999389648438,
+   "pct": -34.41532796927658,
    "outcome": "faded",
    "note": "How Qualcomm is targeting agentic AI with its 2 new smartphone chips",
    "age_days": 71
@@ -9123,8 +9112,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1077.739990234375,
-   "last_price": 719.510009765625,
-   "pct": -33.23899861884554,
+   "last_price": 737.5599975585938,
+   "pct": -31.564198763915464,
    "outcome": "faded",
    "note": "AI magic sends markets higher, plus one-on-one with IBM vice chair",
    "age_days": 71
@@ -9200,8 +9189,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 340.7300109863281,
-   "last_price": 291.6300048828125,
-   "pct": -14.410238171091356,
+   "last_price": 290.260009765625,
+   "pct": -14.812314616668223,
    "outcome": "faded",
    "note": "Netflix has a big YouTube problem \u2014 and it's only getting worse",
    "age_days": 71
@@ -9222,8 +9211,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 772.8400268554688,
-   "last_price": 738.8599853515625,
-   "pct": -4.39677557102784,
+   "last_price": 734.3619995117188,
+   "pct": -4.9787829313537735,
    "outcome": "flat",
    "note": "Paramount Skydance Rises 4% on 12-State Settlement, Warner Bros. Discovery Holds Flat as $",
    "age_days": 72
@@ -9255,8 +9244,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 744.3078002929688,
-   "last_price": 666.260009765625,
-   "pct": -10.485956279999105,
+   "last_price": 666.02001953125,
+   "pct": -10.518199692506744,
    "outcome": "faded",
    "note": "Index Funds Are Being Forced to Buy SpaceX Whether They Want It or Not",
    "age_days": 72
@@ -9277,8 +9266,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 228.87,
-   "last_price": 151.72000122070312,
-   "pct": -33.709091964563676,
+   "last_price": 147.89999389648438,
+   "pct": -35.37816494233216,
    "outcome": "faded",
    "note": "Should investors play AI bottlenecks over social media stocks?",
    "age_days": 72
@@ -9299,8 +9288,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1096.1600341796875,
-   "last_price": 719.510009765625,
-   "pct": -34.36086088432598,
+   "last_price": 737.5599975585938,
+   "pct": -32.71420462701438,
    "outcome": "faded",
    "note": "AMD\u2019s path to $1T market cap: A timeline of CEO Lisa Su\u2019s big wins",
    "age_days": 72
@@ -9365,8 +9354,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 125.63999938964844,
-   "last_price": 139.30999755859375,
-   "pct": 10.880291495824054,
+   "last_price": 138.83999633789062,
+   "pct": 10.506205836013196,
    "outcome": "worked",
    "note": "DTE Energy Co's Dividend Analysis",
    "age_days": 72
@@ -9398,8 +9387,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 772.5999755859375,
-   "last_price": 738.8599853515625,
-   "pct": -4.367071097664311,
+   "last_price": 734.3619995117188,
+   "pct": -4.949259291034689,
    "outcome": "flat",
    "note": "S&P 500 Will \u2018Easily\u2019 Top 8,000 Before Historic Crash, \u2018Black Swan\u2019 Fund Manager Says",
    "age_days": 73
@@ -9431,8 +9420,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1039.010009765625,
-   "last_price": 719.510009765625,
-   "pct": -30.75042559715775,
+   "last_price": 737.5599975585938,
+   "pct": -29.013196155350897,
    "outcome": "faded",
    "note": "Why Micron and Dell stocks may have more juice than Nvidia",
    "age_days": 73
@@ -9508,8 +9497,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 217.063751,
-   "last_price": 90.07,
-   "pct": -58.50527801853015,
+   "last_price": 95.4148,
+   "pct": -56.04295993208005,
    "outcome": "faded",
    "note": "Stock Market Today: Dow Pressured Hit 5%; Two Healthcare Names Shine In IBD 50 (Live Cover",
    "age_days": 76,
@@ -9521,8 +9510,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 219.345,
-   "last_price": 151.72000122070312,
-   "pct": -30.83042639645165,
+   "last_price": 147.89999389648438,
+   "pct": -32.571978437400276,
    "outcome": "faded",
    "note": "S&P 500 wavers after best one-day rally in six weeks: AlphaCheck",
    "age_days": 76
@@ -9554,8 +9543,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 991.4400024414062,
-   "last_price": 719.510009765625,
-   "pct": -27.427781006027363,
+   "last_price": 737.5599975585938,
+   "pct": -25.60719804099459,
    "outcome": "faded",
    "note": "Micron Technology Sees Extended DRAM Upcycle on AI Demand, RBC Says",
    "age_days": 76
@@ -9631,8 +9620,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 761.9500122070312,
-   "last_price": 738.8599853515625,
-   "pct": -3.030386047056707,
+   "last_price": 734.3619995117188,
+   "pct": -3.6207116284967653,
    "outcome": "flat",
    "note": "The Strategist Who Wanted 8,400 on the S&P 500 Just Cut His Number, and It Is Not Because ",
    "age_days": 77
@@ -9664,8 +9653,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 716.1199951171875,
-   "last_price": 666.260009765625,
-   "pct": -6.962518249948222,
+   "last_price": 666.02001953125,
+   "pct": -6.996030822702978,
    "outcome": "flat",
    "note": "AI Server Stocks Rally as the Hardware Bid Broadens: Hewlett Packard Enterprise Jumps 9%, ",
    "age_days": 77
@@ -9675,8 +9664,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 219.088,
-   "last_price": 151.72000122070312,
-   "pct": -30.749287400175668,
+   "last_price": 147.89999389648438,
+   "pct": -32.492882359378704,
    "outcome": "faded",
    "note": "AI industry is just following Jensen Huang's lead, Salesforce CEO explains",
    "age_days": 77
@@ -9719,8 +9708,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 977.6500244140625,
-   "last_price": 719.510009765625,
-   "pct": -26.404133197168306,
+   "last_price": 737.5599975585938,
+   "pct": -24.55787049147393,
    "outcome": "faded",
    "note": "Micron Sends Fresh Signal to AI Chip Investors",
    "age_days": 77
@@ -9785,8 +9774,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 752.219970703125,
-   "last_price": 738.8599853515625,
-   "pct": -1.7760742697477812,
+   "last_price": 734.3619995117188,
+   "pct": -2.374035772370389,
    "outcome": "flat",
    "note": "The $75,000 Retirement Budget That JEPQ May Struggle to Support in 10 Years",
    "age_days": 78
@@ -9807,8 +9796,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 702.97998046875,
-   "last_price": 666.260009765625,
-   "pct": -5.22347317467561,
+   "last_price": 666.02001953125,
+   "pct": -5.257612160285836,
    "outcome": "flat",
    "note": "The $75,000 Retirement Budget That JEPQ May Struggle to Support in 10 Years",
    "age_days": 78
@@ -9840,8 +9829,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 930.3499755859375,
-   "last_price": 719.510009765625,
-   "pct": -22.66243578794365,
+   "last_price": 737.5599975585938,
+   "pct": -20.722306990541274,
    "outcome": "faded",
    "note": "SK Hynix stock jumps as memory maker responds to report of potential deal with Intel",
    "age_days": 78
@@ -9873,8 +9862,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 131.5,
-   "last_price": 139.30999755859375,
-   "pct": 5.93916164151616,
+   "last_price": 138.83999633789062,
+   "pct": 5.581746264555608,
    "outcome": "flat",
    "note": "Forget NVDA: Peter Thiel's New $419 Million Portfolio Bets Big on the Power Behind AI",
    "age_days": 78
@@ -9906,8 +9895,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 757.6199951171875,
-   "last_price": 738.8599853515625,
-   "pct": -2.4761766963031686,
+   "last_price": 734.3619995117188,
+   "pct": -3.069876158940504,
    "outcome": "flat",
    "note": "TeraWulf Falls 5% as AI Infrastructure Names Extend a Month-Long Slide; IREN Drops 4%, App",
    "age_days": 79
@@ -9950,8 +9939,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 212.3699951171875,
-   "last_price": 151.72000122070312,
-   "pct": -28.558645425883828,
+   "last_price": 147.89999389648438,
+   "pct": -30.357396385081636,
    "outcome": "faded",
    "note": "Are software stocks still in the crosshairs after AI warnings shake tech?",
    "age_days": 79
@@ -10016,8 +10005,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 130.27499389648438,
-   "last_price": 139.30999755859375,
-   "pct": 6.935332247482988,
+   "last_price": 138.83999633789062,
+   "pct": 6.574556010504934,
    "outcome": "flat",
    "note": "Forget NVDA: Peter Thiel's New $419 Million Portfolio Bets Big on the Power Behind AI",
    "age_days": 79
@@ -10049,8 +10038,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 762.5700073242188,
-   "last_price": 738.8599853515625,
-   "pct": -3.109225611410069,
+   "last_price": 734.3619995117188,
+   "pct": -3.6990712382564137,
    "outcome": "flat",
    "note": "AeroVironment Rises 6% as Post-Earnings Recovery Outpaces Drone Group; Ondas Ticks Up, Red",
    "age_days": 80
@@ -10071,8 +10060,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 711.5100708007812,
-   "last_price": 666.260009765625,
-   "pct": -6.359721793428558,
+   "last_price": 666.02001953125,
+   "pct": -6.393451496523962,
    "outcome": "flat",
    "note": "Marvell Falls 7% as AI Pacing Debate Collides With Fed Week; Broadcom Drops 4%, NVIDIA Pul",
    "age_days": 80
@@ -10093,8 +10082,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 212.10169982910156,
-   "last_price": 151.72000122070312,
-   "pct": -28.468276613082438,
+   "last_price": 147.89999389648438,
+   "pct": -30.269302878924098,
    "outcome": "faded",
    "note": "Stock market today: Dow, S&P 500, Nasdaq fall as Anthropic's AI warning spooks tech trader",
    "age_days": 80
@@ -10104,8 +10093,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 924.6500244140625,
-   "last_price": 719.510009765625,
-   "pct": -22.185692881848112,
+   "last_price": 737.5599975585938,
+   "pct": -20.233604273576375,
    "outcome": "faded",
    "note": "Tech pulls back on AI concerns, cybersecurity takes a step up",
    "age_days": 80
@@ -10148,8 +10137,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 764.7150268554688,
-   "last_price": 738.8599853515625,
-   "pct": -3.3810034582716337,
+   "last_price": 734.3619995117188,
+   "pct": -3.969194572854487,
    "outcome": "flat",
    "note": "Chewy Slides 6% on Second Downgrade in Two Days as JPMorgan Cuts Target to $24; Petco Stay",
    "age_days": 83
@@ -10170,8 +10159,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 204.1875,
-   "last_price": 90.07,
-   "pct": -55.88858279767371,
+   "last_price": 95.4148,
+   "pct": -53.270988674625045,
    "outcome": "faded",
    "note": "Storage Stocks Slide as Profit Taking Follows Big Run: Seagate Falls 4%, SanDisk Drops 3%,",
    "age_days": 83,
@@ -10183,8 +10172,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 715.8200073242188,
-   "last_price": 666.260009765625,
-   "pct": -6.923527849389431,
+   "last_price": 666.02001953125,
+   "pct": -6.957054466684203,
    "outcome": "flat",
    "note": "\u2018The Largest IPO Ever, Surpassing SpaceX\u2019: Anthropic Is Up Next",
    "age_days": 83
@@ -10205,8 +10194,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 219.93,
-   "last_price": 151.72000122070312,
-   "pct": -31.01441312203741,
+   "last_price": 147.89999389648438,
+   "pct": -32.75133274383469,
    "outcome": "faded",
    "note": "Tech stocks rally as oil prices fall, inflation remains sticky: AlphaCheck",
    "age_days": 83
@@ -10227,8 +10216,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 975.260009765625,
-   "last_price": 719.510009765625,
-   "pct": -26.223775961188235,
+   "last_price": 737.5599975585938,
+   "pct": -24.372988723710247,
    "outcome": "faded",
    "note": "Applied Materials vs. Micron Technology: Which Technology Stock Is a Better Buy in 2026?",
    "age_days": 83
@@ -10249,8 +10238,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 133.13499450683594,
-   "last_price": 139.30999755859375,
-   "pct": 4.638151730603595,
+   "last_price": 138.83999633789062,
+   "pct": 4.285125674273234,
    "outcome": "flat",
    "note": "DTE Energy (DTE) Down 4.1% Since Last Earnings Report: Can It Rebound?",
    "age_days": 83
@@ -10293,8 +10282,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 757.489990234375,
-   "last_price": 738.8599853515625,
-   "pct": -2.4594390847393495,
+   "last_price": 734.3619995117188,
+   "pct": -3.0532404415667878,
    "outcome": "flat",
    "note": "Fitch Says AI Bust Could Crash US Stocks 35%, Trigger Recession",
    "age_days": 84
@@ -10326,8 +10315,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 218.38,
-   "last_price": 151.72000122070312,
-   "pct": -30.524772771909912,
+   "last_price": 147.89999389648438,
+   "pct": -32.27402056210075,
    "outcome": "faded",
    "note": "Treasury yields rise as investors raise bets on Fed rate hike: AlphaCheck",
    "age_days": 84
@@ -10381,8 +10370,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 134.97999572753906,
-   "last_price": 139.30999755859375,
-   "pct": 3.207884107356855,
+   "last_price": 138.83999633789062,
+   "pct": 2.85968345868308,
    "outcome": "flat",
    "note": "DTE Energy (DTE) Down 4.1% Since Last Earnings Report: Can It Rebound?",
    "age_days": 84
@@ -10425,8 +10414,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 761.9199829101562,
-   "last_price": 738.8599853515625,
-   "pct": -3.0265642161682127,
+   "last_price": 734.3619995117188,
+   "pct": -3.6169130639125227,
    "outcome": "flat",
    "note": "SanDisk at $1,740: The Price of Momentum.",
    "age_days": 85
@@ -10447,8 +10436,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 716.280029296875,
-   "last_price": 666.260009765625,
-   "pct": -6.9833050602222375,
+   "last_price": 666.02001953125,
+   "pct": -7.016810145462515,
    "outcome": "flat",
    "note": "Apple Unveils Its First Foldable iPhone Today: The ETFs That Will Feel It Most",
    "age_days": 85
@@ -10458,8 +10447,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 224.3800048828125,
-   "last_price": 151.72000122070312,
-   "pct": -32.3825662184372,
+   "last_price": 147.89999389648438,
+   "pct": -34.085038471352,
    "outcome": "faded",
    "note": "CoreWeave struggling to keep up with demand for Nvidia chips, CEO says",
    "age_days": 85
@@ -10480,8 +10469,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1024.010009765625,
-   "last_price": 719.510009765625,
-   "pct": -29.73603745042432,
+   "last_price": 737.5599975585938,
+   "pct": -27.97336056046892,
    "outcome": "faded",
    "note": "Zacks.com featured highlights include The Allstate, Arista Networks, Ross Stores, Gartner ",
    "age_days": 85
@@ -10524,8 +10513,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 331.04010009765625,
-   "last_price": 291.6300048828125,
-   "pct": -11.904930914175607,
+   "last_price": 290.260009765625,
+   "pct": -12.318776583260213,
    "outcome": "faded",
    "note": "A foldable iPhone is nice, but Apple still needs to improve its AI user experience",
    "age_days": 85
@@ -10568,8 +10557,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 768.1901245117188,
-   "last_price": 738.8599853515625,
-   "pct": -3.8180833395637874,
+   "last_price": 734.3619995117188,
+   "pct": -4.403613626444628,
    "outcome": "flat",
    "note": "Bloom Energy Surges 8% as S&P 500 Swaps It In for Trade Desk; TTD Stock Slips 2%",
    "age_days": 86
@@ -10590,8 +10579,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 220.672501,
-   "last_price": 90.07,
-   "pct": -59.183858617707884,
+   "last_price": 95.4148,
+   "pct": -56.76180785208032,
    "outcome": "faded",
    "note": "Bond yield worries persist as oil edges higher: AlphaCheck",
    "age_days": 86,
@@ -10614,8 +10603,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 227.27999877929688,
-   "last_price": 151.72000122070312,
-   "pct": -33.24533525361695,
+   "last_price": 147.89999389648438,
+   "pct": -34.92608470131833,
    "outcome": "faded",
    "note": "What investors 'really' need to see from Oracle earnings this week",
    "age_days": 86
@@ -10658,8 +10647,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1026.0400390625,
-   "last_price": 719.510009765625,
-   "pct": -29.875055322105524,
+   "last_price": 737.5599975585938,
+   "pct": -28.115865903975102,
    "outcome": "faded",
    "note": "Stock Market Today: Dow Dives, Oil Spikes After Saudi Attacks; Amgen Swoons On These Resul",
    "age_days": 86
@@ -10702,8 +10691,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 770.1900024414062,
-   "last_price": 738.8599853515625,
-   "pct": -4.067829625226437,
+   "last_price": 734.3619995117188,
+   "pct": -4.651839522211039,
    "outcome": "flat",
    "note": "IBB Just Beat the S&P 500 by 22 Points in Three Months. Are You Late to the Party?",
    "age_days": 87
@@ -10724,8 +10713,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 230.36,
-   "last_price": 151.72000122070312,
-   "pct": -34.137870628276126,
+   "last_price": 147.89999389648438,
+   "pct": -35.79614781364631,
    "outcome": "faded",
    "note": "Jensen Huang Declares \u201cAGI Has Arrived\u201d \u2014 Powered by 100,000+ Nvidia Grace Blackwell GPUs",
    "age_days": 87
@@ -10779,8 +10768,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 136.0800018310547,
-   "last_price": 139.30999755859375,
-   "pct": 2.3736005908856095,
+   "last_price": 138.83999633789062,
+   "pct": 2.0282146308775855,
    "outcome": "flat",
    "note": "DTE Energy (DTE) Down 4.1% Since Last Earnings Report: Can It Rebound?",
    "age_days": 87
@@ -10823,8 +10812,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 769.52001953125,
-   "last_price": 738.8599853515625,
-   "pct": -3.9843062430479628,
+   "last_price": 734.3619995117188,
+   "pct": -4.568824608480961,
    "outcome": "flat",
    "note": "Adobe Sinks 7% as Internal CEO Pick Lands Ahead of Earnings, Workday Falls 4%",
    "age_days": 90
@@ -10845,8 +10834,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 214.283752,
-   "last_price": 90.07,
-   "pct": -57.96694842266903,
+   "last_price": 95.4148,
+   "pct": -55.472685581872774,
    "outcome": "faded",
    "note": "Micron, SanDisk Lead Memory Chip Stocks Rally on Strong AI Demand",
    "age_days": 90,
@@ -10858,8 +10847,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 232.1499,
-   "last_price": 151.72000122070312,
-   "pct": -34.64567453154056,
+   "last_price": 147.89999389648438,
+   "pct": -36.2911662264406,
    "outcome": "faded",
    "note": "Tech stocks today: Tesla's Cybercab event fails to impress, Feds launch investigation into",
    "age_days": 90
@@ -10880,8 +10869,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 998.2100219726562,
-   "last_price": 719.510009765625,
-   "pct": -27.91997736671348,
+   "last_price": 737.5599975585938,
+   "pct": -26.111741885637212,
    "outcome": "faded",
    "note": "WDC Stock's Big Rally: Buy, Sell, or Hold After a 70% 6-Month Surge?",
    "age_days": 90
@@ -10913,8 +10902,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 136.0800018310547,
-   "last_price": 139.30999755859375,
-   "pct": 2.3736005908856095,
+   "last_price": 138.83999633789062,
+   "pct": 2.0282146308775855,
    "outcome": "flat",
    "note": "DTE Energy (DTE) Down 4.1% Since Last Earnings Report: Can It Rebound?",
    "age_days": 90
@@ -10979,8 +10968,8 @@
    "sym": "SNOW",
    "name": "Snowflake",
    "flag_price": 371.0199890136719,
-   "last_price": 298.75,
-   "pct": -19.478731915710547,
+   "last_price": 290.70001220703125,
+   "pct": -21.64842304592944,
    "outcome": "faded",
    "note": "Stocks edge up as Nvidia leads tech higher following Hugging Face deal announcement: Alpha",
    "age_days": 91
@@ -10990,8 +10979,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 717.6699829101562,
-   "last_price": 666.260009765625,
-   "pct": -7.163455957299967,
+   "last_price": 666.02001953125,
+   "pct": -7.196896151273505,
    "outcome": "flat",
    "note": "Retired Before Nvidia Made Everyone Rich? These 3 ETFs Put the Next Wave in Your IRA Witho",
    "age_days": 91
@@ -11001,8 +10990,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 226.5800018310547,
-   "last_price": 151.72000122070312,
-   "pct": -33.039103188890245,
+   "last_price": 147.89999389648438,
+   "pct": -34.72504514905806,
    "outcome": "faded",
    "note": "How Nvidia's latest deal continues to target all points of the AI trade",
    "age_days": 91
@@ -11111,8 +11100,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 226.9949951171875,
-   "last_price": 151.72000122070312,
-   "pct": -33.161521406065894,
+   "last_price": 147.89999389648438,
+   "pct": -34.844381119447085,
    "outcome": "faded",
    "note": "Dell's revenue guidance exceeded Wall Street forecasts and then some",
    "age_days": 92
@@ -11144,8 +11133,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 944.0599975585938,
-   "last_price": 719.510009765625,
-   "pct": -23.785563245309724,
+   "last_price": 737.5599975585938,
+   "pct": -21.873609784761953,
    "outcome": "faded",
    "note": "Everyone\u2019s Talking About These Stocks. Here\u2019s What I See.",
    "age_days": 92
@@ -11199,8 +11188,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 763.5700073242188,
-   "last_price": 738.8599853515625,
-   "pct": -3.236117413679942,
+   "last_price": 734.3619995117188,
+   "pct": -3.825190556508857,
    "outcome": "flat",
    "note": "Stock Market Today: Nasdaq Sinks As Crude Prices Climb; These Oil Names Breakout (Live Cov",
    "age_days": 93
@@ -11210,8 +11199,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 196.420624,
-   "last_price": 90.07,
-   "pct": -54.14432651430738,
+   "last_price": 95.4148,
+   "pct": -51.423227328714724,
    "outcome": "faded",
    "note": "Nvidia, Medtronic, Robinhood, Novartis, Fervo Energy, and More Stocks That Explain Today\u2019s",
    "age_days": 93,
@@ -11223,8 +11212,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 710.2249755859375,
-   "last_price": 666.260009765625,
-   "pct": -6.190287209210192,
+   "last_price": 666.02001953125,
+   "pct": -6.224077943502099,
    "outcome": "flat",
    "note": "Stock Market Today: Nasdaq Sinks As Crude Prices Climb; These Oil Names Breakout (Live Cov",
    "age_days": 93
@@ -11256,8 +11245,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 218.88,
-   "last_price": 151.72000122070312,
-   "pct": -30.68347897445946,
+   "last_price": 147.89999389648438,
+   "pct": -32.42873085869683,
    "outcome": "faded",
    "note": "Nvidia makes its biggest investment abroad with Mediatek: Why it's a uniquely important de",
    "age_days": 93
@@ -11344,8 +11333,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 766.6699829101562,
-   "last_price": 738.8599853515625,
-   "pct": -3.627375295564783,
+   "last_price": 734.3619995117188,
+   "pct": -4.21406656300819,
    "outcome": "flat",
    "note": "IREN Climbs 4% as Co-CEO Says Debt and Prepayments Can Fund FY27 Capex, TeraWulf Slips",
    "age_days": 94
@@ -11366,8 +11355,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 195.837494,
-   "last_price": 90.07,
-   "pct": -54.00778565926707,
+   "last_price": 95.4148,
+   "pct": -51.278584069299825,
    "outcome": "faded",
    "note": "Dow Jones Futures: Trump's Iran Warning Sparks Stock Market Losses; Elon Musk-Led SpaceX, ",
    "age_days": 94,
@@ -11379,8 +11368,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 219.63009643554688,
-   "last_price": 151.72000122070312,
-   "pct": -30.9202137216075,
+   "last_price": 147.89999389648438,
+   "pct": -32.659505096612556,
    "outcome": "faded",
    "note": "Tech stocks today: Apple stock slips as Tim Cook prepares to step down",
    "age_days": 94
@@ -11412,8 +11401,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 948.77001953125,
-   "last_price": 719.510009765625,
-   "pct": -24.16391802503344,
+   "last_price": 737.5599975585938,
+   "pct": -22.261456161631966,
    "outcome": "faded",
    "note": "Micron Is Stuck Below $971. A Breakout Could Open the Door to $1,057",
    "age_days": 94
@@ -11445,8 +11434,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 769.3499755859375,
-   "last_price": 738.8599853515625,
-   "pct": -3.963084578140631,
+   "last_price": 734.3619995117188,
+   "pct": -4.547732135504636,
    "outcome": "flat",
    "note": "$40 Trillion US Debt Is 72 Times Mount Everest in Cash: Market Strategist Says the Number ",
    "age_days": 97
@@ -11489,8 +11478,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 227.98,
-   "last_price": 151.72000122070312,
-   "pct": -33.450302122684825,
+   "last_price": 147.89999389648438,
+   "pct": -35.125890913025536,
    "outcome": "faded",
    "note": "Just how big of a problem area is China for Nvidia?",
    "age_days": 97
@@ -11522,8 +11511,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 935.3900146484375,
-   "last_price": 719.510009765625,
-   "pct": -23.07914361946125,
+   "last_price": 737.5599975585938,
+   "pct": -21.149468563035427,
    "outcome": "faded",
    "note": "Why Nvidia probably just lit a new fire under these once-hot trades",
    "age_days": 97
@@ -11544,8 +11533,8 @@
    "sym": "IREN",
    "name": "Iris Energy",
    "flag_price": 40.529998779296875,
-   "last_price": 16.260000228881836,
-   "pct": -59.88156743496472,
+   "last_price": 15.8501,
+   "pct": -60.89291764771435,
    "outcome": "faded",
    "note": "Nasdaq Futures Sink While S&P 500, Dow Futures Gain Ahead Of Fed Chief Warsh\u2019s Jackson Hol",
    "age_days": 97
@@ -11555,8 +11544,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 135.86000061035156,
-   "last_price": 139.30999755859375,
-   "pct": 2.539376514605523,
+   "last_price": 138.83999633789062,
+   "pct": 2.193431263176373,
    "outcome": "flat",
    "note": "DTE Energy (DTE) Down 4.1% Since Last Earnings Report: Can It Rebound?",
    "age_days": 97
@@ -11577,8 +11566,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 185.618744,
-   "last_price": 90.07,
-   "pct": -51.47580569772631,
+   "last_price": 95.4148,
+   "pct": -48.59635511810165,
    "outcome": "faded",
    "note": "Stock Market Today: Nasdaq Up, Nvidia Teases New Entry As Salesforce Nears Buy Point (Live",
    "age_days": 98,
@@ -11612,8 +11601,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 227.98,
-   "last_price": 151.72000122070312,
-   "pct": -33.450302122684825,
+   "last_price": 147.89999389648438,
+   "pct": -35.125890913025536,
    "outcome": "faded",
    "note": "Just how big of a problem area is China for Nvidia?",
    "age_days": 98
@@ -11634,8 +11623,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 935.3900146484375,
-   "last_price": 719.510009765625,
-   "pct": -23.07914361946125,
+   "last_price": 737.5599975585938,
+   "pct": -21.149468563035427,
    "outcome": "faded",
    "note": "Why Nvidia probably just lit a new fire under these once-hot trades",
    "age_days": 98
@@ -11656,8 +11645,8 @@
    "sym": "IREN",
    "name": "Iris Energy",
    "flag_price": 40.529998779296875,
-   "last_price": 16.260000228881836,
-   "pct": -59.88156743496472,
+   "last_price": 15.8501,
+   "pct": -60.89291764771435,
    "outcome": "faded",
    "note": "Bitcoin Price Tests $80,000 In 'Powerful Setup.' IREN Tops Sales Views.",
    "age_days": 98
@@ -11678,8 +11667,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 765.6400756835938,
-   "last_price": 738.8599853515625,
-   "pct": -3.4977388439497403,
+   "last_price": 734.3619995117188,
+   "pct": -4.085219304116062,
    "outcome": "flat",
    "note": "NuScale Power Tumbles 7% Despite Deploying AI Tools, Oklo Slides 6%, Uranium Energy Dips",
    "age_days": 99
@@ -11700,8 +11689,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 187.3125,
-   "last_price": 90.07,
-   "pct": -51.91458124791458,
+   "last_price": 95.4148,
+   "pct": -49.06116783450117,
    "outcome": "faded",
    "note": "Stocks in holding pattern ahead of Nvidia earnings: AlphaCheck",
    "age_days": 99,
@@ -11724,8 +11713,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 213.0500030517578,
-   "last_price": 151.72000122070312,
-   "pct": -28.786670242926647,
+   "last_price": 147.89999389648438,
+   "pct": -30.579679991577407,
    "outcome": "faded",
    "note": "Nvidia earnings, PCE data: What investors need to watch Wednesday",
    "age_days": 99
@@ -11746,8 +11735,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 938.4000244140625,
-   "last_price": 719.510009765625,
-   "pct": -23.325874781931358,
+   "last_price": 737.5599975585938,
+   "pct": -21.40238934678986,
    "outcome": "faded",
    "note": "Why the sustainability of the AI boom could be in focus after Nvidia's earnings call",
    "age_days": 99
@@ -11834,8 +11823,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 763.469970703125,
-   "last_price": 738.8599853515625,
-   "pct": -3.2234385497700315,
+   "last_price": 734.3619995117188,
+   "pct": -3.8125888781976562,
    "outcome": "flat",
    "note": "Intel\u2019s Skid Continues: One of The Biggest Global Banks Says It Will Provide 130% Returns ",
    "age_days": 100
@@ -11856,8 +11845,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 186.639999,
-   "last_price": 90.07,
-   "pct": -51.741319930032795,
+   "last_price": 95.4148,
+   "pct": -48.87762510114458,
    "outcome": "faded",
    "note": "Stock market today: S&P 500, Nasdaq fall as chip stocks sink, US unveils new Iran sanction",
    "age_days": 100,
@@ -11869,8 +11858,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 709.969970703125,
-   "last_price": 666.260009765625,
-   "pct": -6.156592918178139,
+   "last_price": 666.02001953125,
+   "pct": -6.190395789324551,
    "outcome": "flat",
    "note": "SpaceX Rises 3% as Musk Pulls the NVIDIA Orbital Data Center Into 2027, JPMorgan Sees 75% ",
    "age_days": 100
@@ -11880,8 +11869,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 208.47999572753906,
-   "last_price": 151.72000122070312,
-   "pct": -27.22563107734094,
+   "last_price": 147.89999389648438,
+   "pct": -29.057944681765168,
    "outcome": "faded",
    "note": "Earnings live updates: Dick's Sporting Goods stock tanks after retailer slashes outlook am",
    "age_days": 100
@@ -11902,8 +11891,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 910.4299926757812,
-   "last_price": 719.510009765625,
-   "pct": -20.970309023875263,
+   "last_price": 737.5599975585938,
+   "pct": -18.98773068856369,
    "outcome": "faded",
    "note": "Stock market today: S&P 500, Nasdaq fall as chip stocks sink, US unveils new Iran sanction",
    "age_days": 100
@@ -11979,8 +11968,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 765.719970703125,
-   "last_price": 738.8599853515625,
-   "pct": -3.507807864394372,
+   "last_price": 734.3619995117188,
+   "pct": -4.095227027004622,
    "outcome": "flat",
    "note": "This Fund Pays 400% of the S&P\u2019s Dividend and Still Beat Half of Wall Street This Year",
    "age_days": 101
@@ -11990,8 +11979,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 186.115005,
-   "last_price": 90.07,
-   "pct": -51.60519163943821,
+   "last_price": 95.4148,
+   "pct": -48.733418887961236,
    "outcome": "faded",
    "note": "Stock market today: S&P 500, Nasdaq slip as tech stocks sag, US-Canada trade spat escalate",
    "age_days": 101,
@@ -12025,8 +12014,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 214.72000122070312,
-   "last_price": 151.72000122070312,
-   "pct": -29.34053634586399,
+   "last_price": 147.89999389648438,
+   "pct": -31.119600849637113,
    "outcome": "faded",
    "note": "Nvidia, software giants' earnings: What to watch the week of August 24th",
    "age_days": 101
@@ -12047,8 +12036,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 966.780029296875,
-   "last_price": 719.510009765625,
-   "pct": -25.576657775097594,
+   "last_price": 737.5599975585938,
+   "pct": -23.70963660730452,
    "outcome": "faded",
    "note": "Prediction: If You Invest $10,000 in Micron Stock Today, It Will Be Worth This Much by 203",
    "age_days": 101
@@ -12113,8 +12102,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 762.5999755859375,
-   "last_price": 738.8599853515625,
-   "pct": -3.1130331752416556,
+   "last_price": 734.3619995117188,
+   "pct": -3.702855622637849,
    "outcome": "flat",
    "note": "Dividend Tourists Find Way To Triple S&P 500's Puny Yield",
    "age_days": 104
@@ -12146,8 +12135,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 710.9299926757812,
-   "last_price": 666.260009765625,
-   "pct": -6.283316693677311,
+   "last_price": 666.02001953125,
+   "pct": -6.317073918277124,
    "outcome": "flat",
    "note": "US Stock Indices End Lower As Trump\u2019s \u2018Economic Warfare\u2019 Threats Push Yields, Oil Higher \u2014",
    "age_days": 104
@@ -12168,8 +12157,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 216.85,
-   "last_price": 151.72000122070312,
-   "pct": -30.034585556512276,
+   "last_price": 147.89999389648438,
+   "pct": -31.79617528407453,
    "outcome": "faded",
    "note": "Tech stocks today: Anthropic's IPO plans come into focus, Nvidia earnings provide next tes",
    "age_days": 104
@@ -12234,8 +12223,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 135.22000122070312,
-   "last_price": 139.30999755859375,
-   "pct": 3.024697752527766,
+   "last_price": 138.83999633789062,
+   "pct": 2.677115134231528,
    "outcome": "flat",
    "note": "Are Wall Street Analysts Predicting DTE Energy Stock Will Climb or Sink?",
    "age_days": 104
@@ -12311,8 +12300,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 710.9299926757812,
-   "last_price": 666.260009765625,
-   "pct": -6.283316693677311,
+   "last_price": 666.02001953125,
+   "pct": -6.317073918277124,
    "outcome": "flat",
    "note": "SK Hynix Climbs 4% on Record Buyback, Micron Ticks Up as Memory Defies the Tech Selloff",
    "age_days": 105
@@ -12322,8 +12311,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 217.56,
-   "last_price": 151.72000122070312,
-   "pct": -30.26291541611366,
+   "last_price": 147.89999389648438,
+   "pct": -32.01875625276504,
    "outcome": "faded",
    "note": "Is Nvidia stock too cheap right now?",
    "age_days": 105
@@ -12421,8 +12410,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 717.510009765625,
-   "last_price": 666.260009765625,
-   "pct": -7.142757495012625,
+   "last_price": 666.02001953125,
+   "pct": -7.1762051446772475,
    "outcome": "flat",
    "note": "Volatility Is Falling. It\u2019s a Good Time to Buy Options Again.",
    "age_days": 106
@@ -12432,8 +12421,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 219.74,
-   "last_price": 151.72000122070312,
-   "pct": -30.95476416642254,
+   "last_price": 147.89999389648438,
+   "pct": -32.69318563006991,
    "outcome": "faded",
    "note": "Nvidia stock's deep discount creates a 'compelling opportunity,' BofA says",
    "age_days": 106
@@ -12509,8 +12498,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 772.67,
-   "last_price": 738.8599853515625,
-   "pct": -4.375737979789232,
+   "last_price": 734.3619995117188,
+   "pct": -4.957873411453947,
    "outcome": "flat",
    "note": "Bitcoin Holds Near $64K, While Crypto Stocks Slide \u2013 Glassnode Says BTC Is Losing Ground T",
    "age_days": 107
@@ -12531,8 +12520,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 223.35625,
-   "last_price": 90.07,
-   "pct": -59.67428715337045,
+   "last_price": 95.4148,
+   "pct": -57.281338668606764,
    "outcome": "faded",
    "note": "Tech searches for gains as stocks teeter at the open: AlphaCheck",
    "age_days": 107,
@@ -12544,8 +12533,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 717.510009765625,
-   "last_price": 666.260009765625,
-   "pct": -7.142757495012625,
+   "last_price": 666.02001953125,
+   "pct": -7.1762051446772475,
    "outcome": "flat",
    "note": "Stock Market Today: Nasdaq Hit Hard By Chip Names; Sandisk, Micron Slide As Biotech Soars ",
    "age_days": 107
@@ -12566,8 +12555,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 220.1,
-   "last_price": 151.72000122070312,
-   "pct": -31.067695946977224,
+   "last_price": 147.89999389648438,
+   "pct": -32.803274013410096,
    "outcome": "faded",
    "note": "Chip-stock bears are back in control. Here's how to play the downside with limited risk: A",
    "age_days": 107
@@ -12621,8 +12610,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 1011.75,
-   "last_price": 719.510009765625,
-   "pct": -28.88460491567828,
+   "last_price": 737.5599975585938,
+   "pct": -27.10056856351927,
    "outcome": "faded",
    "note": "Trump admin. urges Apple not to purchase Chinese memory chips, but this presents a problem",
    "age_days": 107
@@ -12665,8 +12654,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 776.3400268554688,
-   "last_price": 738.8599853515625,
-   "pct": -4.827786821158445,
+   "last_price": 734.3619995117188,
+   "pct": -5.407170298017502,
    "outcome": "flat",
    "note": "His Company Joined the S&P 500. His 401(k) Started Buying More of It Without Asking Him.",
    "age_days": 108
@@ -12687,8 +12676,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 205.138748,
-   "last_price": 90.07,
-   "pct": -56.093131659358676,
+   "last_price": 95.4148,
+   "pct": -53.487675570682526,
    "outcome": "faded",
    "note": "SanDisk extends rally, Snap faces fresh pressure in premarket trade",
    "age_days": 108,
@@ -12711,8 +12700,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 225.16000366210938,
-   "last_price": 151.72000122070312,
-   "pct": -32.61680638077062,
+   "last_price": 147.89999389648438,
+   "pct": -34.3133809331282,
    "outcome": "faded",
    "note": "Micron stock heats up again, crossing $1,000",
    "age_days": 108
@@ -12744,8 +12733,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 971.6599731445312,
-   "last_price": 719.510009765625,
-   "pct": -25.95043228578067,
+   "last_price": 737.5599975585938,
+   "pct": -24.092787812215033,
    "outcome": "faded",
    "note": "Micron stock heats up again, crossing $1,000",
    "age_days": 108
@@ -12788,8 +12777,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 777.8800048828125,
-   "last_price": 738.8599853515625,
-   "pct": -5.016200350480581,
+   "last_price": 734.3619995117188,
+   "pct": -5.5944368151807335,
    "outcome": "flat",
    "note": "Wall Street's riskiest trades are suddenly back on top: Chart of the Day",
    "age_days": 111
@@ -12810,8 +12799,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 191.013748,
-   "last_price": 90.07,
-   "pct": -52.846326014188264,
+   "last_price": 95.4148,
+   "pct": -50.04820281312945,
    "outcome": "faded",
    "note": "Dow Jones Futures: Sandisk, Memory Stocks Extend Gains; Applied Materials Tumbles",
    "age_days": 111,
@@ -12856,8 +12845,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 225.3,
-   "last_price": 151.72000122070312,
-   "pct": -32.658676777317744,
+   "last_price": 147.89999389648438,
+   "pct": -34.35419711651826,
    "outcome": "faded",
    "note": "Stock market today: Dow, S&P 500, Nasdaq futures waver after stocks hit record high",
    "age_days": 111
@@ -12889,8 +12878,8 @@
    "sym": "DTE",
    "name": "DTE Energy",
    "flag_price": 140.8699951171875,
-   "last_price": 139.30999755859375,
-   "pct": -1.1074022947867734,
+   "last_price": 138.83999633789062,
+   "pct": -1.4410441184498881,
    "outcome": "flat",
    "note": "Prediction: DTE Energy Will End The Year At This Price",
    "age_days": 111
@@ -12922,8 +12911,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 776.719970703125,
-   "last_price": 738.8599853515625,
-   "pct": -4.87434169064686,
+   "last_price": 734.3619995117188,
+   "pct": -5.453441753668537,
    "outcome": "flat",
    "note": "Meta Remains a Deeply Discounted Giant: Wall Street Expects 30% Gains, One Analyst Expects",
    "age_days": 112
@@ -12944,8 +12933,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 195.668747,
-   "last_price": 90.07,
-   "pct": -53.96812143944481,
+   "last_price": 95.4148,
+   "pct": -51.23656615432816,
    "outcome": "faded",
    "note": "Update: Equity Markets Mostly Higher Intraday Following Wholesale Inflation Report",
    "age_days": 112,
@@ -12968,8 +12957,8 @@
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "flag_price": 732.0700073242188,
-   "last_price": 666.260009765625,
-   "pct": -8.989577075986922,
+   "last_price": 666.02001953125,
+   "pct": -9.022359491872555,
    "outcome": "flat",
    "note": "Michael Burry Loads Up On QQQ Puts, Boosts MU Short As He Braces For \u2018Larger Fall\u2019 \u2014 Here\u2019",
    "age_days": 112
@@ -12990,8 +12979,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 224.09,
-   "last_price": 151.72000122070312,
-   "pct": -32.295059475789586,
+   "last_price": 147.89999389648438,
+   "pct": -33.99973497412452,
    "outcome": "faded",
    "note": "Nvidia partners with Goldman Sachs, BlackRock to fund AI build-out \u2014 but there's one big r",
    "age_days": 112
@@ -13023,8 +13012,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 911.2899780273438,
-   "last_price": 719.510009765625,
-   "pct": -21.04488942991144,
+   "last_price": 737.5599975585938,
+   "pct": -19.06418205594895,
    "outcome": "faded",
    "note": "AI infrastructure stocks surge after strong earnings from CoreWeave, Supermicro",
    "age_days": 112
@@ -13034,8 +13023,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 43.67,
-   "last_price": 16.260000228881836,
-   "pct": -62.766200529237835,
+   "last_price": 15.8501,
+   "pct": -63.70483169223724,
    "outcome": "faded",
    "note": "AI infrastructure stocks surge after strong earnings from CoreWeave, Supermicro",
    "age_days": 112
@@ -13089,8 +13078,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 168.036255,
-   "last_price": 90.07,
-   "pct": -46.39847216304601,
+   "last_price": 95.4148,
+   "pct": -43.21773000713448,
    "outcome": "faded",
    "note": "Sandisk (SNDK) Stock Looks Fairly Valued As Its 26x Run Cools",
    "age_days": 113,
@@ -13135,8 +13124,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 217.5,
-   "last_price": 151.72000122070312,
-   "pct": -30.243677599676722,
+   "last_price": 147.89999389648438,
+   "pct": -32.00000280621408,
    "outcome": "faded",
    "note": "Forget big tech: the real AI money is in plumbing",
    "age_days": 113
@@ -13168,8 +13157,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 932.0720825195312,
-   "last_price": 719.510009765625,
-   "pct": -22.805325547281598,
+   "last_price": 737.5599975585938,
+   "pct": -20.868781353813542,
    "outcome": "faded",
    "note": "AI infrastructure stocks surge after strong earnings from CoreWeave, Supermicro",
    "age_days": 113
@@ -13212,8 +13201,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 773.030029296875,
-   "last_price": 738.8599853515625,
-   "pct": -4.420273812181986,
+   "last_price": 734.3619995117188,
+   "pct": -5.002138121377708,
    "outcome": "flat",
    "note": "This Wall Street Pro Makes a Compelling Argument for 70% Gains on NXP Semiconductors Which",
    "age_days": 114
@@ -13289,8 +13278,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 217.48,
-   "last_price": 151.72000122070312,
-   "pct": -30.23726263532135,
+   "last_price": 147.89999389648438,
+   "pct": -31.99374935787917,
    "outcome": "faded",
    "note": "Intel's huge rally is helping pay for its AI comeback",
    "age_days": 114
@@ -13300,8 +13289,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 852.510009765625,
-   "last_price": 719.510009765625,
-   "pct": -15.600989839000814,
+   "last_price": 737.5599975585938,
+   "pct": -13.483714078458,
    "outcome": "faded",
    "note": "Elon Musk\u2019s Newest Factory is 15X The Size of The Pentagon. Micron and Memory Stocks Shoul",
    "age_days": 114
@@ -13377,8 +13366,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 773.260009765625,
-   "last_price": 738.8599853515625,
-   "pct": -4.4487008224425235,
+   "last_price": 734.3619995117188,
+   "pct": -5.030392075454184,
    "outcome": "flat",
    "note": "3 Beaten-Down Healthcare Stocks to Buy in August",
    "age_days": 115
@@ -13454,8 +13443,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 223.96,
-   "last_price": 151.72000122070312,
-   "pct": -32.25575941208112,
+   "last_price": 147.89999389648438,
+   "pct": -33.961424407713714,
    "outcome": "faded",
    "note": "3 Energy Stocks With Dividends That Have Never Been Cut",
    "age_days": 115
@@ -13465,8 +13454,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 877.5700073242188,
-   "last_price": 719.510009765625,
-   "pct": -18.011098401201213,
+   "last_price": 737.5599975585938,
+   "pct": -15.954283828879559,
    "outcome": "faded",
    "note": "Schwab: Retail investors want AI stocks on the cheap",
    "age_days": 115
@@ -13531,8 +13520,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 168.8125,
-   "last_price": 90.07,
-   "pct": -46.6449463161792,
+   "last_price": 95.4148,
+   "pct": -43.47883006293965,
    "outcome": "faded",
    "note": "Why the Sandisk post-earnings sell-off looks absurd",
    "age_days": 119,
@@ -13555,8 +13544,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 219.22,
-   "last_price": 151.72000122070312,
-   "pct": -30.79098566704538,
+   "last_price": 147.89999389648438,
+   "pct": -32.533530746973646,
    "outcome": "faded",
    "note": "Nvidia stock rises after Musk says SpaceX will exclusively use company's chips",
    "age_days": 119
@@ -13588,8 +13577,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 362.42999267578125,
-   "last_price": 291.6300048828125,
-   "pct": -19.534803747962506,
+   "last_price": 290.260009765625,
+   "pct": -19.91280643672261,
    "outcome": "faded",
    "note": "Tech stocks today: Google shakes up AI leadership, SpaceX plunges",
    "age_days": 119
@@ -13621,8 +13610,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 771.3300170898438,
-   "last_price": 738.8599853515625,
-   "pct": -4.209615990414537,
+   "last_price": 734.3619995117188,
+   "pct": -4.792762729188459,
    "outcome": "flat",
    "note": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Amid Corporate Earnings, Hormu",
    "age_days": 120
@@ -13643,8 +13632,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 177.036255,
-   "last_price": 90.07,
-   "pct": -49.123415426970034,
+   "last_price": 95.4148,
+   "pct": -46.10437280205685,
    "outcome": "faded",
    "note": "Sandisk stock steady ahead of AI highflier's earnings",
    "age_days": 120,
@@ -13678,8 +13667,8 @@
    "sym": "NVDA",
    "name": "NVIDIA",
    "flag_price": 211.94000244140625,
-   "last_price": 151.72000122070312,
-   "pct": -28.413702239789195,
+   "last_price": 147.89999389648438,
+   "pct": -30.21610257960935,
    "outcome": "faded",
    "note": "Nvidia stock rises, as Musk says SpaceX will exclusively use company's chips",
    "age_days": 120
@@ -13722,8 +13711,8 @@
    "sym": "GOOGL",
    "name": "Alphabet (Google)",
    "flag_price": 362.42999267578125,
-   "last_price": 291.6300048828125,
-   "pct": -19.534803747962506,
+   "last_price": 290.260009765625,
+   "pct": -19.91280643672261,
    "outcome": "faded",
    "note": "Tech stocks today: Google shakes up AI leadership, SpaceX plunges",
    "age_days": 120
@@ -13755,8 +13744,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 757.6699829101562,
-   "last_price": 738.8599853515625,
-   "pct": -2.482610896943006,
+   "last_price": 734.3619995117188,
+   "pct": -3.076271189854084,
    "outcome": "flat",
    "note": "S&P500, Nasdaq End Higher, Dow Hits Record High On Strong Mag 7 Performance And Falling Oi",
    "age_days": 121
@@ -13799,8 +13788,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 211.89,
-   "last_price": 151.72000122070312,
-   "pct": -28.39680908929013,
+   "last_price": 147.89999389648438,
+   "pct": -30.19963476497976,
    "outcome": "faded",
    "note": "Marvell, Sandisk, SK Hynix lead semiconductor stock rally as S&P 500 trades at record high",
    "age_days": 121
@@ -13821,8 +13810,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 829.5,
-   "last_price": 719.510009765625,
-   "pct": -13.259793879972875,
+   "last_price": 737.5599975585938,
+   "pct": -11.08378570722197,
    "outcome": "faded",
    "note": "Semiconductor stocks pare losses amid fears of increased competition from China",
    "age_days": 121
@@ -13887,8 +13876,8 @@
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "flag_price": 747.030029296875,
-   "last_price": 738.8599853515625,
-   "pct": -1.0936700835175754,
+   "last_price": 734.3619995117188,
+   "pct": -1.6957858838793596,
    "outcome": "flat",
    "note": "What's Inside URA Decides This Dip's Fate",
    "age_days": 122
@@ -13898,8 +13887,8 @@
    "sym": "SNDK",
    "name": "Sandisk",
    "flag_price": 151.853745,
-   "last_price": 90.07,
-   "pct": -40.68634922372182,
+   "last_price": 95.4148,
+   "pct": -37.16664676264652,
    "outcome": "faded",
    "note": "Dow Jones Futures Rise, Oil Prices Dive As Trump Shifts On Iran; SpaceX, AMD, Sandisk, Eli",
    "age_days": 122,
@@ -13955,8 +13944,8 @@
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "flag_price": 200.75,
-   "last_price": 151.72000122070312,
-   "pct": -24.42341159616283,
+   "last_price": 147.89999389648438,
+   "pct": -26.326279503619237,
    "outcome": "faded",
    "note": "Why Microsoft Stock Is Surging",
    "age_days": 122
@@ -13977,8 +13966,8 @@
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 823.030029296875,
-   "last_price": 719.510009765625,
-   "pct": -12.577915245654944,
+   "last_price": 737.5599975585938,
+   "pct": -10.384801124607735,
    "outcome": "faded",
    "note": "Micron Stock Falls. Here\u2019s What\u2019s Overshadowing Big Tech Spending.",
    "age_days": 122
@@ -13999,8 +13988,8 @@
    "sym": "IREN",
    "name": "IREN LIMITED",
    "flag_price": 36.8,
-   "last_price": 16.260000228881836,
-   "pct": -55.81521676934283,
+   "last_price": 15.8501,
+   "pct": -56.92907608695652,
    "outcome": "faded",
    "note": "Bitcoin Miner IREN Stock Surges 30% After CEO Says Demand Outstrips Supply",
    "age_days": 122
@@ -14055,8 +14044,8 @@
    "sym": "NVDA",
    "name": "",
    "flag_price": 196.22,
-   "last_price": 151.72000122070312,
-   "pct": -22.67862540989546,
+   "last_price": 147.89999389648438,
+   "pct": -24.625423556984824,
    "outcome": "faded",
    "simulated": false,
    "note": "from the sent digest",
@@ -14115,8 +14104,8 @@
    "sym": "SPY",
    "name": "",
    "flag_price": 736.05,
-   "last_price": 738.8599853515625,
-   "pct": 0.38176555282420294,
+   "last_price": 734.3619995117188,
+   "pct": -0.22933231278869703,
    "outcome": "flat",
    "simulated": true,
    "note": "judged by hand to fit the rule \u2014 never sent, not re-derived",
@@ -14127,8 +14116,8 @@
    "sym": "QQQ",
    "name": "",
    "flag_price": 679.17,
-   "last_price": 666.260009765625,
-   "pct": -1.9008481285061118,
+   "last_price": 666.02001953125,
+   "pct": -1.9361839405082615,
    "outcome": "flat",
    "simulated": true,
    "note": "judged by hand to fit the rule \u2014 never sent, not re-derived",
@@ -14139,8 +14128,8 @@
    "sym": "NVDA",
    "name": "",
    "flag_price": 194.89,
-   "last_price": 151.72000122070312,
-   "pct": -22.150956323719466,
+   "last_price": 147.89999389648438,
+   "pct": -24.111040127002727,
    "outcome": "faded",
    "simulated": true,
    "note": "judged by hand to fit the rule \u2014 never sent, not re-derived",
@@ -14187,8 +14176,8 @@
    "sym": "SPY",
    "name": "",
    "flag_price": 729.46,
-   "last_price": 738.8599853515625,
-   "pct": 1.288622453810005,
+   "last_price": 734.3619995117188,
+   "pct": 0.6720038811886482,
    "outcome": "flat",
    "simulated": false,
    "note": "from the sent digest",
@@ -14199,8 +14188,8 @@
    "sym": "SNDK",
    "name": "",
    "flag_price": 126.98625,
-   "last_price": 90.07,
-   "pct": -29.07106084320153,
+   "last_price": 95.4148,
+   "pct": -24.862101211745365,
    "outcome": "faded",
    "simulated": false,
    "note": "from the sent digest",
@@ -14225,8 +14214,8 @@
    "sym": "NVDA",
    "name": "",
    "flag_price": 190.01,
-   "last_price": 151.72000122070312,
-   "pct": -20.15157032750743,
+   "last_price": 147.89999389648438,
+   "pct": -22.161994686340517,
    "outcome": "faded",
    "simulated": false,
    "note": "from the sent digest",
@@ -14249,8 +14238,8 @@
    "sym": "MU",
    "name": "",
    "flag_price": 739.0,
-   "last_price": 719.510009765625,
-   "pct": -2.637346445788227,
+   "last_price": 737.5599975585938,
+   "pct": -0.194858246469046,
    "outcome": "flat",
    "simulated": false,
    "note": "from the sent digest",
@@ -14402,7 +14391,6 @@
   "pennystocks": 100,
   "wallstreetbets": 100,
   "all-stocks": 100,
-  "stocks": 100,
-  "tradingwithcongress": 0
+  "stocks": 100
  }
 }
