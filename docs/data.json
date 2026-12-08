@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T05:29:10.123233+00:00",
+ "generated_at": "2026-12-08T06:43:16.325962+00:00",
  "watch": [
   {
    "sym": "NVDA",
    "name": "NVIDIA",
    "price": 130.8699951171875,
    "pct": -2.329045883641554,
-   "mentions": 2454,
-   "mentions_prev": 621,
+   "mentions": 2485,
+   "mentions_prev": 629,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -58,7 +58,7 @@
      "$124.50 \u2013 $243.37"
     ]
    ],
-   "reason": "2,454 mentions today, 4x yesterday's 621. Price is -2.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $236.59 mean target (+81%); the scan flagged squeeze/penny sub.",
+   "reason": "2,485 mentions today, 4x yesterday's 629. Price is -2.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $236.59 mean target (+81%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.09
@@ -198,8 +198,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 721.1400146484375,
    "pct": -0.4129072613429212,
-   "mentions": 488,
-   "mentions_prev": 98,
+   "mentions": 479,
+   "mentions_prev": 116,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -209,9 +209,9 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
+    "Stock Market: Will S&P 500 Open Up or Down Today?",
     "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-    "MAIA: Mo Sparks Explains Direxion's Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ",
-    "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?"
+    "MAIA: Mo Sparks Explains Direxion's Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ"
    ],
    "band": [
     721.1400146484375,
@@ -238,15 +238,15 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "488 mentions today, 5x yesterday's 98. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "479 mentions today, 4x yesterday's 116. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": -0.08
+    "label": "negative",
+    "score": -0.2
    },
    "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
+    "negative buzz",
+    "bad",
+    "Attention is rising but the coverage around it is negative."
    ],
    "er": null,
    "chart": {
@@ -362,7 +362,7 @@
      "2026-12-07"
     ]
    },
-   "tag": "5x Reddit mentions",
+   "tag": "4x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -370,8 +370,8 @@
    "name": "Tesla",
    "price": 368.1199951171875,
    "pct": -9.396998494416074,
-   "mentions": 428,
-   "mentions_prev": 18,
+   "mentions": 431,
+   "mentions_prev": 20,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -422,7 +422,7 @@
      "$297.38 \u2013 $498.83"
     ]
    ],
-   "reason": "428 mentions today, 24x yesterday's 18. Price is -9.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $420.51 mean target (+14%); the scan flagged squeeze/penny sub.",
+   "reason": "431 mentions today, 22x yesterday's 20. Price is -9.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $420.51 mean target (+14%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.19
@@ -554,7 +554,7 @@
      "2026-12-07"
     ]
    },
-   "tag": "24x Reddit mentions",
+   "tag": "22x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -562,8 +562,8 @@
    "name": "Invesco QQQ ETF",
    "price": 644.1599731445312,
    "pct": -0.7878975977949586,
-   "mentions": 242,
-   "mentions_prev": 84,
+   "mentions": 229,
+   "mentions_prev": 91,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -602,7 +602,7 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "242 mentions today, 3x yesterday's 84. Price is -0.8% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "229 mentions today, 3x yesterday's 91. Price is -0.8% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.05
@@ -744,8 +744,8 @@
    "earnings": null,
    "headlines": [
     "Why the AI labs want to slow down, and what it means for you",
-    "Retail investors just cut their Nvidia buying in half, Anthropic by 70%",
-    "The 2 paths to getting equal priced, accessible AI models"
+    "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+    "OpenAI CFO Sarah Friar Reportedly Counters Revenue Slowdown Narrative"
    ],
    "band": [
     110.76000213623047,
@@ -783,7 +783,7 @@
    "reason": "Price is -8.2% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $131.09 mean target (+13%).",
    "tone": {
     "label": "mixed",
-    "score": -0.07
+    "score": -0.15
    },
    "read": [
     "fading",
@@ -1374,8 +1374,8 @@
    "name": "NVIDIA",
    "price": 130.8699951171875,
    "pct": -2.329045883641554,
-   "mentions": 2454,
-   "mentions_prev": 621,
+   "mentions": 2485,
+   "mentions_prev": 629,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1426,7 +1426,7 @@
      "$124.50 \u2013 $243.37"
     ]
    ],
-   "reason": "2,454 mentions today, 4x yesterday's 621. Price is -2.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $236.59 mean target (+81%); the scan flagged squeeze/penny sub.",
+   "reason": "2,485 mentions today, 4x yesterday's 629. Price is -2.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $236.59 mean target (+81%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.09
@@ -1564,8 +1564,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 721.1400146484375,
    "pct": -0.4129072613429212,
-   "mentions": 488,
-   "mentions_prev": 98,
+   "mentions": 479,
+   "mentions_prev": 116,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1575,9 +1575,9 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
+    "Stock Market: Will S&P 500 Open Up or Down Today?",
     "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-    "MAIA: Mo Sparks Explains Direxion's Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ",
-    "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?"
+    "MAIA: Mo Sparks Explains Direxion's Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ"
    ],
    "band": [
     721.1400146484375,
@@ -1604,15 +1604,15 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "488 mentions today, 5x yesterday's 98. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "479 mentions today, 4x yesterday's 116. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": -0.08
+    "label": "negative",
+    "score": -0.2
    },
    "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
+    "negative buzz",
+    "bad",
+    "Attention is rising but the coverage around it is negative."
    ],
    "er": null,
    "chart": {
@@ -1734,8 +1734,8 @@
    "name": "Tesla",
    "price": 368.1199951171875,
    "pct": -9.396998494416074,
-   "mentions": 428,
-   "mentions_prev": 18,
+   "mentions": 431,
+   "mentions_prev": 20,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1786,7 +1786,7 @@
      "$297.38 \u2013 $498.83"
     ]
    ],
-   "reason": "428 mentions today, 24x yesterday's 18. Price is -9.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $420.51 mean target (+14%); the scan flagged squeeze/penny sub.",
+   "reason": "431 mentions today, 22x yesterday's 20. Price is -9.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $420.51 mean target (+14%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.19
@@ -1924,8 +1924,8 @@
    "name": "Invesco QQQ ETF",
    "price": 644.1599731445312,
    "pct": -0.7878975977949586,
-   "mentions": 242,
-   "mentions_prev": 84,
+   "mentions": 229,
+   "mentions_prev": 91,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1964,7 +1964,7 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "242 mentions today, 3x yesterday's 84. Price is -0.8% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "229 mentions today, 3x yesterday's 91. Price is -0.8% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.05
@@ -2094,8 +2094,8 @@
    "name": "Micron Technology",
    "price": 678.1199951171875,
    "pct": -4.758427652080408,
-   "mentions": 177,
-   "mentions_prev": 65,
+   "mentions": 176,
+   "mentions_prev": 69,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2106,8 +2106,8 @@
    "earnings": null,
    "headlines": [
     "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-    "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-    "Ross Gerber Says Micron Should \u2018Buy Back the Whole Company\u2019 as Repurchase Window Opens Wednesday: \u2018Let the Profits Do the Talking\u2019"
+    "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+    "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
    ],
    "band": [
     678.1199951171875,
@@ -2146,15 +2146,15 @@
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "177 mentions today, 3x yesterday's 65. Price is -4.8% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,472.80 mean target (+117%); the scan flagged squeeze/penny sub.",
+   "reason": "176 mentions today, 3x yesterday's 69. Price is -4.8% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,472.80 mean target (+117%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": -0.13
+    "label": "negative",
+    "score": -0.27
    },
    "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
+    "negative buzz",
+    "bad",
+    "Attention is rising but the coverage around it is negative."
    ],
    "er": {
     "date": "Dec 17",
@@ -2287,7 +2287,7 @@
    "price": 128.1999969482422,
    "pct": -1.4682181593292827,
    "mentions": 164,
-   "mentions_prev": 18,
+   "mentions_prev": 16,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2338,7 +2338,7 @@
      "$104.83 \u2013 $225.64"
     ]
    ],
-   "reason": "164 mentions today, 9x yesterday's 18. Price is -1.5% \u2014 the attention has moved further than the price; analyst consensus is buy with a $255.19 mean target (+99%); the scan flagged squeeze/penny sub.",
+   "reason": "164 mentions today, 10x yesterday's 16. Price is -1.5% \u2014 the attention has moved further than the price; analyst consensus is buy with a $255.19 mean target (+99%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.19
@@ -2424,8 +2424,8 @@
    "name": "MicroStrategy",
    "price": 65.06999969482422,
    "pct": 3.647658003861449,
-   "mentions": 146,
-   "mentions_prev": 78,
+   "mentions": 136,
+   "mentions_prev": 86,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [],
@@ -2474,7 +2474,7 @@
      "$62.32 \u2013 $198.40"
     ]
    ],
-   "reason": "146 mentions, up from 78 yesterday. Price is +3.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $233.27 mean target (+258%).",
+   "reason": "136 mentions, up from 86 yesterday. Price is +3.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $233.27 mean target (+258%).",
    "tone": {
     "label": "mixed",
     "score": 0.0
@@ -2612,7 +2612,7 @@
    "name": "AMD",
    "price": 428.69000244140625,
    "pct": -3.2302477558902374,
-   "mentions": 123,
+   "mentions": 125,
    "mentions_prev": 46,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -2624,8 +2624,8 @@
    "earnings": null,
    "headlines": [
     "Why Cerebras is partnering with Nvidia",
-    "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-    "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March"
+    "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+    "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal"
    ],
    "band": [
     428.69000244140625,
@@ -2664,10 +2664,10 @@
      "$188.22 \u2013 $658.52"
     ]
    ],
-   "reason": "123 mentions today, 3x yesterday's 46. Price is -3.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+51%); the scan flagged squeeze/penny sub.",
+   "reason": "125 mentions today, 3x yesterday's 46. Price is -3.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+51%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "positive",
-    "score": 0.21
+    "label": "mixed",
+    "score": 0.11
    },
    "read": [
     "quiet",
@@ -2802,7 +2802,7 @@
    "name": "DTE Energy",
    "price": 138.05999755859375,
    "pct": -1.768366110585062e-06,
-   "mentions": 115,
+   "mentions": 119,
    "mentions_prev": 43,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -2854,7 +2854,7 @@
      "$119.68 \u2013 $155.75"
     ]
    ],
-   "reason": "115 mentions today, 3x yesterday's 43. Price is -0.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+10%); the scan flagged squeeze/penny sub.",
+   "reason": "119 mentions today, 3x yesterday's 43. Price is -0.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+10%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.41
@@ -2993,7 +2993,7 @@
    "price": 90.83000183105469,
    "pct": -7.562792441119055,
    "mentions": 88,
-   "mentions_prev": 28,
+   "mentions_prev": 31,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -3003,9 +3003,9 @@
    "analyst_target": 236.0,
    "earnings": null,
    "headlines": [
+    "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
     "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-    "SanDisk (SNDK) Lost its Steam. Here\u2019s What to Expect in The Next Few Months",
-    "Western Digital (WDC) Faces A Valuation Test On Bernstein's Memory Price Warning"
+    "SanDisk (SNDK) Lost its Steam. Here\u2019s What to Expect in The Next Few Months"
    ],
    "band": [
     90.06999969482422,
@@ -3044,10 +3044,10 @@
      "$24.94 \u2013 $294.30"
     ]
    ],
-   "reason": "88 mentions today, 3x yesterday's 28. Price is -7.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $236.00 mean target (+160%); the scan flagged squeeze/penny sub.",
+   "reason": "88 mentions today, 3x yesterday's 31. Price is -7.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $236.00 mean target (+160%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "negative",
-    "score": -0.39
+    "score": -0.28
    },
    "read": [
     "falling knife",
