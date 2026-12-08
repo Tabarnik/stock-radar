@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T22:38:44.772197+00:00",
+ "generated_at": "2026-12-08T23:19:41.896807+00:00",
  "watch": [
   {
    "sym": "QQQ",
    "name": "Invesco QQQ ETF",
    "price": 649.72998046875,
    "pct": 1.0831721115964617,
-   "mentions": 268,
-   "mentions_prev": 233,
+   "mentions": 277,
+   "mentions_prev": 230,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -46,7 +46,7 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "268 mentions, up from 233 yesterday. Price is +1.1% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "277 mentions, up from 230 yesterday. Price is +1.1% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.21
@@ -178,7 +178,7 @@
    "name": "lululemon athletica",
    "price": 96.12000274658203,
    "pct": -0.7756646991970416,
-   "mentions": 148,
+   "mentions": 166,
    "mentions_prev": 34,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -189,7 +189,7 @@
    "headlines": [
     "Lululemon exits footwear business after nearly 5 years as new CEO makes her mark",
     "Lululemon stock falls on sales decline, downbeat guidance",
-    "Lululemon Is Hurting in the U.S., and Management Says the Holidays Look Even Worse"
+    "Update: Lululemon Athletica Fiscal Q3 Earnings, Revenue Fall; Shares Drop After Hours"
    ],
    "band": [
     96.12000274658203,
@@ -228,15 +228,15 @@
      "$90.38 \u2013 $225.98"
     ]
    ],
-   "reason": "148 mentions today, 4x yesterday's 34. Price is -0.8% \u2014 the attention has moved further than the price; analyst consensus is hold with a $104.23 mean target (+8%); earnings land Dec 08 (0d).",
+   "reason": "166 mentions today, 5x yesterday's 34. Price is -0.8% \u2014 the attention has moved further than the price; analyst consensus is hold with a $104.23 mean target (+8%); earnings land Dec 08 (0d).",
    "tone": {
-    "label": "negative",
-    "score": -0.16
+    "label": "mixed",
+    "score": 0.01
    },
    "read": [
-    "negative buzz",
-    "bad",
-    "Attention is rising but the coverage around it is negative."
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
    ],
    "er": {
     "date": "Dec 08",
@@ -362,7 +362,7 @@
      "2026-12-07"
     ]
    },
-   "tag": "4x Reddit mentions",
+   "tag": "5x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -370,7 +370,7 @@
    "name": "AMD",
    "price": 418.9599914550781,
    "pct": -1.432774625319818,
-   "mentions": 145,
+   "mentions": 147,
    "mentions_prev": 116,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -381,9 +381,9 @@
    "analyst_target": 646.82446,
    "earnings": null,
    "headlines": [
-    "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-    "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
-    "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?"
+    "Stocks to Watch Recap: Nvidia, SpaceX, Toll Brothers, Microsoft",
+    "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
+    "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades"
    ],
    "band": [
     418.9599914550781,
@@ -422,10 +422,10 @@
      "$188.22 \u2013 $658.52"
     ]
    ],
-   "reason": "145 mentions, up from 116 yesterday. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+54%); the scan flagged squeeze/penny sub.",
+   "reason": "147 mentions, up from 116 yesterday. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+54%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.05
+    "score": -0.13
    },
    "read": [
     "quiet",
@@ -562,8 +562,8 @@
    "name": "Microsoft",
    "price": 476.8800048828125,
    "pct": 3.775597867998287,
-   "mentions": 119,
-   "mentions_prev": 45,
+   "mentions": 121,
+   "mentions_prev": 46,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [],
@@ -612,7 +612,7 @@
      "$349.20 \u2013 $559.15"
     ]
    ],
-   "reason": "119 mentions today, 3x yesterday's 45. Price is +3.8% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $636.55 mean target (+33%).",
+   "reason": "121 mentions today, 3x yesterday's 46. Price is +3.8% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $636.55 mean target (+33%).",
    "tone": {
     "label": "mixed",
     "score": -0.03
@@ -951,9 +951,9 @@
    "analyst_target": 131.09177,
    "earnings": null,
    "headlines": [
-    "AI Is Finding Security Flaws. Who Decides What the Public Gets to Know?",
     "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
-    "The next big trade may have nothing to do with AI"
+    "The next big trade may have nothing to do with AI",
+    "Anthropic bans Claude usage for cracking 'widely used cryptography'"
    ],
    "band": [
     111.77999877929688,
@@ -991,7 +991,7 @@
    "reason": "Price is +1.0% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $131.09 mean target (+12%).",
    "tone": {
     "label": "mixed",
-    "score": 0.11
+    "score": 0.0
    },
    "read": [
     "quiet",
@@ -1340,8 +1340,8 @@
    "name": "NVIDIA",
    "price": 129.86000061035156,
    "pct": -0.1987412942103773,
-   "mentions": 1696,
-   "mentions_prev": 2361,
+   "mentions": 1712,
+   "mentions_prev": 2368,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -1392,7 +1392,7 @@
      "$124.50 \u2013 $243.37"
     ]
    ],
-   "reason": "1,696 mentions, cooling from 2,361. Price is -0.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $236.59 mean target (+82%); the scan flagged squeeze/penny sub.",
+   "reason": "1,712 mentions, cooling from 2,368. Price is -0.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $236.59 mean target (+82%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.07
@@ -1530,8 +1530,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 724.3599853515625,
    "pct": 0.6698703826837336,
-   "mentions": 382,
-   "mentions_prev": 446,
+   "mentions": 387,
+   "mentions_prev": 445,
    "mom": "\u2192",
    "label": "",
    "flags": [
@@ -1570,7 +1570,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "382 mentions, flat against yesterday. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "387 mentions, flat against yesterday. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.08
@@ -1700,8 +1700,8 @@
    "name": "Invesco QQQ ETF",
    "price": 649.72998046875,
    "pct": 1.0831721115964617,
-   "mentions": 268,
-   "mentions_prev": 233,
+   "mentions": 277,
+   "mentions_prev": 230,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1740,7 +1740,7 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "268 mentions, up from 233 yesterday. Price is +1.1% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "277 mentions, up from 230 yesterday. Price is +1.1% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.21
@@ -1866,12 +1866,202 @@
    }
   },
   {
+   "sym": "LULU",
+   "name": "lululemon athletica",
+   "price": 96.12000274658203,
+   "pct": -0.7756646991970416,
+   "mentions": 166,
+   "mentions_prev": 34,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [],
+   "analyst_rec": "HOLD",
+   "analyst_target": 104.22759,
+   "earnings": "Dec 08 (0d)",
+   "headlines": [
+    "Lululemon exits footwear business after nearly 5 years as new CEO makes her mark",
+    "Lululemon stock falls on sales decline, downbeat guidance",
+    "Update: Lululemon Athletica Fiscal Q3 Earnings, Revenue Fall; Shares Drop After Hours"
+   ],
+   "band": [
+    96.12000274658203,
+    103.91000366210938
+   ],
+   "spark": [
+    103.91000366210938,
+    103.13999938964844,
+    102.55999755859375,
+    96.88999938964844,
+    96.12000274658203
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$11.1B"
+    ],
+    [
+     "Float",
+     "101.7M"
+    ],
+    [
+     "Short interest",
+     "12.4%"
+    ],
+    [
+     "Avg vol",
+     "3.9M"
+    ],
+    [
+     "Vol today",
+     "8.7M"
+    ],
+    [
+     "52w range",
+     "$90.38 \u2013 $225.98"
+    ]
+   ],
+   "reason": "166 mentions today, 5x yesterday's 34. Price is -0.8% \u2014 the attention has moved further than the price; analyst consensus is hold with a $104.23 mean target (+8%); earnings land Dec 08 (0d).",
+   "tone": {
+    "label": "mixed",
+    "score": 0.01
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "date": "Dec 08",
+    "days_away": 0,
+    "eps_estimate": 1.03,
+    "beat_record": "beat 4 of last 4",
+    "avg_surprise": 21.6,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     204.97,
+     209.45,
+     208.97,
+     210.81,
+     203.9,
+     201.87,
+     191.07,
+     174.5,
+     172.85,
+     176.42,
+     187.3,
+     185.17,
+     170.13,
+     157.78,
+     162.82,
+     145.85,
+     155.72,
+     163.86,
+     167.28,
+     143.8,
+     133.58,
+     131.18,
+     119.14,
+     127.18,
+     131.18,
+     114.23,
+     118.77,
+     111.77,
+     117.57,
+     118.43,
+     119.26,
+     116.33,
+     114.28,
+     118.87,
+     128.58,
+     119.55,
+     121.07,
+     120.81,
+     100.61,
+     98.97,
+     98.06,
+     101.3,
+     94.46,
+     94.5,
+     97.1,
+     99.01,
+     107.24,
+     110.79,
+     105.65,
+     102.62,
+     108.01,
+     102.56,
+     96.12
+    ],
+    "dates": [
+     "2025-12-08",
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07"
+    ]
+   }
+  },
+  {
    "sym": "MU",
    "name": "Micron Technology",
    "price": 665.1500244140625,
    "pct": -0.4266430517870509,
-   "mentions": 156,
-   "mentions_prev": 186,
+   "mentions": 150,
+   "mentions_prev": 192,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -1922,7 +2112,7 @@
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "156 mentions, cooling from 186. Price is -0.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,461.69 mean target (+120%); the scan flagged squeeze/penny sub.",
+   "reason": "150 mentions, cooling from 192. Price is -0.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,461.69 mean target (+120%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.11
@@ -2058,201 +2248,11 @@
    }
   },
   {
-   "sym": "LULU",
-   "name": "lululemon athletica",
-   "price": 96.12000274658203,
-   "pct": -0.7756646991970416,
-   "mentions": 148,
-   "mentions_prev": 34,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [],
-   "analyst_rec": "HOLD",
-   "analyst_target": 104.22759,
-   "earnings": "Dec 08 (0d)",
-   "headlines": [
-    "Lululemon exits footwear business after nearly 5 years as new CEO makes her mark",
-    "Lululemon stock falls on sales decline, downbeat guidance",
-    "Lululemon Is Hurting in the U.S., and Management Says the Holidays Look Even Worse"
-   ],
-   "band": [
-    96.12000274658203,
-    103.91000366210938
-   ],
-   "spark": [
-    103.91000366210938,
-    103.13999938964844,
-    102.55999755859375,
-    96.88999938964844,
-    96.12000274658203
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$11.1B"
-    ],
-    [
-     "Float",
-     "101.7M"
-    ],
-    [
-     "Short interest",
-     "12.4%"
-    ],
-    [
-     "Avg vol",
-     "3.9M"
-    ],
-    [
-     "Vol today",
-     "8.7M"
-    ],
-    [
-     "52w range",
-     "$90.38 \u2013 $225.98"
-    ]
-   ],
-   "reason": "148 mentions today, 4x yesterday's 34. Price is -0.8% \u2014 the attention has moved further than the price; analyst consensus is hold with a $104.23 mean target (+8%); earnings land Dec 08 (0d).",
-   "tone": {
-    "label": "negative",
-    "score": -0.16
-   },
-   "read": [
-    "negative buzz",
-    "bad",
-    "Attention is rising but the coverage around it is negative."
-   ],
-   "er": {
-    "date": "Dec 08",
-    "days_away": 0,
-    "eps_estimate": 1.03,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 21.6,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     204.97,
-     209.45,
-     208.97,
-     210.81,
-     203.9,
-     201.87,
-     191.07,
-     174.5,
-     172.85,
-     176.42,
-     187.3,
-     185.17,
-     170.13,
-     157.78,
-     162.82,
-     145.85,
-     155.72,
-     163.86,
-     167.28,
-     143.8,
-     133.58,
-     131.18,
-     119.14,
-     127.18,
-     131.18,
-     114.23,
-     118.77,
-     111.77,
-     117.57,
-     118.43,
-     119.26,
-     116.33,
-     114.28,
-     118.87,
-     128.58,
-     119.55,
-     121.07,
-     120.81,
-     100.61,
-     98.97,
-     98.06,
-     101.3,
-     94.46,
-     94.5,
-     97.1,
-     99.01,
-     107.24,
-     110.79,
-     105.65,
-     102.62,
-     108.01,
-     102.56,
-     96.12
-    ],
-    "dates": [
-     "2025-12-08",
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07"
-    ]
-   }
-  },
-  {
    "sym": "AMD",
    "name": "AMD",
    "price": 418.9599914550781,
    "pct": -1.432774625319818,
-   "mentions": 145,
+   "mentions": 147,
    "mentions_prev": 116,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -2263,9 +2263,9 @@
    "analyst_target": 646.82446,
    "earnings": null,
    "headlines": [
-    "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-    "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
-    "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?"
+    "Stocks to Watch Recap: Nvidia, SpaceX, Toll Brothers, Microsoft",
+    "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
+    "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades"
    ],
    "band": [
     418.9599914550781,
@@ -2304,10 +2304,10 @@
      "$188.22 \u2013 $658.52"
     ]
    ],
-   "reason": "145 mentions, up from 116 yesterday. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+54%); the scan flagged squeeze/penny sub.",
+   "reason": "147 mentions, up from 116 yesterday. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+54%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.05
+    "score": -0.13
    },
    "read": [
     "quiet",
@@ -2442,8 +2442,8 @@
    "name": "Tesla",
    "price": 364.70001220703125,
    "pct": -0.3143331400761986,
-   "mentions": 120,
-   "mentions_prev": 402,
+   "mentions": 123,
+   "mentions_prev": 407,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -2494,7 +2494,7 @@
      "$297.38 \u2013 $498.83"
     ]
    ],
-   "reason": "120 mentions, cooling from 402. Price is -0.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $411.44 mean target (+13%); the scan flagged squeeze/penny sub.",
+   "reason": "123 mentions, cooling from 407. Price is -0.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $411.44 mean target (+13%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.03
@@ -2632,8 +2632,8 @@
    "name": "Microsoft",
    "price": 476.8800048828125,
    "pct": 3.775597867998287,
-   "mentions": 119,
-   "mentions_prev": 45,
+   "mentions": 121,
+   "mentions_prev": 46,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [],
@@ -2682,7 +2682,7 @@
      "$349.20 \u2013 $559.15"
     ]
    ],
-   "reason": "119 mentions today, 3x yesterday's 45. Price is +3.8% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $636.55 mean target (+33%).",
+   "reason": "121 mentions today, 3x yesterday's 46. Price is +3.8% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $636.55 mean target (+33%).",
    "tone": {
     "label": "mixed",
     "score": -0.03
@@ -2820,8 +2820,8 @@
    "name": "DTE Energy",
    "price": 136.6199951171875,
    "pct": -1.0430283085705507,
-   "mentions": 101,
-   "mentions_prev": 78,
+   "mentions": 100,
+   "mentions_prev": 73,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2872,7 +2872,7 @@
      "$119.68 \u2013 $155.75"
     ]
    ],
-   "reason": "101 mentions, up from 78 yesterday. Price is -1.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+11%); the scan flagged squeeze/penny sub.",
+   "reason": "100 mentions, up from 73 yesterday. Price is -1.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+11%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.41
@@ -3006,64 +3006,62 @@
    }
   },
   {
-   "sym": "MSTR",
-   "name": "MicroStrategy",
-   "price": 64.4000015258789,
-   "pct": -0.15503639398619187,
-   "mentions": 92,
-   "mentions_prev": 160,
-   "mom": "\u2193",
-   "label": "",
-   "flags": [],
+   "sym": "GOOG",
+   "name": "Alphabet (Google)",
+   "price": 280.05999755859375,
+   "pct": -1.3769068709392813,
+   "mentions": 93,
+   "mentions_prev": 48,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [
+    "squeeze/penny sub"
+   ],
    "analyst_rec": "STRONG_BUY",
-   "analyst_target": 233.26666,
+   "analyst_target": 389.2,
    "earnings": null,
    "headlines": [
-    "Strive becomes the second-largest bitcoin holder",
-    "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
-    "Strategy is more than $20 billion underwater on bitcoin: Chart of the Day"
+    "Satya Nadella Says \u201cAI Safety Can\u2019t Wait.\u201d Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+    "Anthropic Limits Claude's Ability to Crack Cryptography",
+    "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents"
    ],
    "band": [
-    64.4000015258789,
-    83.97000122070312
+    280.05999755859375,
+    288.2647399902344
    ],
    "spark": [
-    83.97000122070312,
-    70.95999908447266,
-    64.4000015258789,
-    65.06999969482422,
-    64.4000015258789
+    288.2647399902344,
+    287.51531982421875,
+    281.5299987792969,
+    283.9800109863281,
+    280.05999755859375
    ],
    "stats": [
     [
      "Market cap",
-     "$27.7B"
+     "$3.4T"
     ],
     [
      "Float",
-     "401.8M"
-    ],
-    [
-     "Short interest",
-     "6.8%"
+     "11.0B"
     ],
     [
      "Avg vol",
-     "23.5M"
+     "22.0M"
     ],
     [
      "Vol today",
-     "34.2M"
+     "17.4M"
     ],
     [
      "52w range",
-     "$60.96 \u2013 $198.40"
+     "$260.69 \u2013 $404.47"
     ]
    ],
-   "reason": "92 mentions, cooling from 160. Price is -0.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $233.27 mean target (+262%).",
+   "reason": "93 mentions, up from 48 yesterday. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $389.20 mean target (+39%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": 0.04
+    "label": "positive",
+    "score": 0.25
    },
    "read": [
     "quiet",
@@ -3071,70 +3069,70 @@
     "No strong pattern between price and attention today."
    ],
    "er": {
-    "eps_estimate": -0.94,
-    "beat_record": "beat 1 of last 4",
-    "avg_surprise": -2.6,
+    "eps_estimate": 3.25,
+    "beat_record": "beat 2 of last 4",
+    "avg_surprise": -0.2,
     "expect": [
-     "bad",
-     "Missed estimates in most recent quarters"
+     "mixed",
+     "Mixed record against estimates"
     ]
    },
    "chart": {
     "period": "1y",
     "closes": [
-     176.45,
-     164.82,
-     158.81,
-     157.16,
-     157.33,
-     173.71,
-     163.11,
-     149.71,
-     134.93,
-     133.88,
-     131.05,
-     129.5,
-     133.53,
-     139.67,
-     135.66,
-     126.03,
-     119.83,
-     128.64,
-     166.52,
-     171.02,
-     177.17,
-     187.59,
-     177.42,
-     159.89,
-     159.09,
-     120.44,
-     123.97,
-     112.53,
-     82.31,
-     100.77,
-     94.64,
-     94.85,
-     91.67,
-     93.28,
-     100.01,
-     93.04,
-     119.25,
-     127.31,
-     142.8,
-     130.97,
-     153.92,
-     158.61,
-     160.01,
-     154.34,
-     136.83,
-     146.01,
-     130.51,
-     128.93,
-     111.62,
-     77.8,
-     81.62,
-     64.4,
-     64.4
+     309.67,
+     307.77,
+     314.1,
+     314.46,
+     328.24,
+     329.44,
+     327.53,
+     337.61,
+     322.22,
+     305.18,
+     314.04,
+     310.58,
+     297.48,
+     300.85,
+     298.18,
+     273.2,
+     293.86,
+     315.08,
+     338.71,
+     341.63,
+     382.44,
+     396.24,
+     392.52,
+     378.61,
+     375.67,
+     365.02,
+     357.65,
+     366.93,
+     334.21,
+     355.67,
+     354.52,
+     345.63,
+     318.63,
+     356.14,
+     352.96,
+     343.05,
+     341.26,
+     342.39,
+     335.05,
+     335.19,
+     344.14,
+     340.81,
+     340.08,
+     347.59,
+     336.65,
+     317.03,
+     278.0,
+     283.71,
+     292.29,
+     263.79,
+     272.23,
+     281.53,
+     280.06
     ],
     "dates": [
      "2025-12-08",
@@ -3287,8 +3285,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "John Wiley & Sons, Inc. Q2 2027 Earnings Call Summary",
-    "What John Wiley & Sons (WLY) Said on Its Q2 Earnings Call"
+    "John Wiley: 3 Key Takeaways for Long-Term Investors",
+    "John Wiley & Sons, Inc. Q2 2027 Earnings Call Summary"
    ],
    "band": null,
    "spark": [],
@@ -3313,8 +3311,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-    "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street"
+    "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+    "Sector Watch: Cable Stocks Up, Housing Stocks Down"
    ],
    "band": null,
    "spark": [],
@@ -14756,7 +14754,6 @@
   "pennystocks": 100,
   "wallstreetbets": 100,
   "all-stocks": 100,
-  "stocks": 100,
-  "tradingwithcongress": 0
+  "stocks": 100
  }
 }
