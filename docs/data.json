@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T06:27:54.166260+00:00",
+ "generated_at": "2026-12-10T08:47:00.606977+00:00",
  "watch": [
   {
    "sym": "NVDA",
    "name": "NVIDIA",
    "price": 132.82000732421875,
    "pct": 2.3582053978258006,
-   "mentions": 2320,
-   "mentions_prev": 1845,
+   "mentions": 2307,
+   "mentions_prev": 1847,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -58,7 +58,7 @@
      "$124.50 \u2013 $243.37"
     ]
    ],
-   "reason": "2,320 mentions, up from 1,845 yesterday. Price is +2.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $235.63 mean target (+77%); the scan flagged squeeze/penny sub.",
+   "reason": "2,307 mentions, up from 1,847 yesterday. Price is +2.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $235.63 mean target (+77%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "negative",
     "score": -0.42
@@ -198,8 +198,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 724.75,
    "pct": 0.41704769030398636,
-   "mentions": 538,
-   "mentions_prev": 413,
+   "mentions": 533,
+   "mentions_prev": 426,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -238,7 +238,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "538 mentions, up from 413 yesterday. Price is +0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "533 mentions, up from 426 yesterday. Price is +0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.16
@@ -370,18 +370,20 @@
    "name": "Broadcom",
    "price": 316.3699951171875,
    "pct": 2.2901374475244496,
-   "mentions": 443,
-   "mentions_prev": 75,
+   "mentions": 438,
+   "mentions_prev": 83,
    "mom": "\u2191",
    "label": "chatter rising",
-   "flags": [],
+   "flags": [
+    "squeeze/penny sub"
+   ],
    "analyst_rec": "STRONG_BUY",
-   "analyst_target": 516.62103,
+   "analyst_target": 507.42957,
    "earnings": null,
    "headlines": [
     "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
     "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-    "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch"
+    "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019"
    ],
    "band": [
     310.2200012207031,
@@ -420,10 +422,10 @@
      "$278.00 \u2013 $495.00"
     ]
    ],
-   "reason": "443 mentions today, 6x yesterday's 75. Price is +2.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $516.62 mean target (+63%).",
+   "reason": "438 mentions today, 5x yesterday's 83. Price is +2.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $507.43 mean target (+60%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
-    "score": 0.28
+    "score": 0.4
    },
    "read": [
     "moving with attention",
@@ -431,9 +433,9 @@
     "Up on the day with attention still building."
    ],
    "er": {
-    "eps_estimate": 3.83,
+    "eps_estimate": 4.25,
     "beat_record": "beat 4 of last 4",
-    "avg_surprise": 2.5,
+    "avg_surprise": 1.9,
     "expect": [
      "good",
      "Beaten estimates in most recent quarters"
@@ -552,7 +554,7 @@
      "2026-12-07"
     ]
    },
-   "tag": "6x Reddit mentions",
+   "tag": "5x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -560,8 +562,8 @@
    "name": "Micron Technology",
    "price": 739.0800170898438,
    "pct": 12.66436196037383,
-   "mentions": 433,
-   "mentions_prev": 170,
+   "mentions": 434,
+   "mentions_prev": 168,
    "mom": "\u2191",
    "label": "\ud83d\udcc8 running today + chatter rising",
    "flags": [
@@ -571,9 +573,9 @@
    "analyst_target": 1450.5778,
    "earnings": "Dec 17 (7d)",
    "headlines": [
-    "Micron stock surges as lockup for stock repurchases expires",
-    "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-    "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings"
+    "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+    "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+    "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day"
    ],
    "band": [
     665.1500244140625,
@@ -612,7 +614,7 @@
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "433 mentions today, 3x yesterday's 170. Already up 13% today \u2014 the crowd is arriving after the move; analyst consensus is strong buy with a $1,450.58 mean target (+96%); earnings land Dec 17 (7d); the scan flagged squeeze/penny sub.",
+   "reason": "434 mentions today, 3x yesterday's 168. Already up 13% today \u2014 the crowd is arriving after the move; analyst consensus is strong buy with a $1,450.58 mean target (+96%); earnings land Dec 17 (7d); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.1
@@ -748,6 +750,196 @@
    },
    "tag": "3x Reddit mentions",
    "source": "reddit"
+  },
+  {
+   "sym": "NU",
+   "name": "Nu Holdings Ltd.",
+   "price": 13.03,
+   "pct": 8.49292,
+   "mentions": null,
+   "mentions_prev": null,
+   "mom": null,
+   "label": "",
+   "flags": [],
+   "analyst_rec": "BUY",
+   "analyst_target": 17.1913,
+   "earnings": null,
+   "headlines": [
+    "Nu vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
+    "Nu Holdings Stock Climbs on $2 Billion Buyback",
+    "SoFi, Nu Holdings or Robinhood? Only One Fintech Stock Gets My Money Through 2027"
+   ],
+   "band": [
+    11.989999771118164,
+    13.03
+   ],
+   "spark": [
+    12.15999984741211,
+    11.989999771118164,
+    12.079999923706055,
+    12.010000228881836,
+    13.029999732971191
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$63.0B"
+    ],
+    [
+     "Float",
+     "3.7B"
+    ],
+    [
+     "Short interest",
+     "4.2%"
+    ],
+    [
+     "Avg vol",
+     "78.3M"
+    ],
+    [
+     "Vol today",
+     "118.3M"
+    ],
+    [
+     "52w range",
+     "$11.20 \u2013 $18.98"
+    ]
+   ],
+   "reason": "Price is +8.5% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $17.19 mean target (+32%).",
+   "tone": {
+    "label": "mixed",
+    "score": 0.15
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": 0.23,
+    "beat_record": "beat 2 of last 4",
+    "avg_surprise": 1.6,
+    "expect": [
+     "mixed",
+     "Mixed record against estimates"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     16.9,
+     16.34,
+     16.76,
+     17.02,
+     17.46,
+     16.6,
+     18.04,
+     17.75,
+     17.4,
+     16.82,
+     17.53,
+     14.98,
+     14.58,
+     13.89,
+     13.94,
+     13.6,
+     14.15,
+     14.96,
+     15.34,
+     14.51,
+     14.44,
+     13.8,
+     12.19,
+     12.73,
+     13.13,
+     11.97,
+     12.19,
+     12.71,
+     13.17,
+     13.61,
+     13.76,
+     13.59,
+     14.09,
+     14.33,
+     13.84,
+     15.23,
+     14.58,
+     14.3,
+     15.37,
+     14.62,
+     13.65,
+     13.59,
+     13.43,
+     16.12,
+     14.56,
+     15.16,
+     11.61,
+     12.03,
+     13.22,
+     11.27,
+     12.91,
+     11.99,
+     13.03
+    ],
+    "dates": [
+     "2025-12-08",
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07"
+    ]
+   },
+   "tag": "Yahoo most-active",
+   "source": "yahoo"
   },
   {
    "sym": "SNDK",
@@ -953,9 +1145,9 @@
    "analyst_target": 253.03384,
    "earnings": null,
    "headlines": [
-    "SpaceX Denies Using Grain To Buy T-Mobile\u2019s Airwaves \u2014 Calls AT&T\u2019s Claim A \u2018Laughable Conspiracy Theory\u2019",
-    "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-    "Michael Dell sends urgent message on Elon Musk\u2019s SpaceX stock giveaway"
+    "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks \u2014 Gary Black Sees \u2018No Chance\u2019 Musk Gives Up Shares",
+    "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
+    "Investing Before the Singularity"
    ],
    "band": [
     128.1999969482422,
@@ -996,8 +1188,8 @@
    ],
    "reason": "Price is +2.1% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $253.03 mean target (+83%).",
    "tone": {
-    "label": "negative",
-    "score": -0.22
+    "label": "positive",
+    "score": 0.17
    },
    "read": [
     "quiet",
@@ -1266,74 +1458,6 @@
    },
    "tag": "Yahoo most-active",
    "source": "yahoo"
-  },
-  {
-   "sym": "ANT",
-   "name": "Anthropic, PBC",
-   "price": 118.47,
-   "pct": 1.42979,
-   "mentions": null,
-   "mentions_prev": null,
-   "mom": null,
-   "label": "",
-   "flags": [],
-   "analyst_rec": "BUY",
-   "analyst_target": 131.09177,
-   "earnings": null,
-   "headlines": [
-    "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-    "OpenAI's growth may be stalling, but AI chip rental prices keep climbing",
-    "Fed decision nears, Nvidia delay keeps Wall Street waiting, Anthropic pauses encryption work"
-   ],
-   "band": [
-    115.68000030517578,
-    126.0
-   ],
-   "spark": [
-    121.04000091552734,
-    126.0,
-    115.68000030517578,
-    116.80000305175781,
-    118.47000122070312
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$1.6T"
-    ],
-    [
-     "Float",
-     "196.1M"
-    ],
-    [
-     "Avg vol",
-     "271.7M"
-    ],
-    [
-     "Vol today",
-     "73.9M"
-    ],
-    [
-     "52w range",
-     "$73.85 \u2013 $128.27"
-    ]
-   ],
-   "reason": "Price is +1.4% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $131.09 mean target (+11%).",
-   "tone": {
-    "label": "negative",
-    "score": -0.17
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 0.06
-   },
-   "chart": null,
-   "tag": "Yahoo most-active",
-   "source": "yahoo"
   }
  ],
  "buzz": [
@@ -1342,8 +1466,8 @@
    "name": "NVIDIA",
    "price": 132.82000732421875,
    "pct": 2.3582053978258006,
-   "mentions": 2320,
-   "mentions_prev": 1845,
+   "mentions": 2307,
+   "mentions_prev": 1847,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1394,7 +1518,7 @@
      "$124.50 \u2013 $243.37"
     ]
    ],
-   "reason": "2,320 mentions, up from 1,845 yesterday. Price is +2.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $235.63 mean target (+77%); the scan flagged squeeze/penny sub.",
+   "reason": "2,307 mentions, up from 1,847 yesterday. Price is +2.4% \u2014 the attention has moved further than the price; analyst consensus is buy with a $235.63 mean target (+77%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "negative",
     "score": -0.42
@@ -1532,8 +1656,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 724.75,
    "pct": 0.41704769030398636,
-   "mentions": 538,
-   "mentions_prev": 413,
+   "mentions": 533,
+   "mentions_prev": 426,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1572,7 +1696,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "538 mentions, up from 413 yesterday. Price is +0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "533 mentions, up from 426 yesterday. Price is +0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.16
@@ -1702,18 +1826,20 @@
    "name": "Broadcom",
    "price": 316.3699951171875,
    "pct": 2.2901374475244496,
-   "mentions": 443,
-   "mentions_prev": 75,
+   "mentions": 438,
+   "mentions_prev": 83,
    "mom": "\u2191",
    "label": "chatter rising",
-   "flags": [],
+   "flags": [
+    "squeeze/penny sub"
+   ],
    "analyst_rec": "STRONG_BUY",
-   "analyst_target": 516.62103,
+   "analyst_target": 507.42957,
    "earnings": null,
    "headlines": [
     "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
     "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-    "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch"
+    "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019"
    ],
    "band": [
     310.2200012207031,
@@ -1752,10 +1878,10 @@
      "$278.00 \u2013 $495.00"
     ]
    ],
-   "reason": "443 mentions today, 6x yesterday's 75. Price is +2.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $516.62 mean target (+63%).",
+   "reason": "438 mentions today, 5x yesterday's 83. Price is +2.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $507.43 mean target (+60%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
-    "score": 0.28
+    "score": 0.4
    },
    "read": [
     "moving with attention",
@@ -1763,9 +1889,9 @@
     "Up on the day with attention still building."
    ],
    "er": {
-    "eps_estimate": 3.83,
+    "eps_estimate": 4.25,
     "beat_record": "beat 4 of last 4",
-    "avg_surprise": 2.5,
+    "avg_surprise": 1.9,
     "expect": [
      "good",
      "Beaten estimates in most recent quarters"
@@ -1890,8 +2016,8 @@
    "name": "Micron Technology",
    "price": 739.0800170898438,
    "pct": 12.66436196037383,
-   "mentions": 433,
-   "mentions_prev": 170,
+   "mentions": 434,
+   "mentions_prev": 168,
    "mom": "\u2191",
    "label": "\ud83d\udcc8 running today + chatter rising",
    "flags": [
@@ -1901,9 +2027,9 @@
    "analyst_target": 1450.5778,
    "earnings": "Dec 17 (7d)",
    "headlines": [
-    "Micron stock surges as lockup for stock repurchases expires",
-    "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-    "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings"
+    "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+    "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+    "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day"
    ],
    "band": [
     665.1500244140625,
@@ -1942,7 +2068,7 @@
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "433 mentions today, 3x yesterday's 170. Already up 13% today \u2014 the crowd is arriving after the move; analyst consensus is strong buy with a $1,450.58 mean target (+96%); earnings land Dec 17 (7d); the scan flagged squeeze/penny sub.",
+   "reason": "434 mentions today, 3x yesterday's 168. Already up 13% today \u2014 the crowd is arriving after the move; analyst consensus is strong buy with a $1,450.58 mean target (+96%); earnings land Dec 17 (7d); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.1
@@ -2082,8 +2208,8 @@
    "name": "Invesco QQQ ETF",
    "price": 653.6900024414062,
    "pct": 1.1168348788661844,
-   "mentions": 230,
-   "mentions_prev": 288,
+   "mentions": 235,
+   "mentions_prev": 286,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -2122,7 +2248,7 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "230 mentions, cooling from 288. Price is +1.1% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "235 mentions, cooling from 286. Price is +1.1% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "negative",
     "score": -0.22
@@ -2252,8 +2378,8 @@
    "name": "DTE Energy",
    "price": 137.0,
    "pct": 0.27814375640462263,
-   "mentions": 119,
-   "mentions_prev": 71,
+   "mentions": 127,
+   "mentions_prev": 67,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2304,7 +2430,7 @@
      "$119.68 \u2013 $155.75"
     ]
    ],
-   "reason": "119 mentions, up from 71 yesterday. Price is +0.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+11%); the scan flagged squeeze/penny sub.",
+   "reason": "127 mentions, up from 67 yesterday. Price is +0.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $152.11 mean target (+11%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.41
@@ -2438,11 +2564,387 @@
    }
   },
   {
+   "sym": "ADBE",
+   "name": "Adobe",
+   "price": 208.10000610351562,
+   "pct": -5.409088134765625,
+   "mentions": 115,
+   "mentions_prev": 2,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [],
+   "analyst_rec": "HOLD",
+   "analyst_target": 246.12563,
+   "earnings": null,
+   "headlines": [
+    "Adobe stock sinks as 2027 revenue forecast disappoints",
+    "AI Is Both Headwind And Catalyst: Adobe CEO Pushes Back On AI-Led Disruption After Dull Outlook \u2014 But This Analyst Feels Otherwise",
+    "Michael Burry Says Adobe\u2019s Weak Revenue Outlook Is \u2018Feeding The Doom Loop\u2019 \u2013 But Sees A \u2018Competitive Advantage In All That Complexity\u2019"
+   ],
+   "band": [
+    208.10000610351562,
+    220.5800018310547
+   ],
+   "spark": [
+    217.80999755859375,
+    218.60000610351562,
+    214.91000366210938,
+    220.5800018310547,
+    208.10000610351562
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$81.0B"
+    ],
+    [
+     "Float",
+     "388.1M"
+    ],
+    [
+     "Short interest",
+     "5.2%"
+    ],
+    [
+     "Avg vol",
+     "4.5M"
+    ],
+    [
+     "Vol today",
+     "12.1M"
+    ],
+    [
+     "52w range",
+     "$190.12 \u2013 $362.71"
+    ]
+   ],
+   "reason": "115 mentions today, 58x yesterday's 2. Price is -5.4% \u2014 the attention has moved further than the price; analyst consensus is hold with a $246.13 mean target (+18%).",
+   "tone": {
+    "label": "negative",
+    "score": -0.28
+   },
+   "read": [
+    "falling knife",
+    "bad",
+    "Price is dropping while chatter climbs \u2014 the crowd is arriving into a decline."
+   ],
+   "er": {
+    "eps_estimate": 7.32,
+    "beat_record": "beat 4 of last 4",
+    "avg_surprise": 1.8,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     356.43,
+     355.86,
+     353.8,
+     333.3,
+     333.95,
+     296.12,
+     301.07,
+     293.25,
+     268.38,
+     263.97,
+     258.61,
+     262.41,
+     283.62,
+     249.32,
+     248.15,
+     234.84,
+     242.92,
+     225.35,
+     244.45,
+     245.44,
+     250.71,
+     253.04,
+     247.6,
+     244.76,
+     259.21,
+     251.44,
+     204.02,
+     195.16,
+     202.73,
+     219.72,
+     223.64,
+     237.25,
+     225.11,
+     250.41,
+     265.21,
+     264.02,
+     275.3,
+     291.52,
+     266.51,
+     252.23,
+     248.92,
+     235.47,
+     237.69,
+     242.27,
+     245.2,
+     263.82,
+     250.23,
+     239.3,
+     243.08,
+     217.71,
+     234.79,
+     218.6,
+     208.1
+    ],
+    "dates": [
+     "2025-12-08",
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07"
+    ]
+   }
+  },
+  {
+   "sym": "GOOGL",
+   "name": "Alphabet (Google)",
+   "price": 282.5400085449219,
+   "pct": -0.4755332893297092,
+   "mentions": 114,
+   "mentions_prev": 109,
+   "mom": "\u2192",
+   "label": "",
+   "flags": [],
+   "analyst_rec": "STRONG_BUY",
+   "analyst_target": 392.67126,
+   "earnings": null,
+   "headlines": [
+    "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+    "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+    "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019"
+   ],
+   "band": [
+    282.5400085449219,
+    291.485107421875
+   ],
+   "spark": [
+    291.485107421875,
+    285.1700134277344,
+    287.75,
+    284.54998779296875,
+    282.5400085449219
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$3.5T"
+    ],
+    [
+     "Float",
+     "11.0B"
+    ],
+    [
+     "Short interest",
+     "1.3%"
+    ],
+    [
+     "Avg vol",
+     "33.6M"
+    ],
+    [
+     "Vol today",
+     "29.9M"
+    ],
+    [
+     "52w range",
+     "$262.73 \u2013 $408.61"
+    ]
+   ],
+   "reason": "114 mentions, flat against yesterday. Price is -0.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $392.67 mean target (+39%).",
+   "tone": {
+    "label": "positive",
+    "score": 0.19
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": 3.25,
+    "beat_record": "beat 3 of last 4",
+    "avg_surprise": 0.7,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     308.45,
+     306.33,
+     312.66,
+     314.3,
+     327.68,
+     329.11,
+     327.04,
+     337.08,
+     321.98,
+     304.89,
+     314.13,
+     310.91,
+     297.71,
+     301.67,
+     300.4,
+     273.79,
+     295.18,
+     316.6,
+     340.99,
+     343.71,
+     384.92,
+     399.99,
+     395.98,
+     382.2,
+     379.58,
+     367.79,
+     359.17,
+     367.51,
+     336.91,
+     359.4,
+     356.68,
+     346.28,
+     319.29,
+     355.63,
+     353.8,
+     345.41,
+     344.33,
+     346.1,
+     338.2,
+     338.24,
+     349.27,
+     343.65,
+     343.24,
+     351.39,
+     340.33,
+     319.96,
+     279.62,
+     284.56,
+     295.54,
+     265.09,
+     274.75,
+     285.17,
+     282.54
+    ],
+    "dates": [
+     "2025-12-08",
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07"
+    ]
+   }
+  },
+  {
    "sym": "AMD",
    "name": "AMD",
    "price": 437.8500061035156,
    "pct": 5.153823603716622,
-   "mentions": 117,
+   "mentions": 114,
    "mentions_prev": 151,
    "mom": "\u2193",
    "label": "",
@@ -2453,9 +2955,9 @@
    "analyst_target": 646.82446,
    "earnings": null,
    "headlines": [
+    "Cathie Wood\u2019s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks \u2014 Offloads AMD, NVDA, PLTR, SHOP",
     "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-    "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-    "Cathie Wood makes a surprising shift from Nvidia to AMD"
+    "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?"
    ],
    "band": [
     418.9599914550781,
@@ -2494,10 +2996,10 @@
      "$188.22 \u2013 $658.52"
     ]
    ],
-   "reason": "117 mentions, cooling from 151. Price is +5.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+48%); the scan flagged squeeze/penny sub.",
+   "reason": "114 mentions, cooling from 151. Price is +5.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $646.82 mean target (+48%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
-    "score": 0.3
+    "score": 0.21
    },
    "read": [
     "quiet",
@@ -2632,9 +3134,9 @@
    "name": "Microsoft",
    "price": 457.8900146484375,
    "pct": -2.6490879880009617,
-   "mentions": 117,
-   "mentions_prev": 129,
-   "mom": "\u2192",
+   "mentions": 113,
+   "mentions_prev": 133,
+   "mom": "\u2193",
    "label": "",
    "flags": [
     "squeeze/penny sub"
@@ -2684,7 +3186,7 @@
      "$349.20 \u2013 $559.15"
     ]
    ],
-   "reason": "117 mentions, flat against yesterday. Price is -2.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $636.55 mean target (+39%); the scan flagged squeeze/penny sub.",
+   "reason": "113 mentions, cooling from 133. Price is -2.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $636.55 mean target (+39%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.23
@@ -2816,382 +3318,6 @@
      "2026-12-07"
     ]
    }
-  },
-  {
-   "sym": "GOOGL",
-   "name": "Alphabet (Google)",
-   "price": 282.5400085449219,
-   "pct": -0.4755332893297092,
-   "mentions": 114,
-   "mentions_prev": 108,
-   "mom": "\u2192",
-   "label": "",
-   "flags": [],
-   "analyst_rec": "STRONG_BUY",
-   "analyst_target": 392.67126,
-   "earnings": null,
-   "headlines": [
-    "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
-    "Investors are bailing on Marvell, but its CEO isn't",
-    "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed"
-   ],
-   "band": [
-    282.5400085449219,
-    291.485107421875
-   ],
-   "spark": [
-    291.485107421875,
-    285.1700134277344,
-    287.75,
-    284.54998779296875,
-    282.5400085449219
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$3.5T"
-    ],
-    [
-     "Float",
-     "11.0B"
-    ],
-    [
-     "Short interest",
-     "1.3%"
-    ],
-    [
-     "Avg vol",
-     "33.6M"
-    ],
-    [
-     "Vol today",
-     "29.9M"
-    ],
-    [
-     "52w range",
-     "$262.73 \u2013 $408.61"
-    ]
-   ],
-   "reason": "114 mentions, flat against yesterday. Price is -0.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $392.67 mean target (+39%).",
-   "tone": {
-    "label": "mixed",
-    "score": 0.09
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 3.25,
-    "beat_record": "beat 3 of last 4",
-    "avg_surprise": 0.7,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     308.45,
-     306.33,
-     312.66,
-     314.3,
-     327.68,
-     329.11,
-     327.04,
-     337.08,
-     321.98,
-     304.89,
-     314.13,
-     310.91,
-     297.71,
-     301.67,
-     300.4,
-     273.79,
-     295.18,
-     316.6,
-     340.99,
-     343.71,
-     384.92,
-     399.99,
-     395.98,
-     382.2,
-     379.58,
-     367.79,
-     359.17,
-     367.51,
-     336.91,
-     359.4,
-     356.68,
-     346.28,
-     319.29,
-     355.63,
-     353.8,
-     345.41,
-     344.33,
-     346.1,
-     338.2,
-     338.24,
-     349.27,
-     343.65,
-     343.24,
-     351.39,
-     340.33,
-     319.96,
-     279.62,
-     284.56,
-     295.54,
-     265.09,
-     274.75,
-     285.17,
-     282.54
-    ],
-    "dates": [
-     "2025-12-08",
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07"
-    ]
-   }
-  },
-  {
-   "sym": "ADBE",
-   "name": "Adobe",
-   "price": 208.10000610351562,
-   "pct": -5.409088134765625,
-   "mentions": 112,
-   "mentions_prev": 1,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [],
-   "analyst_rec": "HOLD",
-   "analyst_target": 262.9069,
-   "earnings": null,
-   "headlines": [
-    "Adobe stock sinks as 2027 revenue forecast disappoints",
-    "AI Is Both Headwind And Catalyst: Adobe CEO Pushes Back On AI-Led Disruption After Dull Outlook \u2014 But This Analyst Feels Otherwise",
-    "Michael Burry Says Adobe\u2019s Weak Revenue Outlook Is \u2018Feeding The Doom Loop\u2019 \u2013 But Sees A \u2018Competitive Advantage In All That Complexity\u2019"
-   ],
-   "band": [
-    208.10000610351562,
-    220.5800018310547
-   ],
-   "spark": [
-    217.80999755859375,
-    218.60000610351562,
-    214.91000366210938,
-    220.5800018310547,
-    208.10000610351562
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$81.0B"
-    ],
-    [
-     "Float",
-     "388.1M"
-    ],
-    [
-     "Short interest",
-     "5.2%"
-    ],
-    [
-     "Avg vol",
-     "4.5M"
-    ],
-    [
-     "Vol today",
-     "12.1M"
-    ],
-    [
-     "52w range",
-     "$190.12 \u2013 $362.71"
-    ]
-   ],
-   "reason": "112 mentions today, 112x yesterday's 1. Price is -5.4% \u2014 the attention has moved further than the price; analyst consensus is hold with a $262.91 mean target (+26%).",
-   "tone": {
-    "label": "negative",
-    "score": -0.28
-   },
-   "read": [
-    "falling knife",
-    "bad",
-    "Price is dropping while chatter climbs \u2014 the crowd is arriving into a decline."
-   ],
-   "er": {
-    "eps_estimate": 6.77,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 1.8,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     356.43,
-     355.86,
-     353.8,
-     333.3,
-     333.95,
-     296.12,
-     301.07,
-     293.25,
-     268.38,
-     263.97,
-     258.61,
-     262.41,
-     283.62,
-     249.32,
-     248.15,
-     234.84,
-     242.92,
-     225.35,
-     244.45,
-     245.44,
-     250.71,
-     253.04,
-     247.6,
-     244.76,
-     259.21,
-     251.44,
-     204.02,
-     195.16,
-     202.73,
-     219.72,
-     223.64,
-     237.25,
-     225.11,
-     250.41,
-     265.21,
-     264.02,
-     275.3,
-     291.52,
-     266.51,
-     252.23,
-     248.92,
-     235.47,
-     237.69,
-     242.27,
-     245.2,
-     263.82,
-     250.23,
-     239.3,
-     243.08,
-     217.71,
-     234.79,
-     218.6,
-     208.1
-    ],
-    "dates": [
-     "2025-12-08",
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07"
-    ]
-   }
   }
  ],
  "gainers": [
@@ -3262,7 +3388,7 @@
    "earnings": null,
    "headlines": [
     "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space",
-    "CHWY Stock Heads For Best Week Since April 2022: Analyst Questions If Chewy\u2019s Earnings Rally Is Justified"
+    "Chewy Stock After Earnings Beat Has The Bull Case Changed?"
    ],
    "band": null,
    "spark": [],
@@ -3287,8 +3413,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Modexus stock soars on Samsung's $15 billion buyout",
-    "Samsung bets $14.5 billion on the next big AI opportunity"
+    "Samsung bets $14.5 billion on the next big AI opportunity",
+    "Why Modexus Stock Soared Today"
    ],
    "band": null,
    "spark": [],
@@ -3340,7 +3466,7 @@
    "name": "Broadcom",
    "why": [
     "up +2% today",
-    "mentions 6x vs yesterday"
+    "mentions 5x vs yesterday"
    ]
   },
   {
@@ -3406,6 +3532,17 @@
   },
   {
    "date": "2026-12-10",
+   "sym": "NU",
+   "name": "Nu Holdings Ltd.",
+   "flag_price": 13.03,
+   "last_price": 13.03,
+   "pct": 0.0,
+   "outcome": "flat",
+   "note": "Nu vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
+   "age_days": 0
+  },
+  {
+   "date": "2026-12-10",
    "sym": "MU",
    "name": "Micron Technology",
    "flag_price": 739.0800170898438,
@@ -3431,8 +3568,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 118.47,
-   "last_price": 118.47,
-   "pct": 0.0,
+   "last_price": 118.47000122070312,
+   "pct": 1.0303900786164163e-06,
    "outcome": "flat",
    "note": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
    "age_days": 0
@@ -3519,8 +3656,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 118.47,
-   "last_price": 118.47,
-   "pct": 0.0,
+   "last_price": 118.47000122070312,
+   "pct": 1.0303900786164163e-06,
    "outcome": "flat",
    "note": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
    "age_days": 1
@@ -3651,8 +3788,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 115.68,
-   "last_price": 118.47,
-   "pct": 2.4118257261410716,
+   "last_price": 118.47000122070312,
+   "pct": 2.4118267813823637,
    "outcome": "flat",
    "note": "Why the AI labs want to slow down, and what it means for you",
    "age_days": 2
@@ -3750,8 +3887,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 115.68,
-   "last_price": 118.47,
-   "pct": 2.4118257261410716,
+   "last_price": 118.47000122070312,
+   "pct": 2.4118267813823637,
    "outcome": "flat",
    "note": "Why the AI labs want to slow down, and what it means for you",
    "age_days": 3
@@ -3882,8 +4019,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 120.43,
-   "last_price": 118.47,
-   "pct": -1.6275014531263037,
+   "last_price": 118.47000122070312,
+   "pct": -1.6275004395058388,
    "outcome": "flat",
    "note": "OpenAI reignites AI fears as natural gas fuels the boom",
    "age_days": 6
@@ -4025,8 +4162,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 111.78,
-   "last_price": 118.47,
-   "pct": 5.984970477724099,
+   "last_price": 118.47000122070312,
+   "pct": 5.9849715697827195,
    "outcome": "flat",
    "note": "Why Jeff Bezos gave his AI away for free",
    "age_days": 7
@@ -4157,8 +4294,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 110.76,
-   "last_price": 118.47,
-   "pct": 6.960996749729138,
+   "last_price": 118.47000122070312,
+   "pct": 6.960997851844637,
    "outcome": "flat",
    "note": "Nvidia is playing nice with Washington: Microsoft shows the risk",
    "age_days": 8
@@ -4421,8 +4558,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.91,
-   "last_price": 13.029999732971191,
-   "pct": 0.9295099378093823,
+   "last_price": 13.03,
+   "pct": 0.9295120061967406,
    "outcome": "flat",
    "note": "Nu Holdings vs. SoFi: Which Fintech Powerhouse Is the Smarter Buy?",
    "age_days": 13
@@ -4443,8 +4580,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 91.88,
-   "last_price": 118.47,
-   "pct": 28.939921636917727,
+   "last_price": 118.47000122070312,
+   "pct": 28.939922965501886,
    "outcome": "worked",
    "note": "Anthropic's Dario and Daniela Amodei may have just made a $560 million misstep",
    "age_days": 13
@@ -4487,8 +4624,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 82.79,
-   "last_price": 118.47,
-   "pct": 43.0969923903853,
+   "last_price": 118.47000122070312,
+   "pct": 43.09699386484252,
    "outcome": "worked",
    "note": "AI's self-improvement era is nearly here. It will be felt everywhere",
    "age_days": 14
@@ -4608,8 +4745,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 81.701,
-   "last_price": 118.47,
-   "pct": 45.00434511205494,
+   "last_price": 118.47000122070312,
+   "pct": 45.00434660616533,
    "outcome": "worked",
    "note": "How retail investors are flipping the 'balance of power' in markets",
    "age_days": 15
@@ -4685,8 +4822,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 81.905,
-   "last_price": 118.47,
-   "pct": 44.64318417679018,
+   "last_price": 118.47000122070312,
+   "pct": 44.643185667179196,
    "outcome": "worked",
    "note": "Anthropic and 'Grand Theft Auto VI' launched on the same day. The video game trade is winn",
    "age_days": 16
@@ -4795,8 +4932,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 87.64,
-   "last_price": 118.47,
-   "pct": 35.17800091282519,
+   "last_price": 118.47000122070312,
+   "pct": 35.1780023056859,
    "outcome": "worked",
    "note": "Anthropic stock falls as Monday's tech rally takes off",
    "age_days": 17
@@ -4905,8 +5042,8 @@
    "sym": "ANT",
    "name": "Anthropic, PBC Class A Common Stock",
    "flag_price": 88.91,
-   "last_price": 118.47,
-   "pct": 33.24710381284445,
+   "last_price": 118.47000122070312,
+   "pct": 33.24710518580939,
    "outcome": "worked",
    "note": "Nasdaq turns negative: Why Anthropic & other tech stocks are getting crushed",
    "age_days": 20
@@ -5279,8 +5416,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.67,
-   "last_price": 13.029999732971191,
-   "pct": 2.8413554299225847,
+   "last_price": 13.03,
+   "pct": 2.8413575374901296,
    "outcome": "flat",
    "note": "Nu Holdings Stock Soars After Q3 Earnings: Is the Rally Worth Chasing?",
    "age_days": 24
@@ -5389,8 +5526,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.995,
-   "last_price": 13.029999732971191,
-   "pct": 0.2693323045109057,
+   "last_price": 13.03,
+   "pct": 0.2693343593689892,
    "outcome": "flat",
    "note": "Nu Holdings Stocks Jump 7.72% After Record $1.1 Billion Quarterly Profit",
    "age_days": 27
@@ -5565,8 +5702,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.32,
-   "last_price": 13.029999732971191,
-   "pct": 5.7629848455453825,
+   "last_price": 13.03,
+   "pct": 5.762987012987005,
    "outcome": "flat",
    "note": "What Should Investors Do With Nu Holdings Ahead of Q3 Earnings?",
    "age_days": 29
@@ -6027,8 +6164,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 11.63,
-   "last_price": 13.029999732971191,
-   "pct": 12.037830893991321,
+   "last_price": 13.03,
+   "pct": 12.037833190025783,
    "outcome": "worked",
    "note": "MercadoLibre Sinks 9% on Profit Miss, Calls Shipping Margin Squeeze \u201cThe Price of the Habi",
    "age_days": 35
@@ -6148,8 +6285,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 11.99,
-   "last_price": 13.029999732971191,
-   "pct": 8.673892685331037,
+   "last_price": 13.03,
+   "pct": 8.673894912427016,
    "outcome": "flat",
    "note": "CME vs. Nu: Which Financial Stock Is a Better Buy for 2027?",
    "age_days": 36
@@ -6269,8 +6406,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 11.67,
-   "last_price": 13.029999732971191,
-   "pct": 11.65381090806505,
+   "last_price": 13.03,
+   "pct": 11.653813196229644,
    "outcome": "worked",
    "note": "",
    "age_days": 37
@@ -6423,8 +6560,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 11.62,
-   "last_price": 13.029999732971191,
-   "pct": 12.134248992867404,
+   "last_price": 13.03,
+   "pct": 12.134251290877799,
    "outcome": "worked",
    "note": "",
    "age_days": 38
@@ -6533,8 +6670,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 11.695,
-   "last_price": 13.029999732971191,
-   "pct": 11.415132389663883,
+   "last_price": 13.03,
+   "pct": 11.415134672937144,
    "outcome": "worked",
    "note": "",
    "age_days": 41
@@ -6588,8 +6725,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 11.97,
-   "last_price": 13.029999732971191,
-   "pct": 8.85546978254963,
+   "last_price": 13.03,
+   "pct": 8.85547201336674,
    "outcome": "flat",
    "note": "",
    "age_days": 42
@@ -6720,8 +6857,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.045,
-   "last_price": 13.029999732971191,
-   "pct": 8.177664864850074,
+   "last_price": 13.03,
+   "pct": 8.177667081776665,
    "outcome": "flat",
    "note": "",
    "age_days": 43
@@ -6852,8 +6989,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.505,
-   "last_price": 13.029999732971191,
-   "pct": 4.198318536354983,
+   "last_price": 13.03,
+   "pct": 4.198320671731296,
    "outcome": "flat",
    "note": "",
    "age_days": 44
@@ -7105,8 +7242,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.155,
-   "last_price": 13.029999732971191,
-   "pct": -14.021776753736773,
+   "last_price": 13.03,
+   "pct": -14.021774991751897,
    "outcome": "faded",
    "note": "",
    "age_days": 48
@@ -7468,8 +7605,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.09,
-   "last_price": 13.029999732971191,
-   "pct": -13.651426554200189,
+   "last_price": 13.03,
+   "pct": -13.651424784625583,
    "outcome": "faded",
    "note": "",
    "age_days": 51
@@ -7875,8 +8012,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.93,
-   "last_price": 13.029999732971191,
-   "pct": -12.726056711512449,
+   "last_price": 13.03,
+   "pct": -12.726054922973882,
    "outcome": "faded",
    "note": "",
    "age_days": 57
@@ -8165,8 +8302,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 16.01,
-   "last_price": 13.029999732971191,
-   "pct": -18.61336831373398,
+   "last_price": 13.03,
+   "pct": -18.61336664584636,
    "outcome": "faded",
    "note": "",
    "age_days": 59
@@ -8264,8 +8401,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 16.12,
-   "last_price": 13.029999732971191,
-   "pct": -19.1687361478214,
+   "last_price": 13.03,
+   "pct": -19.168734491315146,
    "outcome": "faded",
    "note": "",
    "age_days": 62
@@ -8497,8 +8634,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.635,
-   "last_price": 13.029999732971191,
-   "pct": -16.661338452374856,
+   "last_price": 13.03,
+   "pct": -16.661336744483535,
    "outcome": "faded",
    "note": "",
    "age_days": 64
@@ -8629,8 +8766,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.45,
-   "last_price": 13.029999732971191,
-   "pct": -15.663432149053774,
+   "last_price": 13.03,
+   "pct": -15.663430420711974,
    "outcome": "faded",
    "note": "",
    "age_days": 65
@@ -8761,8 +8898,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.255,
-   "last_price": 13.029999732971191,
-   "pct": -14.585383592453683,
+   "last_price": 13.03,
+   "pct": -14.585381842019018,
    "outcome": "faded",
    "note": "",
    "age_days": 66
@@ -8873,8 +9010,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 13.43,
-   "last_price": 13.029999732971191,
-   "pct": -2.9784085407952965,
+   "last_price": 13.03,
+   "pct": -2.978406552494418,
    "outcome": "flat",
    "note": "",
    "age_days": 69
@@ -8961,8 +9098,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 13.18,
-   "last_price": 13.029999732971191,
-   "pct": -1.138090038154843,
+   "last_price": 13.03,
+   "pct": -1.1380880121396082,
    "outcome": "flat",
    "note": "Nu Holdings Jumps 3% After Ruling Out Monzo Deal; SoFi and Robinhood Sit Out the Rally",
    "age_days": 70
@@ -9082,8 +9219,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.395,
-   "last_price": 13.029999732971191,
-   "pct": 5.123031326915626,
+   "last_price": 13.03,
+   "pct": 5.123033481242436,
    "outcome": "flat",
    "note": "Ownership of Europe's biggest startup acquisitions is shifting abroad",
    "age_days": 71
@@ -9203,8 +9340,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.35,
-   "last_price": 13.029999732971191,
-   "pct": 5.506070712317342,
+   "last_price": 13.03,
+   "pct": 5.506072874493925,
    "outcome": "flat",
    "note": "",
    "age_days": 72
@@ -9291,8 +9428,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 12.325,
-   "last_price": 13.029999732971191,
-   "pct": 5.720078969340301,
+   "last_price": 13.03,
+   "pct": 5.720081135902637,
    "outcome": "flat",
    "note": "Monzo in talks over potential sale to Brazil\u2019s Nubank \u2013 report",
    "age_days": 73
@@ -10232,8 +10369,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 13.84,
-   "last_price": 13.029999732971191,
-   "pct": -5.852603085468269,
+   "last_price": 13.03,
+   "pct": -5.852601156069367,
    "outcome": "flat",
    "note": "Investors Heavily Search Nu Holdings Ltd. (NU): Here is What You Need to Know",
    "age_days": 84
@@ -10364,8 +10501,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 13.7,
-   "last_price": 13.029999732971191,
-   "pct": -4.8905128980204955,
+   "last_price": 13.03,
+   "pct": -4.890510948905109,
    "outcome": "flat",
    "note": "Nu Holdings Cut to Market Perform on Brazil Credit Risk",
    "age_days": 85
@@ -10883,8 +11020,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.0,
-   "last_price": 13.029999732971191,
-   "pct": -13.13333511352539,
+   "last_price": 13.03,
+   "pct": -13.133333333333338,
    "outcome": "faded",
    "note": "SoFi vs. Nu: Which Digital Banking Stock Will Lead the Pack for Now?",
    "age_days": 91
@@ -11171,8 +11308,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.37,
-   "last_price": 13.029999732971191,
-   "pct": -15.224464977415797,
+   "last_price": 13.03,
+   "pct": -15.224463240078073,
    "outcome": "faded",
    "note": "NU Holdings AI Push: Can NuFormer Strengthen Its Competitive Edge?",
    "age_days": 93
@@ -11558,8 +11695,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.5957,
-   "last_price": 13.029999732971191,
-   "pct": -16.45133124533563,
+   "last_price": 13.03,
+   "pct": -16.451329533140555,
    "outcome": "faded",
    "note": "3 Top AI Stocks With Revenue Growth Over 26%",
    "age_days": 98
@@ -11668,8 +11805,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.2695,
-   "last_price": 13.029999732971191,
-   "pct": -14.666493775361403,
+   "last_price": 13.03,
+   "pct": -14.666492026588958,
    "outcome": "faded",
    "note": "Here\u2019s What Weighed on Nu Holdings (NU) in Q2",
    "age_days": 99
@@ -11813,8 +11950,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.465,
-   "last_price": 13.029999732971191,
-   "pct": -9.920499599231308,
+   "last_price": 13.03,
+   "pct": -9.920497753197377,
    "outcome": "flat",
    "note": "Q1 Earnings Highlights: Nubank (NYSE:NU) Vs The Rest Of The Personal Loan Stocks",
    "age_days": 100
@@ -11936,8 +12073,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.505,
-   "last_price": 13.029999732971191,
-   "pct": -10.168909114297204,
+   "last_price": 13.03,
+   "pct": -10.168907273354025,
    "outcome": "faded",
    "note": "This Week In Digital Payment - Array and Narmi Partner to Transform Digital Banking Servic",
    "age_days": 101
@@ -12046,8 +12183,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.3,
-   "last_price": 13.029999732971191,
-   "pct": -8.881120748453212,
+   "last_price": 13.03,
+   "pct": -8.88111888111889,
    "outcome": "flat",
    "note": "1 of Wall Street\u2019s Favorite Stocks for Long-Term Investors and 2 We Avoid",
    "age_days": 104
@@ -12281,8 +12418,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.14,
-   "last_price": 13.029999732971191,
-   "pct": -13.936593573506004,
+   "last_price": 13.03,
+   "pct": -13.936591809775436,
    "outcome": "faded",
    "note": "Fintech Stocks Gain Attention as Financial Services Go Digital",
    "age_days": 106
@@ -12437,8 +12574,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.78,
-   "last_price": 13.029999732971191,
-   "pct": -11.84032656988368,
+   "last_price": 13.03,
+   "pct": -11.840324763193506,
    "outcome": "faded",
    "note": "Fintech Stocks Gain Attention as Financial Services Go Digital",
    "age_days": 107
@@ -12582,8 +12719,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.58,
-   "last_price": 13.029999732971191,
-   "pct": -10.631003203215423,
+   "last_price": 13.03,
+   "pct": -10.631001371742117,
    "outcome": "faded",
    "note": "Should You Buy, Sell, or Hold Nu Holdings Now That Its Earnings Are Out?",
    "age_days": 108
@@ -12725,8 +12862,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.21,
-   "last_price": 13.029999732971191,
-   "pct": -8.304013138837504,
+   "last_price": 13.03,
+   "pct": -8.304011259676294,
    "outcome": "flat",
    "note": "Nu (NU) Q2 2026 Earnings Call Transcript",
    "age_days": 111
@@ -12879,8 +13016,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.61,
-   "last_price": 13.029999732971191,
-   "pct": -10.814512436884382,
+   "last_price": 13.03,
+   "pct": -10.814510609171801,
    "outcome": "faded",
    "note": "One of Wall Street\u2019s Best-Known Hedge Funds Just Loaded Up on These 5 Stocks",
    "age_days": 112
@@ -12989,8 +13126,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.35,
-   "last_price": 13.029999732971191,
-   "pct": -9.198608132604935,
+   "last_price": 13.03,
+   "pct": -9.198606271777006,
    "outcome": "flat",
    "note": "Nu Holdings Added Millions of Customers Again Last Quarter. Is the Stock Priced for That G",
    "age_days": 113
@@ -13123,8 +13260,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.74,
-   "last_price": 13.029999732971191,
-   "pct": -11.6010872932755,
+   "last_price": 13.03,
+   "pct": -11.601085481682501,
    "outcome": "faded",
    "note": "Nu Holdings Ltd (NU) (Q2 2026) Earnings Call Highlights: Record $1. ...",
    "age_days": 114
@@ -13268,8 +13405,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.23,
-   "last_price": 13.029999732971191,
-   "pct": -14.445175751994807,
+   "last_price": 13.03,
+   "pct": -14.445173998686808,
    "outcome": "faded",
    "note": "1 Stock Under $50 for Long-Term Investors and 2 We Ignore",
    "age_days": 115
@@ -13413,8 +13550,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 15.065,
-   "last_price": 13.029999732971191,
-   "pct": -13.508133202979145,
+   "last_price": 13.03,
+   "pct": -13.508131430467973,
    "outcome": "faded",
    "note": "Nu Holdings Jumps 10% to a Five-Month High, StoneCo Drops 6% as Nubank Breaks From the Pac",
    "age_days": 118
@@ -14235,8 +14372,8 @@
    "sym": "NU",
    "name": "Nu Holdings Ltd.",
    "flag_price": 14.48,
-   "last_price": 13.029999732971191,
-   "pct": -10.013813998817742,
+   "last_price": 13.03,
+   "pct": -10.01381215469614,
    "outcome": "faded",
    "note": "BeInCrypto Stage Brings Together Global Leaders at Rio Innovation Week 2026",
    "age_days": 127

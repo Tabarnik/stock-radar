@@ -3469,6 +3469,31 @@
    "balance": 8819.56,
    "pnl": 0.0,
    "open": true
+  },
+  {
+   "date": "2026-12-10",
+   "picks": 1,
+   "flagged": 9,
+   "held_already": [
+    "AAL",
+    "ANT",
+    "AVGO",
+    "MU",
+    "NVDA",
+    "SNDK",
+    "SPCX",
+    "SPY"
+   ],
+   "bought": [
+    "NU"
+   ],
+   "per_ticker": 440.98,
+   "held_days": 0,
+   "return_pct": -0.0,
+   "invested": 440.98,
+   "balance": 8819.56,
+   "pnl": -0.0,
+   "open": true
   }
  ],
  "start_cash": 10000.0,
@@ -21176,6 +21201,23 @@
   },
   {
    "date": "2026-12-10",
+   "sym": "NU",
+   "entry": 13.03,
+   "now": 13.03,
+   "ret_total": -0.0,
+   "exit_date": null,
+   "exit_price": null,
+   "ret_hold": null,
+   "still_open": true,
+   "simulated": false,
+   "already_held": false,
+   "days_left": null,
+   "held_since": null,
+   "buy_price": null,
+   "ret_since_buy": null
+  },
+  {
+   "date": "2026-12-10",
    "sym": "NVDA",
    "entry": 132.82000732421875,
    "now": 132.82,
@@ -21545,6 +21587,21 @@
    "2026-12-07": 7.75,
    "2026-12-08": 7.84,
    "2026-12-09": 7.99
+  },
+  "NU": {
+   "2026-11-20": 11.27,
+   "2026-11-23": 11.8,
+   "2026-11-24": 11.86,
+   "2026-11-25": 12.36,
+   "2026-11-27": 12.91,
+   "2026-11-30": 12.97,
+   "2026-12-01": 12.9,
+   "2026-12-02": 12.5,
+   "2026-12-03": 12.16,
+   "2026-12-04": 11.99,
+   "2026-12-07": 12.08,
+   "2026-12-08": 12.01,
+   "2026-12-09": 13.03
   },
   "NVDA": {
    "2026-11-20": 125.3297,
@@ -22229,6 +22286,21 @@
    "value": 440.98,
    "pnl": 0.0,
    "ret": 0.0,
+   "spy_ret": null,
+   "path": []
+  },
+  {
+   "sym": "NU",
+   "bought": "2026-12-10",
+   "days_left": 5,
+   "exit_on": null,
+   "entry": 13.03,
+   "price": 13.03,
+   "shares": 33.8433,
+   "alloc": 440.98,
+   "value": 440.98,
+   "pnl": -0.0,
+   "ret": -0.0,
    "spy_ret": null,
    "path": []
   }
@@ -28736,7 +28808,7 @@
      "sym": "MSFT",
      "date": "2026-07-29",
      "entry": 390.54,
-     "exit": 490.9356,
+     "exit": 490.9357,
      "ret": 25.7,
      "days": 4,
      "spy_ret": 5.7,
