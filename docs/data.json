@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T09:48:06.737517+00:00",
+ "generated_at": "2026-12-15T13:03:45.258728+00:00",
  "watch": [
   {
    "sym": "NVDA",
    "name": "NVIDIA",
    "price": 123.62000274658203,
    "pct": -0.13861784920622341,
-   "mentions": 1209,
-   "mentions_prev": 480,
+   "mentions": 1211,
+   "mentions_prev": 553,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -17,9 +17,9 @@
    "analyst_target": 232.0731,
    "earnings": null,
    "headlines": [
+    "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
     "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-    "How China's DeepSeek is moving the AI goalposts",
-    "Market Chatter: Alibaba Executive's Firm Accessed Restricted Nvidia Hopper Chips"
+    "How China's DeepSeek is moving the AI goalposts"
    ],
    "band": [
     123.62000274658203,
@@ -47,7 +47,7 @@
     ],
     [
      "Avg vol",
-     "209.9M"
+     "211.9M"
     ],
     [
      "Vol today",
@@ -58,15 +58,15 @@
      "$123.54 \u2013 $243.37"
     ]
    ],
-   "reason": "1,209 mentions today, 3x yesterday's 480. Price is -0.1% \u2014 the attention has moved further than the price; analyst consensus is buy with a $232.07 mean target (+88%); the scan flagged squeeze/penny sub.",
+   "reason": "1,211 mentions today, 2x yesterday's 553. Price is -0.1% \u2014 the attention has moved further than the price; analyst consensus is buy with a $232.07 mean target (+88%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": -0.1
+    "label": "negative",
+    "score": -0.22
    },
    "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
+    "negative buzz",
+    "bad",
+    "Attention is rising but the coverage around it is negative."
    ],
    "er": {
     "eps_estimate": 2.87,
@@ -190,7 +190,197 @@
      "2026-12-14"
     ]
    },
-   "tag": "3x Reddit mentions",
+   "tag": "2x Reddit mentions",
+   "source": "reddit"
+  },
+  {
+   "sym": "ORCL",
+   "name": "Oracle",
+   "price": 98.5999984741211,
+   "pct": -1.3516638411610686,
+   "mentions": 757,
+   "mentions_prev": 49,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [],
+   "analyst_rec": "STRONG_BUY",
+   "analyst_target": 212.434,
+   "earnings": null,
+   "headlines": [
+    "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+    "Oracle's AI boom comes with a $24.4 billion cash flow nightmare",
+    "Oracle beats on earnings and revenue"
+   ],
+   "band": [
+    96.76000213623047,
+    99.3499984741211
+   ],
+   "spark": [
+    97.18000030517578,
+    99.3499984741211,
+    96.76000213623047,
+    97.18000030517578,
+    98.5999984741211
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$307.4B"
+    ],
+    [
+     "Float",
+     "1.9B"
+    ],
+    [
+     "Short interest",
+     "2.6%"
+    ],
+    [
+     "Avg vol",
+     "35.0M"
+    ],
+    [
+     "Vol today",
+     "63.9M"
+    ],
+    [
+     "52w range",
+     "$92.27 \u2013 $250.25"
+    ]
+   ],
+   "reason": "757 mentions today, 15x yesterday's 49. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $212.43 mean target (+115%).",
+   "tone": {
+    "label": "positive",
+    "score": 0.18
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": 2.06,
+    "beat_record": "beat 4 of last 4",
+    "avg_surprise": 7.9,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     189.44,
+     195.38,
+     193.13,
+     196.42,
+     189.07,
+     175.28,
+     162.84,
+     141.31,
+     158.44,
+     146.51,
+     143.86,
+     151.34,
+     153.47,
+     148.09,
+     138.18,
+     144.83,
+     137.1,
+     173.81,
+     172.04,
+     170.6,
+     194.55,
+     191.57,
+     190.71,
+     224.17,
+     212.15,
+     182.82,
+     182.97,
+     147.47,
+     139.27,
+     140.12,
+     125.94,
+     114.57,
+     129.39,
+     146.48,
+     149.97,
+     145.93,
+     150.29,
+     158.19,
+     149.73,
+     147.07,
+     136.59,
+     141.78,
+     141.4,
+     128.23,
+     126.16,
+     130.67,
+     116.1,
+     125.35,
+     101.19,
+     107.13,
+     97.52,
+     97.18,
+     98.6
+    ],
+    "dates": [
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14"
+    ]
+   },
+   "tag": "15x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -198,8 +388,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 697.4299926757812,
    "pct": -0.38281226398801255,
-   "mentions": 743,
-   "mentions_prev": 151,
+   "mentions": 740,
+   "mentions_prev": 182,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -209,9 +399,9 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
-    "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-    "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: \u2018It\u2019s Just Lazy\u2019"
+    "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can\u2019t Wait That Out",
+    "Keynes Said By 2030 We'd Be 4 To 8 Times Richer And Work 15 Hours A Week. We Got 7.9x And 34 Hours.",
+    "Is The Whole Stock Market Falling, Or Seven Giants?"
    ],
    "band": [
     697.4299926757812,
@@ -227,7 +417,7 @@
    "stats": [
     [
      "Avg vol",
-     "50.2M"
+     "50.3M"
     ],
     [
      "Vol today",
@@ -238,7 +428,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "743 mentions today, 5x yesterday's 151. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "740 mentions today, 4x yesterday's 182. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": -0.03
@@ -362,197 +552,7 @@
      "2026-12-14"
     ]
    },
-   "tag": "5x Reddit mentions",
-   "source": "reddit"
-  },
-  {
-   "sym": "ORCL",
-   "name": "Oracle",
-   "price": 98.5999984741211,
-   "pct": -1.3516638411610686,
-   "mentions": 741,
-   "mentions_prev": 38,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [],
-   "analyst_rec": "STRONG_BUY",
-   "analyst_target": 222.4478,
-   "earnings": null,
-   "headlines": [
-    "Oracle beats on earnings and revenue",
-    "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
-    "Oracle revenue tops $22B as cloud results beat Q2 estimates"
-   ],
-   "band": [
-    96.76000213623047,
-    99.3499984741211
-   ],
-   "spark": [
-    97.18000030517578,
-    99.3499984741211,
-    96.76000213623047,
-    97.18000030517578,
-    98.5999984741211
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$307.4B"
-    ],
-    [
-     "Float",
-     "1.9B"
-    ],
-    [
-     "Short interest",
-     "2.6%"
-    ],
-    [
-     "Avg vol",
-     "34.5M"
-    ],
-    [
-     "Vol today",
-     "63.9M"
-    ],
-    [
-     "52w range",
-     "$92.27 \u2013 $250.25"
-    ]
-   ],
-   "reason": "741 mentions today, 20x yesterday's 38. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $222.45 mean target (+126%).",
-   "tone": {
-    "label": "positive",
-    "score": 0.35
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 2.02,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 7.9,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     189.44,
-     195.38,
-     193.13,
-     196.42,
-     189.07,
-     175.28,
-     162.84,
-     141.31,
-     158.44,
-     146.51,
-     143.86,
-     151.34,
-     153.47,
-     148.09,
-     138.18,
-     144.83,
-     137.1,
-     173.81,
-     172.04,
-     170.6,
-     194.55,
-     191.57,
-     190.71,
-     224.17,
-     212.15,
-     182.82,
-     182.97,
-     147.47,
-     139.27,
-     140.12,
-     125.94,
-     114.57,
-     129.39,
-     146.48,
-     149.97,
-     145.93,
-     150.29,
-     158.19,
-     149.73,
-     147.07,
-     136.59,
-     141.78,
-     141.4,
-     128.23,
-     126.16,
-     130.67,
-     116.1,
-     125.35,
-     101.19,
-     107.13,
-     97.52,
-     97.18,
-     98.6
-    ],
-    "dates": [
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14"
-    ]
-   },
-   "tag": "20x Reddit mentions",
+   "tag": "4x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -560,7 +560,7 @@
    "name": "Micron Technology",
    "price": 739.6500244140625,
    "pct": -1.3471124489413138,
-   "mentions": 355,
+   "mentions": 342,
    "mentions_prev": 101,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -571,9 +571,9 @@
    "analyst_target": 1394.5778,
    "earnings": "Dec 17 (2d)",
    "headlines": [
-    "MU, SNDK, SKHY In Focus: Counterpoint Says Smartphones With Recycled Memory Will Double Next Year Amid Record Chip Prices",
-    "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-    "Oracle's next move could rattle more than its own stock"
+    "Micron Stock\u2019s New Resilience Defies Memory Warning",
+    "US stock futures up as Oracle results boost AI sentiment",
+    "Nvidia Could Get Micronized at This Rate. Here\u2019s Why"
    ],
    "band": [
     665.1500244140625,
@@ -601,7 +601,7 @@
     ],
     [
      "Avg vol",
-     "31.5M"
+     "31.8M"
     ],
     [
      "Vol today",
@@ -612,10 +612,10 @@
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "355 mentions today, 4x yesterday's 101. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,394.58 mean target (+89%); earnings land Dec 17 (2d); the scan flagged squeeze/penny sub.",
+   "reason": "342 mentions today, 3x yesterday's 101. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,394.58 mean target (+89%); earnings land Dec 17 (2d); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.0
+    "score": 0.02
    },
    "read": [
     "quiet",
@@ -746,7 +746,7 @@
      "2026-12-14"
     ]
    },
-   "tag": "4x Reddit mentions",
+   "tag": "3x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -763,9 +763,9 @@
    "analyst_target": 145.93222,
    "earnings": null,
    "headlines": [
+    "Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration",
     "Belfort Labs doesn't 'compromise' data security for AI usage, CEO explains",
-    "Who really measures AI risk? Lessons and takeaways from a recent Amodei interview",
-    "After Dario Amodei's 60 Minutes interview, who can really measure AI risk?"
+    "Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?"
    ],
    "band": [
     116.19999694824219,
@@ -793,7 +793,7 @@
     ],
     [
      "Avg vol",
-     "239.3M"
+     "234.2M"
     ],
     [
      "Vol today",
@@ -806,8 +806,8 @@
    ],
    "reason": "Price is +1.3% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $145.93 mean target (+18%).",
    "tone": {
-    "label": "negative",
-    "score": -0.31
+    "label": "mixed",
+    "score": 0.05
    },
    "read": [
     "quiet",
@@ -818,146 +818,6 @@
     "eps_estimate": -0.18
    },
    "chart": null,
-   "tag": "Yahoo most-active",
-   "source": "yahoo"
-  },
-  {
-   "sym": "SPCX",
-   "name": "Space Exploration Technologies ",
-   "price": 146.95,
-   "pct": 1.51285,
-   "mentions": null,
-   "mentions_prev": null,
-   "mom": null,
-   "label": "",
-   "flags": [],
-   "analyst_rec": "BUY",
-   "analyst_target": 252.41846,
-   "earnings": null,
-   "headlines": [
-    "SpaceX Just Borrowed $32 Billion, and It's Not for Rockets",
-    "T Mobile (TMUS) Stock Looks About Right At This Price",
-    "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal"
-   ],
-   "band": [
-    135.1300048828125,
-    146.95
-   ],
-   "spark": [
-    135.1300048828125,
-    137.97999572753906,
-    139.22000122070312,
-    144.75999450683594,
-    146.9499969482422
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$2.0T"
-    ],
-    [
-     "Float",
-     "4.7B"
-    ],
-    [
-     "Short interest",
-     "2.3%"
-    ],
-    [
-     "Avg vol",
-     "101.8M"
-    ],
-    [
-     "Vol today",
-     "108.7M"
-    ],
-    [
-     "52w range",
-     "$104.83 \u2013 $225.64"
-    ]
-   ],
-   "reason": "Price is +1.5% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $252.42 mean target (+72%).",
-   "tone": {
-    "label": "positive",
-    "score": 0.15
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 0.36,
-    "beat_record": "beat 2 of last 2",
-    "avg_surprise": 0.9,
-    "expect": [
-     "mixed",
-     "Mixed record against estimates"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     160.95,
-     185.0,
-     153.23,
-     162.0,
-     145.3,
-     123.99,
-     115.07,
-     108.37,
-     133.11,
-     140.0,
-     136.97,
-     141.5,
-     147.95,
-     151.21,
-     152.71,
-     148.68,
-     158.96,
-     162.57,
-     146.03,
-     147.49,
-     134.72,
-     134.27,
-     139.11,
-     127.79,
-     133.59,
-     132.01,
-     144.76,
-     146.95
-    ],
-    "dates": [
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14"
-    ]
-   },
    "tag": "Yahoo most-active",
    "source": "yahoo"
   },
@@ -975,9 +835,9 @@
    "analyst_target": 233.28125,
    "earnings": null,
    "headlines": [
-    "MU, SNDK, SKHY In Focus: Counterpoint Says Smartphones With Recycled Memory Will Double Next Year Amid Record Chip Prices",
-    "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity",
-    "Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds"
+    "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today\u2019s Market",
+    "Where Could Sandisk Stock Be A Year From Now?",
+    "MU, SNDK, SKHY In Focus: Counterpoint Says Smartphones With Recycled Memory Will Double Next Year Amid Record Chip Prices"
    ],
    "band": [
     85.43000030517578,
@@ -1005,7 +865,7 @@
     ],
     [
      "Avg vol",
-     "92.2M"
+     "92.9M"
     ],
     [
      "Vol today",
@@ -1018,8 +878,8 @@
    ],
    "reason": "Price is +0.7% \u2014 the attention has moved further than the price. Analyst consensus is strong buy with a $233.28 mean target (+171%).",
    "tone": {
-    "label": "positive",
-    "score": 0.32
+    "label": "mixed",
+    "score": 0.0
    },
    "read": [
     "quiet",
@@ -1162,7 +1022,7 @@
    "label": "",
    "flags": [],
    "analyst_rec": "BUY",
-   "analyst_target": 4.898547,
+   "analyst_target": 4.907558,
    "earnings": null,
    "headlines": [
     "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are \u201cCapable of Being a Robotaxi\u201d",
@@ -1195,7 +1055,7 @@
     ],
     [
      "Avg vol",
-     "40.9M"
+     "41.8M"
     ],
     [
      "Vol today",
@@ -1206,7 +1066,7 @@
      "$2.25 \u2013 $7.00"
     ]
    ],
-   "reason": "Price is +4.9% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $4.90 mean target (+77%).",
+   "reason": "Price is +4.9% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $4.91 mean target (+78%).",
    "tone": {
     "label": "mixed",
     "score": 0.01
@@ -1340,6 +1200,198 @@
    },
    "tag": "Yahoo most-active",
    "source": "yahoo"
+  },
+  {
+   "sym": "INTC",
+   "name": "Intel Corporation",
+   "price": 51.86,
+   "pct": -5.10522,
+   "mentions": null,
+   "mentions_prev": null,
+   "mom": null,
+   "label": "",
+   "flags": [],
+   "analyst_rec": "BUY",
+   "analyst_target": 88.2381,
+   "earnings": null,
+   "headlines": [
+    "US stock futures up as Oracle results boost AI sentiment",
+    "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I\u2019m Following",
+    "Broadcom and Micron Lead Wall Street's AI Chip Picks as 2027 Risks Build"
+   ],
+   "band": [
+    51.86,
+    57.54999923706055
+   ],
+   "spark": [
+    55.349998474121094,
+    57.54999923706055,
+    53.279998779296875,
+    54.650001525878906,
+    51.86000061035156
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$275.6B"
+    ],
+    [
+     "Float",
+     "4.9B"
+    ],
+    [
+     "Short interest",
+     "3.4%"
+    ],
+    [
+     "Avg vol",
+     "120.9M"
+    ],
+    [
+     "Vol today",
+     "87.6M"
+    ],
+    [
+     "52w range",
+     "$34.95 \u2013 $142.35"
+    ]
+   ],
+   "reason": "Price is -5.1% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $88.24 mean target (+70%).",
+   "tone": {
+    "label": "mixed",
+    "score": 0.04
+   },
+   "read": [
+    "fading",
+    "muted",
+    "Down on the day and the chatter is cooling with it."
+   ],
+   "er": {
+    "date": "Jan 28",
+    "days_away": 44,
+    "eps_estimate": 0.25,
+    "beat_record": "beat 4 of last 4",
+    "avg_surprise": 5.8,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     36.82,
+     36.2,
+     39.38,
+     45.55,
+     46.96,
+     45.07,
+     46.47,
+     50.59,
+     46.79,
+     44.11,
+     45.61,
+     43.42,
+     45.77,
+     43.87,
+     43.13,
+     50.38,
+     62.38,
+     68.5,
+     82.54,
+     99.62,
+     124.92,
+     108.77,
+     119.84,
+     114.68,
+     99.17,
+     124.57,
+     133.99,
+     128.32,
+     120.35,
+     109.84,
+     95.04,
+     92.32,
+     90.2,
+     101.65,
+     102.5,
+     90.07,
+     89.47,
+     95.8,
+     102.94,
+     108.6,
+     123.0,
+     119.33,
+     104.7,
+     89.85,
+     86.96,
+     65.76,
+     56.28,
+     59.66,
+     51.28,
+     57.4,
+     58.51,
+     54.65,
+     51.86
+    ],
+    "dates": [
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14"
+    ]
+   },
+   "tag": "Yahoo most-active",
+   "source": "yahoo"
   }
  ],
  "buzz": [
@@ -1348,8 +1400,8 @@
    "name": "NVIDIA",
    "price": 123.62000274658203,
    "pct": -0.13861784920622341,
-   "mentions": 1209,
-   "mentions_prev": 480,
+   "mentions": 1211,
+   "mentions_prev": 553,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1359,9 +1411,9 @@
    "analyst_target": 232.0731,
    "earnings": null,
    "headlines": [
+    "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
     "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-    "How China's DeepSeek is moving the AI goalposts",
-    "Market Chatter: Alibaba Executive's Firm Accessed Restricted Nvidia Hopper Chips"
+    "How China's DeepSeek is moving the AI goalposts"
    ],
    "band": [
     123.62000274658203,
@@ -1389,7 +1441,7 @@
     ],
     [
      "Avg vol",
-     "209.9M"
+     "211.9M"
     ],
     [
      "Vol today",
@@ -1400,15 +1452,15 @@
      "$123.54 \u2013 $243.37"
     ]
    ],
-   "reason": "1,209 mentions today, 3x yesterday's 480. Price is -0.1% \u2014 the attention has moved further than the price; analyst consensus is buy with a $232.07 mean target (+88%); the scan flagged squeeze/penny sub.",
+   "reason": "1,211 mentions today, 2x yesterday's 553. Price is -0.1% \u2014 the attention has moved further than the price; analyst consensus is buy with a $232.07 mean target (+88%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": -0.1
+    "label": "negative",
+    "score": -0.22
    },
    "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
+    "negative buzz",
+    "bad",
+    "Attention is rising but the coverage around it is negative."
    ],
    "er": {
     "eps_estimate": 2.87,
@@ -1534,12 +1586,200 @@
    }
   },
   {
+   "sym": "ORCL",
+   "name": "Oracle",
+   "price": 98.5999984741211,
+   "pct": -1.3516638411610686,
+   "mentions": 757,
+   "mentions_prev": 49,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [],
+   "analyst_rec": "STRONG_BUY",
+   "analyst_target": 212.434,
+   "earnings": null,
+   "headlines": [
+    "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+    "Oracle's AI boom comes with a $24.4 billion cash flow nightmare",
+    "Oracle beats on earnings and revenue"
+   ],
+   "band": [
+    96.76000213623047,
+    99.3499984741211
+   ],
+   "spark": [
+    97.18000030517578,
+    99.3499984741211,
+    96.76000213623047,
+    97.18000030517578,
+    98.5999984741211
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$307.4B"
+    ],
+    [
+     "Float",
+     "1.9B"
+    ],
+    [
+     "Short interest",
+     "2.6%"
+    ],
+    [
+     "Avg vol",
+     "35.0M"
+    ],
+    [
+     "Vol today",
+     "63.9M"
+    ],
+    [
+     "52w range",
+     "$92.27 \u2013 $250.25"
+    ]
+   ],
+   "reason": "757 mentions today, 15x yesterday's 49. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $212.43 mean target (+115%).",
+   "tone": {
+    "label": "positive",
+    "score": 0.18
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": 2.06,
+    "beat_record": "beat 4 of last 4",
+    "avg_surprise": 7.9,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     189.44,
+     195.38,
+     193.13,
+     196.42,
+     189.07,
+     175.28,
+     162.84,
+     141.31,
+     158.44,
+     146.51,
+     143.86,
+     151.34,
+     153.47,
+     148.09,
+     138.18,
+     144.83,
+     137.1,
+     173.81,
+     172.04,
+     170.6,
+     194.55,
+     191.57,
+     190.71,
+     224.17,
+     212.15,
+     182.82,
+     182.97,
+     147.47,
+     139.27,
+     140.12,
+     125.94,
+     114.57,
+     129.39,
+     146.48,
+     149.97,
+     145.93,
+     150.29,
+     158.19,
+     149.73,
+     147.07,
+     136.59,
+     141.78,
+     141.4,
+     128.23,
+     126.16,
+     130.67,
+     116.1,
+     125.35,
+     101.19,
+     107.13,
+     97.52,
+     97.18,
+     98.6
+    ],
+    "dates": [
+     "2025-12-15",
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "price": 697.4299926757812,
    "pct": -0.38281226398801255,
-   "mentions": 743,
-   "mentions_prev": 151,
+   "mentions": 740,
+   "mentions_prev": 182,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1549,9 +1789,9 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
-    "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-    "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: \u2018It\u2019s Just Lazy\u2019"
+    "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can\u2019t Wait That Out",
+    "Keynes Said By 2030 We'd Be 4 To 8 Times Richer And Work 15 Hours A Week. We Got 7.9x And 34 Hours.",
+    "Is The Whole Stock Market Falling, Or Seven Giants?"
    ],
    "band": [
     697.4299926757812,
@@ -1567,7 +1807,7 @@
    "stats": [
     [
      "Avg vol",
-     "50.2M"
+     "50.3M"
     ],
     [
      "Vol today",
@@ -1578,7 +1818,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "743 mentions today, 5x yesterday's 151. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "740 mentions today, 4x yesterday's 182. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": -0.03
@@ -1704,199 +1944,11 @@
    }
   },
   {
-   "sym": "ORCL",
-   "name": "Oracle",
-   "price": 98.5999984741211,
-   "pct": -1.3516638411610686,
-   "mentions": 741,
-   "mentions_prev": 38,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [],
-   "analyst_rec": "STRONG_BUY",
-   "analyst_target": 222.4478,
-   "earnings": null,
-   "headlines": [
-    "Oracle beats on earnings and revenue",
-    "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
-    "Oracle revenue tops $22B as cloud results beat Q2 estimates"
-   ],
-   "band": [
-    96.76000213623047,
-    99.3499984741211
-   ],
-   "spark": [
-    97.18000030517578,
-    99.3499984741211,
-    96.76000213623047,
-    97.18000030517578,
-    98.5999984741211
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$307.4B"
-    ],
-    [
-     "Float",
-     "1.9B"
-    ],
-    [
-     "Short interest",
-     "2.6%"
-    ],
-    [
-     "Avg vol",
-     "34.5M"
-    ],
-    [
-     "Vol today",
-     "63.9M"
-    ],
-    [
-     "52w range",
-     "$92.27 \u2013 $250.25"
-    ]
-   ],
-   "reason": "741 mentions today, 20x yesterday's 38. Price is -1.4% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $222.45 mean target (+126%).",
-   "tone": {
-    "label": "positive",
-    "score": 0.35
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 2.02,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 7.9,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     189.44,
-     195.38,
-     193.13,
-     196.42,
-     189.07,
-     175.28,
-     162.84,
-     141.31,
-     158.44,
-     146.51,
-     143.86,
-     151.34,
-     153.47,
-     148.09,
-     138.18,
-     144.83,
-     137.1,
-     173.81,
-     172.04,
-     170.6,
-     194.55,
-     191.57,
-     190.71,
-     224.17,
-     212.15,
-     182.82,
-     182.97,
-     147.47,
-     139.27,
-     140.12,
-     125.94,
-     114.57,
-     129.39,
-     146.48,
-     149.97,
-     145.93,
-     150.29,
-     158.19,
-     149.73,
-     147.07,
-     136.59,
-     141.78,
-     141.4,
-     128.23,
-     126.16,
-     130.67,
-     116.1,
-     125.35,
-     101.19,
-     107.13,
-     97.52,
-     97.18,
-     98.6
-    ],
-    "dates": [
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14"
-    ]
-   }
-  },
-  {
    "sym": "MU",
    "name": "Micron Technology",
    "price": 739.6500244140625,
    "pct": -1.3471124489413138,
-   "mentions": 355,
+   "mentions": 342,
    "mentions_prev": 101,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -1907,9 +1959,9 @@
    "analyst_target": 1394.5778,
    "earnings": "Dec 17 (2d)",
    "headlines": [
-    "MU, SNDK, SKHY In Focus: Counterpoint Says Smartphones With Recycled Memory Will Double Next Year Amid Record Chip Prices",
-    "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-    "Oracle's next move could rattle more than its own stock"
+    "Micron Stock\u2019s New Resilience Defies Memory Warning",
+    "US stock futures up as Oracle results boost AI sentiment",
+    "Nvidia Could Get Micronized at This Rate. Here\u2019s Why"
    ],
    "band": [
     665.1500244140625,
@@ -1937,7 +1989,7 @@
     ],
     [
      "Avg vol",
-     "31.5M"
+     "31.8M"
     ],
     [
      "Vol today",
@@ -1948,10 +2000,10 @@
      "$221.69 \u2013 $1255.00"
     ]
    ],
-   "reason": "355 mentions today, 4x yesterday's 101. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,394.58 mean target (+89%); earnings land Dec 17 (2d); the scan flagged squeeze/penny sub.",
+   "reason": "342 mentions today, 3x yesterday's 101. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,394.58 mean target (+89%); earnings land Dec 17 (2d); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.0
+    "score": 0.02
    },
    "read": [
     "quiet",
@@ -2088,8 +2140,8 @@
    "name": "Invesco QQQ ETF",
    "price": 631.7999877929688,
    "pct": -0.44746834456825535,
-   "mentions": 215,
-   "mentions_prev": 65,
+   "mentions": 228,
+   "mentions_prev": 66,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2099,9 +2151,9 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Exchange-Traded Funds Fall as US Equities Decline After Midday",
-    "HSBC Drops Bold S&P 500 Forecast for 2027",
-    "Buy Anthropic Near $121 (With a $95 Dip-Buy Zone): A 3-Year Plan for Wall Street\u2019s Biggest IPO"
+    "The Nasdaq-100 Is About to Flash a Death Cross",
+    "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down.",
+    "Vanguard\u2019s Top Economist Told the WSJ You May Be \u201cSitting on Too Much Risk.\u201d Here\u2019s the 5-Minute Check"
    ],
    "band": [
     631.7999877929688,
@@ -2117,7 +2169,7 @@
    "stats": [
     [
      "Avg vol",
-     "46.5M"
+     "46.7M"
     ],
     [
      "Vol today",
@@ -2128,10 +2180,10 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "215 mentions today, 3x yesterday's 65. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "228 mentions today, 3x yesterday's 66. Price is -0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.13
+    "score": -0.13
    },
    "read": [
     "quiet",
@@ -2258,8 +2310,8 @@
    "name": "DTE Energy",
    "price": 133.75999450683594,
    "pct": 1.1980917219987353,
-   "mentions": 129,
-   "mentions_prev": 38,
+   "mentions": 131,
+   "mentions_prev": 39,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2310,7 +2362,7 @@
      "$119.68 \u2013 $155.75"
     ]
    ],
-   "reason": "129 mentions today, 3x yesterday's 38. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $151.83 mean target (+14%); the scan flagged squeeze/penny sub.",
+   "reason": "131 mentions today, 3x yesterday's 39. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $151.83 mean target (+14%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.24
@@ -2448,8 +2500,8 @@
    "name": "Tesla",
    "price": 362.57000732421875,
    "pct": -0.20093384965077385,
-   "mentions": 117,
-   "mentions_prev": 18,
+   "mentions": 128,
+   "mentions_prev": 17,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2459,9 +2511,9 @@
    "analyst_target": 406.72208,
    "earnings": null,
    "headlines": [
-    "Elon Musk loves Reality View, but the feature he promised is late",
-    "\u2018All These Things Are Up for Review\u2019: Texas Democrats Reportedly Take Aim at Elon Musk\u2019s Tesla Tax Breaks, SpaceX Privileges",
-    "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings"
+    "Tesla stock jumps after EU votes to approve Assisted Driving",
+    "\u2018Hundred-year flood\u2019: Tim Cook said he has never seen a price shock like this \u2014 Elon Musk agrees. Protect your wealth",
+    "Tesla Says \u2018Software Is Ready To Go\u2019 After Securing Much-Awaited EU Backing For Assisted Driving Rollout"
    ],
    "band": [
     347.8699951171875,
@@ -2489,7 +2541,7 @@
     ],
     [
      "Avg vol",
-     "36.6M"
+     "36.8M"
     ],
     [
      "Vol today",
@@ -2500,10 +2552,10 @@
      "$297.38 \u2013 $498.83"
     ]
    ],
-   "reason": "117 mentions today, 6x yesterday's 18. Price is -0.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $406.72 mean target (+12%); the scan flagged squeeze/penny sub.",
+   "reason": "128 mentions today, 8x yesterday's 17. Price is -0.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $406.72 mean target (+12%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
-    "score": 0.35
+    "score": 0.45
    },
    "read": [
     "quiet",
@@ -2640,8 +2692,8 @@
    "name": "AMD",
    "price": 408.5,
    "pct": -0.6411262066873733,
-   "mentions": 85,
-   "mentions_prev": 43,
+   "mentions": 101,
+   "mentions_prev": 47,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2651,9 +2703,9 @@
    "analyst_target": 643.1306,
    "earnings": null,
    "headlines": [
-    "AMD just delivered a massive AI demand signal, not unlike Broadcom",
-    "Oracle's next move could rattle more than its own stock",
-    "Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds"
+    "NVIDIA Is Down This Week as Broadcom Gains. Is the AI Leadership Changing Hands?",
+    "The Nasdaq-100 Is About to Flash a Death Cross",
+    "HBM4E Could Bring \u201c53% More Revenue per Stack,\u201d per Shay Boloor. Micron\u2019s Guidance Should Show the Same Lift"
    ],
    "band": [
     407.45001220703125,
@@ -2681,7 +2733,7 @@
     ],
     [
      "Avg vol",
-     "30.2M"
+     "30.3M"
     ],
     [
      "Vol today",
@@ -2692,10 +2744,10 @@
      "$188.22 \u2013 $658.52"
     ]
    ],
-   "reason": "85 mentions, up from 43 yesterday. Price is -0.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $643.13 mean target (+57%); the scan flagged squeeze/penny sub.",
+   "reason": "101 mentions today, 2x yesterday's 47. Price is -0.6% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $643.13 mean target (+57%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.13
+    "score": -0.09
    },
    "read": [
     "quiet",
@@ -2826,12 +2878,152 @@
    }
   },
   {
+   "sym": "SPCX",
+   "name": "SpaceX",
+   "price": 146.9499969482422,
+   "pct": 0.8600018862723219,
+   "mentions": 84,
+   "mentions_prev": 27,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [
+    "squeeze/penny sub"
+   ],
+   "analyst_rec": "BUY",
+   "analyst_target": 252.41846,
+   "earnings": null,
+   "headlines": [
+    "\u2018Hundred-year flood\u2019: Tim Cook said he has never seen a price shock like this \u2014 Elon Musk agrees. Protect your wealth",
+    "The Stock Market Passed the Oracle Test. Anthropic Is Next.",
+    "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet"
+   ],
+   "band": [
+    135.1300048828125,
+    146.9499969482422
+   ],
+   "spark": [
+    135.1300048828125,
+    137.97999572753906,
+    139.22000122070312,
+    144.75999450683594,
+    146.9499969482422
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$2.0T"
+    ],
+    [
+     "Float",
+     "4.7B"
+    ],
+    [
+     "Short interest",
+     "2.3%"
+    ],
+    [
+     "Avg vol",
+     "102.4M"
+    ],
+    [
+     "Vol today",
+     "108.7M"
+    ],
+    [
+     "52w range",
+     "$104.83 \u2013 $225.64"
+    ]
+   ],
+   "reason": "84 mentions today, 3x yesterday's 27. Price is +0.9% \u2014 the attention has moved further than the price; analyst consensus is buy with a $252.42 mean target (+72%); the scan flagged squeeze/penny sub.",
+   "tone": {
+    "label": "positive",
+    "score": 0.16
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": 0.36,
+    "beat_record": "beat 2 of last 2",
+    "avg_surprise": 0.9,
+    "expect": [
+     "mixed",
+     "Mixed record against estimates"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     160.95,
+     185.0,
+     153.23,
+     162.0,
+     145.3,
+     123.99,
+     115.07,
+     108.37,
+     133.11,
+     140.0,
+     136.97,
+     141.5,
+     147.95,
+     151.21,
+     152.71,
+     148.68,
+     158.96,
+     162.57,
+     146.03,
+     147.49,
+     134.72,
+     134.27,
+     139.11,
+     127.79,
+     133.59,
+     132.01,
+     144.76,
+     146.95
+    ],
+    "dates": [
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
    "sym": "MSTR",
    "name": "MicroStrategy",
    "price": 59.04999923706055,
    "pct": 1.1649807042325673,
-   "mentions": 85,
-   "mentions_prev": 32,
+   "mentions": 83,
+   "mentions_prev": 34,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [],
@@ -2839,9 +3031,9 @@
    "analyst_target": 224.26666,
    "earnings": null,
    "headlines": [
-    "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity",
-    "Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
-    "\u201cFire, Ready, Aim\u201d: Bitmine Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?"
+    "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today\u2019s Market",
+    "Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound",
+    "Stocks to Watch: Oracle, AstraZeneca, Strategy"
    ],
    "band": [
     59.04999923706055,
@@ -2857,7 +3049,7 @@
    "stats": [
     [
      "Market cap",
-     "$25.4B"
+     "$25.7B"
     ],
     [
      "Float",
@@ -2880,10 +3072,10 @@
      "$59.00 \u2013 $197.00"
     ]
    ],
-   "reason": "85 mentions today, 3x yesterday's 32. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $224.27 mean target (+280%).",
+   "reason": "83 mentions today, 2x yesterday's 34. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $224.27 mean target (+280%).",
    "tone": {
     "label": "mixed",
-    "score": 0.15
+    "score": -0.1
    },
    "read": [
     "quiet",
@@ -3012,198 +3204,6 @@
      "2026-12-14"
     ]
    }
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "price": 428.19000244140625,
-   "pct": -0.26552944322403144,
-   "mentions": 76,
-   "mentions_prev": 5,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [
-    "squeeze/penny sub"
-   ],
-   "analyst_rec": "STRONG_BUY",
-   "analyst_target": 636.5469,
-   "earnings": null,
-   "headlines": [
-    "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-    "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
-    "Bill Gates\u2019 Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft\u2019s $150 Million Would Be Worth About $340 Billion."
-   ],
-   "band": [
-    428.19000244140625,
-    476.8800048828125
-   ],
-   "spark": [
-    476.8800048828125,
-    457.8900146484375,
-    441.6000061035156,
-    439.9100036621094,
-    428.19000244140625
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$3.2T"
-    ],
-    [
-     "Float",
-     "7.4B"
-    ],
-    [
-     "Short interest",
-     "1.1%"
-    ],
-    [
-     "Avg vol",
-     "25.2M"
-    ],
-    [
-     "Vol today",
-     "25.7M"
-    ],
-    [
-     "52w range",
-     "$349.20 \u2013 $559.15"
-    ]
-   ],
-   "reason": "76 mentions today, 15x yesterday's 5. Price is -0.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $636.55 mean target (+49%); the scan flagged squeeze/penny sub.",
-   "tone": {
-    "label": "mixed",
-    "score": -0.07
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "date": "Jan 27",
-    "days_away": 43,
-    "eps_estimate": 4.85,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 6.5,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     481.93,
-     483.7,
-     469.05,
-     475.34,
-     456.08,
-     462.12,
-     426.75,
-     397.84,
-     398.02,
-     394.86,
-     390.4,
-     406.52,
-     393.19,
-     379.6,
-     354.64,
-     371.24,
-     368.66,
-     420.27,
-     422.09,
-     411.97,
-     412.65,
-     419.41,
-     416.98,
-     448.53,
-     415.09,
-     389.25,
-     377.96,
-     371.55,
-     389.0,
-     383.64,
-     392.32,
-     380.25,
-     462.95,
-     498.09,
-     493.52,
-     482.31,
-     512.54,
-     498.74,
-     494.67,
-     492.83,
-     515.17,
-     516.53,
-     534.04,
-     528.03,
-     523.5,
-     520.9,
-     529.59,
-     522.87,
-     484.52,
-     492.85,
-     450.0,
-     439.91,
-     428.19
-    ],
-    "dates": [
-     "2025-12-15",
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14"
-    ]
-   }
   }
  ],
  "gainers": [
@@ -3273,8 +3273,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock",
-    "Is Oruka Therapeutics (ORKA) Above Fair Value After Trial Results?"
+    "AbbVie\u2019s Skyrizi Is Dosed Quarterly. Oruka\u2019s Once-a-Year Data Is \u201cA New Treatment Paradigm\u201d",
+    "Once Yearly Dosing Data Might Change The Case For Oruka Therapeutics Stock"
    ],
    "band": null,
    "spark": [],
@@ -3341,8 +3341,8 @@
  "standouts": [],
  "session": {
   "tracked": 10,
-  "up": 2,
-  "down": 8,
+  "up": 3,
+  "down": 7,
   "flagged": 8,
   "standouts": 0
  },
@@ -3363,8 +3363,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 146.95,
-   "last_price": 146.95,
-   "pct": 0.0,
+   "last_price": 146.9499969482422,
+   "pct": -2.076732086513315e-06,
    "outcome": "flat",
    "note": "SpaceX Just Borrowed $32 Billion, and It's Not for Rockets",
    "age_days": 0
@@ -3426,6 +3426,17 @@
   },
   {
    "date": "2026-12-15",
+   "sym": "INTC",
+   "name": "Intel Corporation",
+   "flag_price": 51.86,
+   "last_price": 51.86,
+   "pct": 0.0,
+   "outcome": "flat",
+   "note": "US stock futures up as Oracle results boost AI sentiment",
+   "age_days": 0
+  },
+  {
+   "date": "2026-12-15",
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "flag_price": 123.21,
@@ -3451,8 +3462,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 139.22,
-   "last_price": 146.95,
-   "pct": 5.5523631662117445,
+   "last_price": 146.9499969482422,
+   "pct": 5.55236097417195,
    "outcome": "flat",
    "note": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
    "age_days": 4
@@ -3583,8 +3594,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 137.98,
-   "last_price": 146.95,
-   "pct": 6.500942165531236,
+   "last_price": 146.9499969482422,
+   "pct": 6.500939953791998,
    "outcome": "flat",
    "note": "SpaceX Denies Using Grain To Buy T-Mobile\u2019s Airwaves \u2014 Calls AT&T\u2019s Claim A \u2018Laughable Con",
    "age_days": 5
@@ -3726,8 +3737,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 137.98,
-   "last_price": 146.95,
-   "pct": 6.500942165531236,
+   "last_price": 146.9499969482422,
+   "pct": 6.500939953791998,
    "outcome": "flat",
    "note": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
    "age_days": 6
@@ -3825,8 +3836,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 135.125,
-   "last_price": 146.95,
-   "pct": 8.751156336725247,
+   "last_price": 146.9499969482422,
+   "pct": 8.75115407825509,
    "outcome": "flat",
    "note": "Why Tesla was so hard to value in the SpaceX merger talks",
    "age_days": 7
@@ -4045,8 +4056,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 131.9,
-   "last_price": 146.95,
-   "pct": 11.410159211523869,
+   "last_price": 146.9499969482422,
+   "pct": 11.410156897833344,
    "outcome": "worked",
    "note": "What a combined Tesla and SpaceX would look like in one chart",
    "age_days": 11
@@ -4166,8 +4177,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 138.77,
-   "last_price": 146.95,
-   "pct": 5.894645816819182,
+   "last_price": 146.9499969482422,
+   "pct": 5.894643617671093,
    "outcome": "flat",
    "note": "Tesla and SpaceX could merge by Christmas: Report",
    "age_days": 12
@@ -4628,8 +4639,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 133.59,
-   "last_price": 146.95,
-   "pct": 10.000748559023867,
+   "last_price": 146.9499969482422,
+   "pct": 10.000746274603028,
    "outcome": "worked",
    "note": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and Spa",
    "age_days": 18
@@ -4716,8 +4727,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 127.44,
-   "last_price": 146.95,
-   "pct": 15.309165097300683,
+   "last_price": 146.9499969482422,
+   "pct": 15.309162702638254,
    "outcome": "worked",
    "note": "SpaceX, Elon Musk to give one share each to active Trump Accounts",
    "age_days": 19
@@ -4771,8 +4782,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 126.35,
-   "last_price": 146.95,
-   "pct": 16.303917688959235,
+   "last_price": 146.9499969482422,
+   "pct": 16.303915273638463,
    "outcome": "worked",
    "note": "SpaceX stock pares losses following FCC approval for data centers in space",
    "age_days": 20
@@ -4881,8 +4892,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 125.81,
-   "last_price": 146.95,
-   "pct": 16.80311580955408,
+   "last_price": 146.9499969482422,
+   "pct": 16.803113383866293,
    "outcome": "worked",
    "note": "Tesla and SpaceX assemble deal teams for a merger that could give Musk majority control",
    "age_days": 21
@@ -4991,8 +5002,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 133.35,
-   "last_price": 146.95,
-   "pct": 10.198725159355076,
+   "last_price": 146.9499969482422,
+   "pct": 10.198722870822792,
    "outcome": "worked",
    "note": "Elon Musk on his support for Jensen Huang: 'Fair-weather friends are worthless'",
    "age_days": 22
@@ -5090,8 +5101,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 129.63,
-   "last_price": 146.95,
-   "pct": 13.361104682558045,
+   "last_price": 146.9499969482422,
+   "pct": 13.36110232835161,
    "outcome": "worked",
    "note": "Anthropic just went public. Here's what SpaceX and Facebook IPOs tell us about where the s",
    "age_days": 25
@@ -5189,8 +5200,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 137.53579711914062,
-   "last_price": 146.95,
-   "pct": 6.844910981760112,
+   "last_price": 146.9499969482422,
+   "pct": 6.844908762877562,
    "outcome": "flat",
    "note": "Anthropic makes IPO history. But is it worth buying on day one?",
    "age_days": 26
@@ -5266,8 +5277,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 144.00999450683594,
-   "last_price": 146.95,
-   "pct": 2.041528786409678,
+   "last_price": 146.9499969482422,
+   "pct": 2.0415266672805075,
    "outcome": "flat",
    "note": "Why potential Anthropic investors might want to consider a 'wait-and-see' approach",
    "age_days": 27
@@ -5398,8 +5409,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 141.7,
-   "last_price": 146.95,
-   "pct": 3.705010585744531,
+   "last_price": 146.9499969482422,
+   "pct": 3.705008432069301,
    "outcome": "flat",
    "note": "SpaceX is leasing $47 billion of Nvidia chips like a car \u2014 and lenders hold the title",
    "age_days": 28
@@ -5618,8 +5629,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 140.0,
-   "last_price": 146.95,
-   "pct": 4.964285714285706,
+   "last_price": 146.9499969482422,
+   "pct": 4.964283534458706,
    "outcome": "flat",
    "note": "SpaceX faces key launch test tonight with 'double catch' of Starship and Super Heavy Boost",
    "age_days": 32
@@ -5695,8 +5706,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 142.33,
-   "last_price": 146.95,
-   "pct": 3.245977657556366,
+   "last_price": 146.9499969482422,
+   "pct": 3.24597551341402,
    "outcome": "flat",
    "note": "AMD, Broadcom stocks jump as Nvidia CEO Jensen Huang resigns",
    "age_days": 33
@@ -5794,8 +5805,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 142.505,
-   "last_price": 146.95,
-   "pct": 3.1191888003929638,
+   "last_price": 146.9499969482422,
+   "pct": 3.1191866588836827,
    "outcome": "flat",
    "note": "Anthropic IPO eyes higher valuation as stronger demand pushes price up",
    "age_days": 34
@@ -5926,8 +5937,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 140.16,
-   "last_price": 146.95,
-   "pct": 4.84446347031963,
+   "last_price": 146.9499969482422,
+   "pct": 4.844461292981015,
    "outcome": "flat",
    "note": "Verizon Communications (VZ) Lands Thames Freeport 5G Role As Takeover Talk Returns",
    "age_days": 35
@@ -6058,8 +6069,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 142.07,
-   "last_price": 146.95,
-   "pct": 3.434926444710351,
+   "last_price": 146.9499969482422,
+   "pct": 3.434924296644045,
    "outcome": "flat",
    "note": "SpaceX, Rocket Lab blast higher as NASA hands out $10 billion in moon base awards",
    "age_days": 36
@@ -6157,8 +6168,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 132.1899,
-   "last_price": 146.95,
-   "pct": 11.165830369793756,
+   "last_price": 146.9499969482422,
+   "pct": 11.165828061177287,
    "outcome": "worked",
    "note": "Chip stocks lead tech rebound as SpaceX, Tesla jump: AlphaCheck",
    "age_days": 39
@@ -6256,8 +6267,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 125.6799,
-   "last_price": 146.95,
-   "pct": 16.924026833248583,
+   "last_price": 146.9499969482422,
+   "pct": 16.9240244050498,
    "outcome": "worked",
    "note": "SpaceX, Tesla stocks tumble as Democratic sweep raises questions on merger prospects, AI b",
    "age_days": 40
@@ -6344,8 +6355,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 134.72999572753906,
-   "last_price": 146.95,
-   "pct": 9.069995294272198,
+   "last_price": 146.9499969482422,
+   "pct": 9.069993029180608,
    "outcome": "flat",
    "note": "Qualcomm to report Q4 earnings amid slowing smartphone, PC sales",
    "age_days": 41
@@ -6487,8 +6498,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 141.11,
-   "last_price": 146.95,
-   "pct": 4.138615264687105,
+   "last_price": 146.9499969482422,
+   "pct": 4.138613102007068,
    "outcome": "flat",
    "note": "",
    "age_days": 42
@@ -6630,8 +6641,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 136.615,
-   "last_price": 146.95,
-   "pct": 7.565055081799202,
+   "last_price": 146.9499969482422,
+   "pct": 7.565052847961189,
    "outcome": "flat",
    "note": "",
    "age_days": 43
@@ -6751,8 +6762,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 137.0899,
-   "last_price": 146.95,
-   "pct": 7.192433578257762,
+   "last_price": 146.9499969482422,
+   "pct": 7.1924313521581,
    "outcome": "flat",
    "note": "",
    "age_days": 46
@@ -6817,8 +6828,8 @@
    "sym": "INTC",
    "name": "Intel",
    "flag_price": 64.24500274658203,
-   "last_price": 51.86000061035156,
-   "pct": -19.277767307573782,
+   "last_price": 51.86,
+   "pct": -19.277768257611196,
    "outcome": "faded",
    "note": "",
    "age_days": 46
@@ -6894,8 +6905,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.12,
-   "last_price": 51.86000061035156,
-   "pct": -43.70386386197182,
+   "last_price": 51.86,
+   "pct": -43.70386452453322,
    "outcome": "faded",
    "note": "",
    "age_days": 47
@@ -6971,8 +6982,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 144.255,
-   "last_price": 146.95,
-   "pct": 1.8682194724619552,
+   "last_price": 146.9499969482422,
+   "pct": 1.8682173569319553,
    "outcome": "flat",
    "note": "",
    "age_days": 48
@@ -7026,8 +7037,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 95.53,
-   "last_price": 51.86000061035156,
-   "pct": -45.713387825445864,
+   "last_price": 51.86,
+   "pct": -45.71338846435675,
    "outcome": "faded",
    "note": "",
    "age_days": 48
@@ -7092,8 +7103,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 149.97,
-   "last_price": 146.95,
-   "pct": -2.01373608054945,
+   "last_price": 146.9499969482422,
+   "pct": -2.013738115461633,
    "outcome": "flat",
    "note": "",
    "age_days": 49
@@ -7147,8 +7158,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 93.6,
-   "last_price": 51.86000061035156,
-   "pct": -44.59401644193209,
+   "last_price": 51.86,
+   "pct": -44.59401709401709,
    "outcome": "faded",
    "note": "",
    "age_days": 49
@@ -7279,8 +7290,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 91.355,
-   "last_price": 51.86000061035156,
-   "pct": -43.232444189862015,
+   "last_price": 51.86,
+   "pct": -43.23244485797165,
    "outcome": "faded",
    "note": "",
    "age_days": 50
@@ -7334,8 +7345,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 147.345,
-   "last_price": 146.95,
-   "pct": -0.26807831959008466,
+   "last_price": 146.9499969482422,
+   "pct": -0.2680803907549027,
    "outcome": "flat",
    "note": "",
    "age_days": 53
@@ -7400,8 +7411,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 87.475,
-   "last_price": 51.86000061035156,
-   "pct": -40.714489156500065,
+   "last_price": 51.86,
+   "pct": -40.71448985424407,
    "outcome": "faded",
    "note": "",
    "age_days": 53
@@ -7466,8 +7477,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 150.4,
-   "last_price": 146.95,
-   "pct": -2.293882978723415,
+   "last_price": 146.9499969482422,
+   "pct": -2.2938850078176984,
    "outcome": "flat",
    "note": "",
    "age_days": 54
@@ -7521,8 +7532,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 87.705,
-   "last_price": 51.86000061035156,
-   "pct": -40.8699611078598,
+   "last_price": 51.86,
+   "pct": -40.86996180377401,
    "outcome": "faded",
    "note": "",
    "age_days": 54
@@ -7565,8 +7576,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 163.1259002685547,
-   "last_price": 146.95,
-   "pct": -9.916205974602601,
+   "last_price": 146.9499969482422,
+   "pct": -9.916207845401654,
    "outcome": "flat",
    "note": "",
    "age_days": 55
@@ -7631,8 +7642,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.735,
-   "last_price": 51.86000061035156,
-   "pct": -44.077208594002734,
+   "last_price": 51.86,
+   "pct": -44.077209252170164,
    "outcome": "faded",
    "note": "",
    "age_days": 55
@@ -7686,8 +7697,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 147.7899932861328,
-   "last_price": 146.95,
-   "pct": -0.5683695272294466,
+   "last_price": 146.9499969482422,
+   "pct": -0.5683715921580207,
    "outcome": "flat",
    "note": "",
    "age_days": 56
@@ -7774,8 +7785,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.88,
-   "last_price": 51.86000061035156,
-   "pct": -44.16451269341993,
+   "last_price": 51.86,
+   "pct": -44.16451335055986,
    "outcome": "faded",
    "note": "",
    "age_days": 56
@@ -7884,8 +7895,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.255,
-   "last_price": 51.86000061035156,
-   "pct": -43.78624398639471,
+   "last_price": 51.86,
+   "pct": -43.78624464798656,
    "outcome": "faded",
    "note": "",
    "age_days": 57
@@ -7928,8 +7939,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 145.835,
-   "last_price": 146.95,
-   "pct": 0.7645626907120928,
+   "last_price": 146.9499969482422,
+   "pct": 0.7645605981020877,
    "outcome": "flat",
    "note": "",
    "age_days": 60
@@ -7961,8 +7972,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 91.82,
-   "last_price": 51.86000061035156,
-   "pct": -43.519929633683766,
+   "last_price": 51.86,
+   "pct": -43.51993029840993,
    "outcome": "faded",
    "note": "",
    "age_days": 60
@@ -8016,8 +8027,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 146.94,
-   "last_price": 146.95,
-   "pct": 0.006805498843059007,
+   "last_price": 146.9499969482422,
+   "pct": 0.006803421969640516,
    "outcome": "flat",
    "note": "",
    "age_days": 61
@@ -8071,8 +8082,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 93.96,
-   "last_price": 51.86000061035156,
-   "pct": -44.8062999038404,
+   "last_price": 51.86,
+   "pct": -44.806300553426986,
    "outcome": "faded",
    "note": "",
    "age_days": 61
@@ -8170,8 +8181,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 99.345,
-   "last_price": 51.86000061035156,
-   "pct": -47.79807679264023,
+   "last_price": 51.86,
+   "pct": -47.79807740701595,
    "outcome": "faded",
    "note": "",
    "age_days": 62
@@ -8337,8 +8348,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 102.135,
-   "last_price": 51.86000061035156,
-   "pct": -49.22406558931654,
+   "last_price": 51.86,
+   "pct": -49.22406618690949,
    "outcome": "faded",
    "note": "",
    "age_days": 63
@@ -8381,8 +8392,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 163.42,
-   "last_price": 146.95,
-   "pct": -10.078325786317464,
+   "last_price": 146.9499969482422,
+   "pct": -10.078327653749726,
    "outcome": "faded",
    "note": "",
    "age_days": 64
@@ -8460,8 +8471,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 101.35,
-   "last_price": 51.86000061035156,
-   "pct": -48.830783808237236,
+   "last_price": 51.86,
+   "pct": -48.830784410458804,
    "outcome": "faded",
    "note": "",
    "age_days": 64
@@ -8493,8 +8504,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 161.19000244140625,
-   "last_price": 146.95,
-   "pct": -8.834296312255846,
+   "last_price": 146.9499969482422,
+   "pct": -8.834298205523266,
    "outcome": "flat",
    "note": "",
    "age_days": 67
@@ -8548,8 +8559,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 105.59,
-   "last_price": 51.86000061035156,
-   "pct": -50.885499942843495,
+   "last_price": 51.86,
+   "pct": -50.885500520882665,
    "outcome": "faded",
    "note": "",
    "age_days": 67
@@ -8592,8 +8603,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 160.57,
-   "last_price": 146.95,
-   "pct": -8.482281870835152,
+   "last_price": 146.9499969482422,
+   "pct": -8.48228377141297,
    "outcome": "flat",
    "note": "",
    "age_days": 68
@@ -8669,8 +8680,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 105.76,
-   "last_price": 51.86000061035156,
-   "pct": -50.96444722924398,
+   "last_price": 51.86,
+   "pct": -50.96444780635401,
    "outcome": "faded",
    "note": "",
    "age_days": 68
@@ -8724,8 +8735,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 166.03,
-   "last_price": 146.95,
-   "pct": -11.491899054387769,
+   "last_price": 146.9499969482422,
+   "pct": -11.491900892463901,
    "outcome": "faded",
    "note": "",
    "age_days": 69
@@ -8792,8 +8803,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 112.74,
-   "last_price": 51.86000061035156,
-   "pct": -54.00035425727199,
+   "last_price": 51.86,
+   "pct": -54.00035479865176,
    "outcome": "faded",
    "note": "",
    "age_days": 69
@@ -8858,8 +8869,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 173.11000061035156,
-   "last_price": 146.95,
-   "pct": -15.111778937159375,
+   "last_price": 146.9499969482422,
+   "pct": -15.1117807000603,
    "outcome": "faded",
    "note": "",
    "age_days": 70
@@ -8924,8 +8935,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 114.04,
-   "last_price": 51.86000061035156,
-   "pct": -54.524727630347634,
+   "last_price": 51.86,
+   "pct": -54.52472816555595,
    "outcome": "faded",
    "note": "",
    "age_days": 70
@@ -9001,8 +9012,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 170.69000244140625,
-   "last_price": 146.95,
-   "pct": -13.908255962182453,
+   "last_price": 146.9499969482422,
+   "pct": -13.908257750077327,
    "outcome": "faded",
    "note": "",
    "age_days": 71
@@ -9045,8 +9056,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 116.0764,
-   "last_price": 51.86000061035156,
-   "pct": -55.322528429248706,
+   "last_price": 51.86,
+   "pct": -55.322528955067526,
    "outcome": "faded",
    "note": "",
    "age_days": 71
@@ -9100,8 +9111,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 157.325,
-   "last_price": 146.95,
-   "pct": -6.594628952804705,
+   "last_price": 146.9499969482422,
+   "pct": -6.594630892584015,
    "outcome": "flat",
    "note": "",
    "age_days": 74
@@ -9168,8 +9179,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 121.3503,
-   "last_price": 51.86000061035156,
-   "pct": -57.2642172204341,
+   "last_price": 51.86,
+   "pct": -57.26421772340077,
    "outcome": "faded",
    "note": "",
    "age_days": 74
@@ -9190,8 +9201,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 150.68,
-   "last_price": 146.95,
-   "pct": -2.47544465091586,
+   "last_price": 146.9499969482422,
+   "pct": -2.4754466762395935,
    "outcome": "flat",
    "note": "The Pentagon Just Tapped Elon Musk to Help Shape the Future of Warfare",
    "age_days": 75
@@ -9267,8 +9278,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 121.99,
-   "last_price": 51.86000061035156,
-   "pct": -57.48831821431957,
+   "last_price": 51.86,
+   "pct": -57.48831871464874,
    "outcome": "faded",
    "note": "Intel (INTC) Rides AI Optimism But Is It Already Fully Valued",
    "age_days": 75
@@ -9311,8 +9322,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 151.39,
-   "last_price": 146.95,
-   "pct": -2.9328225113944106,
+   "last_price": 146.9499969482422,
+   "pct": -2.932824527219631,
    "outcome": "flat",
    "note": "Elon Musk takes aim at Delta for refusing to use Starlink for Wi-Fi",
    "age_days": 76
@@ -9377,8 +9388,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 119.5164,
-   "last_price": 51.86000061035156,
-   "pct": -56.60846493840882,
+   "last_price": 51.86,
+   "pct": -56.60846544909318,
    "outcome": "faded",
    "note": "Intel Rises 3% as Chip Contender Caps Off Surprisingly Strong September; NVIDIA Ticks Up, ",
    "age_days": 76
@@ -9421,8 +9432,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 148.875,
-   "last_price": 146.95,
-   "pct": -1.2930310663308222,
+   "last_price": 146.9499969482422,
+   "pct": -1.2930331162101176,
    "outcome": "flat",
    "note": "",
    "age_days": 77
@@ -9487,8 +9498,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 115.95,
-   "last_price": 51.86000061035156,
-   "pct": -55.27382439814441,
+   "last_price": 51.86,
+   "pct": -55.27382492453644,
    "outcome": "faded",
    "note": "",
    "age_days": 77
@@ -9531,8 +9542,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 147.26,
-   "last_price": 146.95,
-   "pct": -0.21051201955724724,
+   "last_price": 146.9499969482422,
+   "pct": -0.21051409191756312,
    "outcome": "flat",
    "note": "SpaceX stock watchers should keep an eye on GPUs, analyst says",
    "age_days": 78
@@ -9586,8 +9597,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 115.2882,
-   "last_price": 51.86000061035156,
-   "pct": -55.01707840841339,
+   "last_price": 51.86,
+   "pct": -55.017078937827115,
    "outcome": "faded",
    "note": "Chip stocks fall as AI breach fuels safety concerns, but Nvidia bucks the trend: Chart of ",
    "age_days": 78
@@ -9709,8 +9720,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 123.12,
-   "last_price": 51.86000061035156,
-   "pct": -57.8784920318782,
+   "last_price": 51.86,
+   "pct": -57.878492527615336,
    "outcome": "faded",
    "note": "AMD Shares Are About to Become Even More Valuable And That Keeps Me Buying",
    "age_days": 81
@@ -9764,8 +9775,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 148.78,
-   "last_price": 146.95,
-   "pct": -1.2300040328001158,
+   "last_price": 146.9499969482422,
+   "pct": -1.230006083988314,
    "outcome": "flat",
    "note": "SpaceX Lockup Expiry: Mizuho Reiterates \u2018Outperform\u2019 Rating As More Than 328M Shares Becom",
    "age_days": 82
@@ -9843,8 +9854,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 122.6331,
-   "last_price": 51.86000061035156,
-   "pct": -57.71125364167459,
+   "last_price": 51.86,
+   "pct": -57.71125413937999,
    "outcome": "faded",
    "note": "How Qualcomm is targeting agentic AI with its 2 new smartphone chips",
    "age_days": 82
@@ -9975,8 +9986,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 121.1099,
-   "last_price": 51.86000061035156,
-   "pct": -57.1793878036795,
+   "last_price": 51.86,
+   "pct": -57.179388307644544,
    "outcome": "faded",
    "note": "What Changed In AMD's Story?",
    "age_days": 83
@@ -10041,8 +10052,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 153.425,
-   "last_price": 146.95,
-   "pct": -4.22030307968064,
+   "last_price": 146.9499969482422,
+   "pct": -4.220305068768339,
    "outcome": "flat",
    "note": "Maye Musk: Elon really wants to live on Mars in the coming decades",
    "age_days": 84
@@ -10140,8 +10151,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 123.91,
-   "last_price": 51.86000061035156,
-   "pct": -58.14704171547771,
+   "last_price": 51.86,
+   "pct": -58.14704220805423,
    "outcome": "faded",
    "note": "Intel stock up 25% in last 5 days on CPU demand as AI agents gain traction",
    "age_days": 84
@@ -10217,8 +10228,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 154.51,
-   "last_price": 146.95,
-   "pct": -4.8928871917675245,
+   "last_price": 146.9499969482422,
+   "pct": -4.8928891668874535,
    "outcome": "flat",
    "note": "Elon Musk wants to live on Mars: Maye Musk on her son's ambitions",
    "age_days": 85
@@ -10305,8 +10316,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 152.0275,
-   "last_price": 146.95,
-   "pct": -3.339856276002706,
+   "last_price": 146.9499969482422,
+   "pct": -3.339858283374926,
    "outcome": "flat",
    "note": "SpaceX stock falls as Starship's test flight slips to Sept. 28, retail investors sell shar",
    "age_days": 88
@@ -10384,8 +10395,8 @@
    "sym": "INTC",
    "name": "Intel",
    "flag_price": 107.37999725341797,
-   "last_price": 51.86000061035156,
-   "pct": -51.704226171694344,
+   "last_price": 51.86,
+   "pct": -51.70422674009776,
    "outcome": "faded",
    "note": "Netflix, Nucor, On Holding, StubHub, Xenon, Coinbase, and More Stocks That Explain Today\u2019s",
    "age_days": 88
@@ -10450,8 +10461,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 154.72,
-   "last_price": 146.95,
-   "pct": -5.021975180972086,
+   "last_price": 146.9499969482422,
+   "pct": -5.021977153411202,
    "outcome": "flat",
    "note": "SpaceX stock pops ahead of Starship launch",
    "age_days": 89
@@ -10538,8 +10549,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 110.12,
-   "last_price": 51.86000061035156,
-   "pct": -52.90592025939742,
+   "last_price": 51.86,
+   "pct": -52.90592081365782,
    "outcome": "faded",
    "note": "Cerebras Drops 19% in 3 Months: Buy, Sell or Hold the Stock?",
    "age_days": 89
@@ -10604,8 +10615,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 151.5800018310547,
-   "last_price": 146.95,
-   "pct": -3.054493848215626,
+   "last_price": 146.9499969482422,
+   "pct": -3.054495861514059,
    "outcome": "flat",
    "note": "How long can OpenAI stay private?",
    "age_days": 90
@@ -10659,8 +10670,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 102.04,
-   "last_price": 51.86000061035156,
-   "pct": -49.176792816198,
+   "last_price": 51.86,
+   "pct": -49.17679341434732,
    "outcome": "faded",
    "note": "SK Hynix stock jumps as memory maker responds to report of potential deal with Intel",
    "age_days": 90
@@ -10725,8 +10736,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 144.7999,
-   "last_price": 146.95,
-   "pct": 1.4848767160750667,
+   "last_price": 146.9499969482422,
+   "pct": 1.484874608506069,
    "outcome": "flat",
    "note": "Musk hints (again) at possible SpaceX, Tesla merger",
    "age_days": 91
@@ -10802,8 +10813,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 98.3,
-   "last_price": 51.86000061035156,
-   "pct": -47.24313264460675,
+   "last_price": 51.86,
+   "pct": -47.243133265513734,
    "outcome": "faded",
    "note": "Stocks pop when the Trump administration invests, but the gains often fade fast",
    "age_days": 91
@@ -10868,8 +10879,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 151.695,
-   "last_price": 146.95,
-   "pct": -3.1279870793368305,
+   "last_price": 146.9499969482422,
+   "pct": -3.1279890911090056,
    "outcome": "flat",
    "note": "Trump dismisses calls to slow AI development, blames 'conspiracy' against AI and data cent",
    "age_days": 92
@@ -10923,8 +10934,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 98.12,
-   "last_price": 51.86000061035156,
-   "pct": -47.14635078439507,
+   "last_price": 51.86,
+   "pct": -47.14635140644109,
    "outcome": "faded",
    "note": "Oracle, Corning, Alphabet, GE Vernova, CrowdStrike, SpaceX, and More Stocks That Explain T",
    "age_days": 92
@@ -10967,8 +10978,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 146.59,
-   "last_price": 146.95,
-   "pct": 0.24558291834366955,
+   "last_price": 146.9499969482422,
+   "pct": 0.2455808365114838,
    "outcome": "flat",
    "note": "The key stocks behind the high returns for college endowments",
    "age_days": 95
@@ -11046,8 +11057,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 103.095,
-   "last_price": 51.86000061035156,
-   "pct": -49.696880925019094,
+   "last_price": 51.86,
+   "pct": -49.69688151704738,
    "outcome": "faded",
    "note": "Prediction: This AI Stock Could Be the Next One to Shock Wall Street",
    "age_days": 95
@@ -11112,8 +11123,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 150.1,
-   "last_price": 146.95,
-   "pct": -2.0986009327115296,
+   "last_price": 146.9499969482422,
+   "pct": -2.098602965861297,
    "outcome": "flat",
    "note": "Why AT&T CEO sees a 'complementary dynamic' with Elon Musk's Starlink",
    "age_days": 96
@@ -11167,8 +11178,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 101.94,
-   "last_price": 51.86000061035156,
-   "pct": -49.12693681542911,
+   "last_price": 51.86,
+   "pct": -49.1269374141652,
    "outcome": "faded",
    "note": "Piper Sandler Says AMD Is About to Enter Its Biggest Growth Phase Yet",
    "age_days": 96
@@ -11244,8 +11255,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 147.36,
-   "last_price": 146.95,
-   "pct": -0.27823018458199306,
+   "last_price": 146.9499969482422,
+   "pct": -0.278232255535984,
    "outcome": "flat",
    "note": "An 'IPO stampede' is coming: Why one name will be an important test",
    "age_days": 97
@@ -11310,8 +11321,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 104.99,
-   "last_price": 51.86000061035156,
-   "pct": -50.60481892527711,
+   "last_price": 51.86,
+   "pct": -50.60481950661968,
    "outcome": "faded",
    "note": "AMD Rises 3% as CFO Lifts AI Chip Market Forecast Toward $3 Trillion; Intel Ticks Up",
    "age_days": 97
@@ -11387,8 +11398,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 149.67,
-   "last_price": 146.95,
-   "pct": -1.817331462550945,
+   "last_price": 146.9499969482422,
+   "pct": -1.8173335015419259,
    "outcome": "flat",
    "note": "Anthropic delays IPO to October: What that could mean for the AI player",
    "age_days": 98
@@ -11477,8 +11488,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 104.0399,
-   "last_price": 51.86000061035156,
-   "pct": -50.153738507676806,
+   "last_price": 51.86,
+   "pct": -50.15373909432823,
    "outcome": "faded",
    "note": "Why Rigetti Computing Popped Today",
    "age_days": 98
@@ -11521,8 +11532,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 147.95,
-   "last_price": 146.95,
-   "pct": -0.6759040216289288,
+   "last_price": 146.9499969482422,
+   "pct": -0.6759060843242995,
    "outcome": "flat",
    "note": "SpaceX Is 34% Below Its High. Now 319 Million More Shares Are Coming",
    "age_days": 99
@@ -11576,8 +11587,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 95.8,
-   "last_price": 51.86000061035156,
-   "pct": -45.866387671866846,
+   "last_price": 51.86,
+   "pct": -45.86638830897704,
    "outcome": "faded",
    "note": "Prediction: Intel Stock Is Up Big in 2026. But the Best May Still Be Ahead",
    "age_days": 99
@@ -11642,8 +11653,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 148.9451,
-   "last_price": 146.95,
-   "pct": -1.3394868310538635,
+   "last_price": 146.9499969482422,
+   "pct": -1.339488879968397,
    "outcome": "flat",
    "note": "Tesla launches Cybercab service in Austin",
    "age_days": 102
@@ -11710,8 +11721,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 94.4401,
-   "last_price": 51.86000061035156,
-   "pct": -45.08688511516659,
+   "last_price": 51.86,
+   "pct": -45.086885761450915,
    "outcome": "faded",
    "note": "Lone Star JV Acquires 2M SF Of R&D Space In Silicon Valley",
    "age_days": 102
@@ -11776,8 +11787,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 148.695,
-   "last_price": 146.95,
-   "pct": -1.1735431588150271,
+   "last_price": 146.9499969482422,
+   "pct": -1.1735452111757663,
    "outcome": "flat",
    "note": "Elon Musk sends a strong message to Tesla and SpaceX investors",
    "age_days": 103
@@ -12163,8 +12174,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 142.94,
-   "last_price": 146.95,
-   "pct": 2.805372883727432,
+   "last_price": 146.9499969482422,
+   "pct": 2.8053707487352666,
    "outcome": "flat",
    "note": "Here comes the AI capex shocker, Goldman Sachs says",
    "age_days": 106
@@ -12497,8 +12508,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 137.95,
-   "last_price": 146.95,
-   "pct": 6.524102935846322,
+   "last_price": 146.9499969482422,
+   "pct": 6.524100723626096,
    "outcome": "flat",
    "note": "The bond market warning and how to trade the AI hangover",
    "age_days": 111
@@ -12653,8 +12664,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 135.0,
-   "last_price": 146.95,
-   "pct": 8.851851851851844,
+   "last_price": 146.9499969482422,
+   "pct": 8.85184959129051,
    "outcome": "flat",
    "note": "What's at stake for Paramount, the Ellisons in Warner Bros. takeover bid",
    "age_days": 112
@@ -12932,8 +12943,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 135.885,
-   "last_price": 146.95,
-   "pct": 8.14291496485999,
+   "last_price": 146.9499969482422,
+   "pct": 8.142912719021377,
    "outcome": "flat",
    "note": "Korea's crypto trading volume is surging. Why are these investors re-entering the market?",
    "age_days": 116
@@ -13086,8 +13097,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 130.8387,
-   "last_price": 146.95,
-   "pct": 12.31386432301758,
+   "last_price": 146.9499969482422,
+   "pct": 12.313861990559522,
    "outcome": "worked",
    "note": "SpaceX stock slips as 319 million new shares come to market",
    "age_days": 117
@@ -13207,8 +13218,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 143.34,
-   "last_price": 146.95,
-   "pct": 2.5184875122087242,
+   "last_price": 146.9499969482422,
+   "pct": 2.5184853831743994,
    "outcome": "flat",
    "note": "Bond yields surge, presenting challenge for Fed ahead of Jackson Hole",
    "age_days": 118
@@ -13328,8 +13339,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 145.465,
-   "last_price": 146.95,
-   "pct": 1.0208641253909772,
+   "last_price": 146.9499969482422,
+   "pct": 1.020862027458278,
    "outcome": "flat",
    "note": "Bond yields surge, presenting challenge for Fed ahead of Jackson Hole",
    "age_days": 119
@@ -13484,8 +13495,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 147.6750030517578,
-   "last_price": 146.95,
-   "pct": -0.49094500543448205,
+   "last_price": 146.9499969482422,
+   "pct": -0.4909470719709561,
    "outcome": "flat",
    "note": "SpaceX shareholders include Google, Nvidia, BlackRock: Tracking the stock's volatility",
    "age_days": 120
@@ -13607,8 +13618,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 141.29,
-   "last_price": 146.95,
-   "pct": 4.005945219053009,
+   "last_price": 146.9499969482422,
+   "pct": 4.005943059128173,
    "outcome": "flat",
    "note": "Wall Street's riskiest trades are suddenly back on top: Chart of the Day",
    "age_days": 123
@@ -13741,8 +13752,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 146.14999389648438,
-   "last_price": 146.95,
-   "pct": 0.5473870249233433,
+   "last_price": 146.9499969482422,
+   "pct": 0.5473849368234948,
    "outcome": "flat",
    "note": "Morgan Stanley's Adam Jonas lays out how SpaceX can unlock a long-term bullish stock move",
    "age_days": 124
@@ -13886,8 +13897,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 133.29,
-   "last_price": 146.95,
-   "pct": 10.248330707479928,
+   "last_price": 146.9499969482422,
+   "pct": 10.24832841791747,
    "outcome": "worked",
    "note": "The lag factor: Why the real AI boom hasn't even started yet",
    "age_days": 125
@@ -14031,8 +14042,8 @@
    "sym": "SPCX",
    "name": "Space Exploration Technologies ",
    "flag_price": 132.3561,
-   "last_price": 146.95,
-   "pct": 11.02623906264992,
+   "last_price": 146.9499969482422,
+   "pct": 11.02623675693239,
    "outcome": "worked",
    "note": "OpenAI vs Anthropic IPOs: Why timing matters for AI investors",
    "age_days": 126
@@ -14196,8 +14207,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 133.11000061035156,
-   "last_price": 146.95,
-   "pct": 10.397415165042176,
+   "last_price": 146.9499969482422,
+   "pct": 10.397412872383633,
    "outcome": "worked",
    "note": "Airbnb CEO: Why AI is the best thing to happen to us",
    "age_days": 127
@@ -14440,8 +14451,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 125.33000183105469,
-   "last_price": 146.95,
-   "pct": 17.250457075783928,
+   "last_price": 146.9499969482422,
+   "pct": 17.250454640806065,
    "outcome": "worked",
    "note": "This SpaceX number is spooking already skittish investors",
    "age_days": 132
@@ -14574,8 +14585,8 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "flag_price": 123.99819946289062,
-   "last_price": 146.95,
-   "pct": 18.50978533279286,
+   "last_price": 146.9499969482422,
+   "pct": 18.50978287166212,
    "outcome": "worked",
    "note": "Stock market today: Nasdaq surges, Dow and S&P 500 trade at record highs amid US-Iran opti",
    "age_days": 133
@@ -15210,6 +15221,7 @@
   "pennystocks": 100,
   "wallstreetbets": 100,
   "all-stocks": 100,
-  "stocks": 100
+  "stocks": 100,
+  "tradingwithcongress": 0
  }
 }
