@@ -3585,10 +3585,11 @@
   },
   {
    "date": "2026-12-17",
-   "picks": 4,
-   "flagged": 8,
+   "picks": 5,
+   "flagged": 10,
    "held_already": [
     "ANT",
+    "INTC",
     "IREN",
     "MU",
     "SNDK"
@@ -3597,12 +3598,13 @@
     "SPCX",
     "NVDA",
     "NBIS",
-    "MRNA"
+    "MRNA",
+    "DTE"
    ],
    "per_ticker": 465.16,
    "held_days": 0,
-   "return_pct": 0.3,
-   "invested": 1860.63,
+   "return_pct": 0.2,
+   "invested": 2325.79,
    "balance": 9303.15,
    "pnl": 5.48,
    "open": true
@@ -4896,7 +4898,7 @@
    "now": 380.03,
    "ret_total": -26.8,
    "exit_date": "2026-08-13",
-   "exit_price": 486.8752,
+   "exit_price": 486.8751,
    "ret_hold": -6.2,
    "still_open": false,
    "simulated": false,
@@ -22095,6 +22097,40 @@
   },
   {
    "date": "2026-12-17",
+   "sym": "DTE",
+   "entry": 133.8699951171875,
+   "now": 133.87,
+   "ret_total": 0.0,
+   "exit_date": null,
+   "exit_price": null,
+   "ret_hold": null,
+   "still_open": true,
+   "simulated": false,
+   "already_held": false,
+   "days_left": null,
+   "held_since": null,
+   "buy_price": null,
+   "ret_since_buy": null
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "INTC",
+   "entry": 58.59,
+   "now": 58.59,
+   "ret_total": 0.0,
+   "exit_date": null,
+   "exit_price": null,
+   "ret_hold": null,
+   "still_open": true,
+   "simulated": false,
+   "already_held": true,
+   "days_left": 3,
+   "held_since": "2026-12-15",
+   "buy_price": 51.86,
+   "ret_since_buy": 13.0
+  },
+  {
+   "date": "2026-12-17",
    "sym": "IREN",
    "entry": 13.51,
    "now": 13.19,
@@ -23040,6 +23076,21 @@
      "cum_pct": 6.5
     }
    ]
+  },
+  {
+   "sym": "DTE",
+   "bought": "2026-12-17",
+   "days_left": 5,
+   "exit_on": null,
+   "entry": 133.87,
+   "price": 133.87,
+   "shares": 3.4747,
+   "alloc": 465.16,
+   "value": 465.16,
+   "pnl": 0.0,
+   "ret": 0.0,
+   "spy_ret": null,
+   "path": []
   },
   {
    "sym": "MRNA",
@@ -29725,7 +29776,7 @@
      "sym": "MSFT",
      "date": "2026-07-29",
      "entry": 390.54,
-     "exit": 490.9356,
+     "exit": 490.9357,
      "ret": 25.7,
      "days": 4,
      "spy_ret": 5.7,
