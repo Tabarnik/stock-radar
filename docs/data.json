@@ -1,12 +1,184 @@
 {
- "generated_at": "2026-12-25T21:40:18.536919+00:00",
+ "generated_at": "2026-12-25T23:12:19.804405+00:00",
  "watch": [
+  {
+   "sym": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "price": 680.6799926757812,
+   "pct": 0.6595475844815626,
+   "mentions": 45,
+   "mentions_prev": 34,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [
+    "squeeze/penny sub"
+   ],
+   "analyst_rec": null,
+   "analyst_target": null,
+   "earnings": null,
+   "headlines": [
+    "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+    "The Man Behind the 4% Rule Moved 70% of His Own Money to Cash in 2022. The S&P 500 Has Nearly Doubled Since",
+    "Cliff Cornell and the Truth About Zoomer Wealth"
+   ],
+   "band": [
+    668.656005859375,
+    680.6799926757812
+   ],
+   "spark": [
+    668.656005859375,
+    672.5,
+    669.9400024414062,
+    675.3900146484375,
+    680.6799926757812
+   ],
+   "stats": [
+    [
+     "Avg vol",
+     "9.4M"
+    ],
+    [
+     "Vol today",
+     "4.3M"
+    ],
+    [
+     "52w range",
+     "$578.46 \u2013 $718.47"
+    ]
+   ],
+   "reason": "45 mentions, up from 34 yesterday. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "tone": {
+    "label": "positive",
+    "score": 0.22
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": null,
+   "chart": {
+    "period": "1y",
+    "closes": [
+     627.47,
+     621.0,
+     630.9,
+     628.7,
+     626.47,
+     628.83,
+     627.86,
+     619.61,
+     626.66,
+     623.71,
+     611.25,
+     602.02,
+     591.0,
+     578.01,
+     597.87,
+     619.3,
+     647.24,
+     650.85,
+     656.89,
+     672.28,
+     673.67,
+     679.73,
+     689.58,
+     672.24,
+     676.16,
+     682.27,
+     666.5,
+     681.0,
+     689.97,
+     679.34,
+     675.33,
+     682.8,
+     706.73,
+     709.61,
+     699.77,
+     703.28,
+     704.04,
+     698.62,
+     697.85,
+     706.81,
+     705.38,
+     713.41,
+     699.47,
+     696.45,
+     692.69,
+     673.93,
+     691.27,
+     633.6,
+     667.75,
+     667.33,
+     646.45,
+     668.66,
+     680.68
+    ],
+    "dates": [
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14",
+     "2026-12-21"
+    ]
+   },
+   "tag": "1x Reddit mentions",
+   "source": "reddit"
+  },
   {
    "sym": "AGI",
    "name": "Alamos Gold",
    "price": 27.809999465942383,
    "pct": -0.038462490367301476,
-   "mentions": 40,
+   "mentions": 38,
    "mentions_prev": 12,
    "mom": "\u2191",
    "label": "chatter rising",
@@ -54,7 +226,7 @@
      "$24.17 \u2013 $55.41"
     ]
    ],
-   "reason": "40 mentions today, 3x yesterday's 12. Price is -0.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $37.67 mean target (+35%); the scan flagged squeeze/penny sub.",
+   "reason": "38 mentions today, 3x yesterday's 12. Price is -0.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $37.67 mean target (+35%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.07
@@ -190,200 +362,6 @@
    "source": "reddit"
   },
   {
-   "sym": "EU",
-   "name": "enCore Energy",
-   "price": 0.41999998688697815,
-   "pct": 4.999996721744532,
-   "mentions": 25,
-   "mentions_prev": 2,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [
-    "penny <$5",
-    "micro-cap",
-    "squeeze/penny sub"
-   ],
-   "analyst_rec": "NONE",
-   "analyst_target": 2.0818632,
-   "earnings": null,
-   "headlines": [
-    "EnCore Energy (EU) Stock Sees Fair Value Cut As Analysts Weigh Funding And Timing",
-    "3 Canadian Uranium Stocks With Less Than 1 Year Of Cash Runway",
-    "enCore Energy (EU) Stock Sees Fair Value Falls As Analysts Cut Targets On Production Reset"
-   ],
-   "band": [
-    0.3799999952316284,
-    0.41999998688697815
-   ],
-   "spark": [
-    0.4099999964237213,
-    0.3799999952316284,
-    0.4000000059604645,
-    0.41999998688697815,
-    0.41999998688697815
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$81.3M"
-    ],
-    [
-     "Float",
-     "191.5M"
-    ],
-    [
-     "Short interest",
-     "15.8%"
-    ],
-    [
-     "Avg vol",
-     "3.4M"
-    ],
-    [
-     "Vol today",
-     "983.7K"
-    ],
-    [
-     "52w range",
-     "$0.34 \u2013 $3.68"
-    ]
-   ],
-   "reason": "25 mentions today, 12x yesterday's 2. Price is +5.0% \u2014 the attention has moved further than the price; analyst consensus is none with a $2.08 mean target (+396%); the scan flagged penny <$5, micro-cap, squeeze/penny sub.",
-   "tone": {
-    "label": "positive",
-    "score": 0.38
-   },
-   "read": [
-    "moving with attention",
-    "good",
-    "Up on the day with attention still building."
-   ],
-   "er": {
-    "eps_estimate": -0.1,
-    "beat_record": "beat 0 of last 4",
-    "avg_surprise": -0.9,
-    "expect": [
-     "bad",
-     "Missed estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     2.45,
-     2.72,
-     2.77,
-     3.1,
-     3.29,
-     3.18,
-     2.7,
-     2.64,
-     2.62,
-     2.7,
-     1.92,
-     2.05,
-     1.72,
-     1.79,
-     1.9,
-     1.78,
-     2.1,
-     1.94,
-     1.87,
-     1.66,
-     1.52,
-     1.48,
-     1.6,
-     1.38,
-     1.36,
-     1.65,
-     1.35,
-     1.29,
-     1.32,
-     1.15,
-     1.14,
-     1.09,
-     1.25,
-     1.21,
-     1.2,
-     1.28,
-     1.24,
-     1.1,
-     0.9,
-     1.24,
-     1.02,
-     0.97,
-     0.83,
-     0.7,
-     0.71,
-     0.63,
-     0.55,
-     0.45,
-     0.54,
-     0.59,
-     0.36,
-     0.41,
-     0.42
-    ],
-    "dates": [
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14",
-     "2026-12-21"
-    ]
-   },
-   "tag": "12x Reddit mentions",
-   "source": "reddit"
-  },
-  {
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "price": 141.83,
@@ -398,8 +376,8 @@
    "earnings": null,
    "headlines": [
     "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-    "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
-    "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990"
+    "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+    "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)"
    ],
    "band": [
     134.92999267578125,
@@ -440,8 +418,8 @@
    ],
    "reason": "Price is +0.7% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $233.39 mean target (+65%).",
    "tone": {
-    "label": "mixed",
-    "score": -0.09
+    "label": "positive",
+    "score": 0.26
    },
    "read": [
     "quiet",
@@ -587,9 +565,9 @@
    "analyst_target": 149.07689,
    "earnings": null,
    "headlines": [
-    "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
-    "Investor: Sandisk Is Now His \u201cTop Pick and Largest Position\u201d After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-    "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?"
+    "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+    "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft",
+    "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?"
    ],
    "band": [
     137.85000610351562,
@@ -630,8 +608,8 @@
    ],
    "reason": "Price is +2.7% \u2014 the attention has moved further than the price. Analyst consensus is strong buy with a $149.08 mean target (-5%).",
    "tone": {
-    "label": "positive",
-    "score": 0.22
+    "label": "mixed",
+    "score": 0.15
    },
    "read": [
     "quiet",
@@ -659,9 +637,9 @@
    "analyst_target": 48.14571,
    "earnings": null,
    "headlines": [
-    "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
     "CoreWeave\u2019s Capacity Is \u201c3x More Than Every Neocloud Combined,\u201d Cantor Says. Scale Should Help It Win the Financing Squeeze",
-    "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring"
+    "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+    "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?"
    ],
    "band": [
     12.34000015258789,
@@ -1034,8 +1012,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 740.22998046875,
    "pct": 0.6622580054327113,
-   "mentions": 74,
-   "mentions_prev": 418,
+   "mentions": 76,
+   "mentions_prev": 390,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -1074,7 +1052,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "74 mentions, cooling from 418. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "76 mentions, cooling from 390. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.08
@@ -1204,8 +1182,8 @@
    "name": "NVIDIA",
    "price": 141.8300018310547,
    "pct": 0.6743340652006615,
-   "mentions": 70,
-   "mentions_prev": 305,
+   "mentions": 72,
+   "mentions_prev": 276,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -1216,8 +1194,8 @@
    "earnings": null,
    "headlines": [
     "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-    "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
-    "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990"
+    "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+    "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)"
    ],
    "band": [
     134.92999267578125,
@@ -1256,10 +1234,10 @@
      "$118.25 \u2013 $243.37"
     ]
    ],
-   "reason": "70 mentions, cooling from 305. Price is +0.7% \u2014 the attention has moved further than the price; analyst consensus is buy with a $233.39 mean target (+65%); the scan flagged squeeze/penny sub.",
+   "reason": "72 mentions, cooling from 276. Price is +0.7% \u2014 the attention has moved further than the price; analyst consensus is buy with a $233.39 mean target (+65%); the scan flagged squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": -0.09
+    "label": "positive",
+    "score": 0.26
    },
    "read": [
     "quiet",
@@ -1390,206 +1368,14 @@
    }
   },
   {
-   "sym": "IT",
-   "name": "Gartner",
-   "price": 175.25,
-   "pct": 2.2999255720954856,
-   "mentions": 44,
-   "mentions_prev": 41,
-   "mom": "\u2192",
-   "label": "",
-   "flags": [
-    "squeeze/penny sub"
-   ],
-   "analyst_rec": "HOLD",
-   "analyst_target": 197.92308,
-   "earnings": null,
-   "headlines": [
-    "HRB Nearly Triples Second Look Volume: Can Retention Benefits Scale?",
-    "Scaling AI requires new cost playbook, Gartner says",
-    "AI Was Supposed to Make Coding Cheaper. Gartner Predicts It Will Cost More Than Human Developers"
-   ],
-   "band": [
-    170.57000732421875,
-    175.25
-   ],
-   "spark": [
-    174.39999389648438,
-    170.57000732421875,
-    172.25,
-    171.25999450683594,
-    175.25
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$11.1B"
-    ],
-    [
-     "Float",
-     "57.3M"
-    ],
-    [
-     "Short interest",
-     "13.9%"
-    ],
-    [
-     "Avg vol",
-     "977.5K"
-    ],
-    [
-     "Vol today",
-     "171.3K"
-    ],
-    [
-     "52w range",
-     "$124.25 \u2013 $255.64"
-    ]
-   ],
-   "reason": "44 mentions, flat against yesterday. Price is +2.3% \u2014 the attention has moved further than the price; analyst consensus is hold with a $197.92 mean target (+13%); the scan flagged squeeze/penny sub.",
-   "tone": {
-    "label": "mixed",
-    "score": 0.13
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "date": "Feb 02",
-    "days_away": 39,
-    "eps_estimate": 3.83,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 17.3,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     252.61,
-     237.03,
-     248.02,
-     230.67,
-     231.76,
-     209.61,
-     156.33,
-     158.58,
-     153.73,
-     157.2,
-     169.0,
-     166.74,
-     161.41,
-     155.42,
-     157.85,
-     143.72,
-     154.62,
-     150.55,
-     146.4,
-     158.65,
-     146.23,
-     160.01,
-     162.2,
-     164.02,
-     148.17,
-     127.49,
-     134.96,
-     136.32,
-     133.24,
-     140.19,
-     140.5,
-     151.02,
-     185.6,
-     181.09,
-     195.9,
-     198.39,
-     186.42,
-     179.59,
-     185.78,
-     187.9,
-     184.8,
-     191.15,
-     205.35,
-     230.28,
-     228.79,
-     190.1,
-     192.15,
-     174.49,
-     186.56,
-     189.74,
-     178.99,
-     174.4,
-     175.25
-    ],
-    "dates": [
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14",
-     "2026-12-21"
-    ]
-   }
-  },
-  {
    "sym": "VOO",
    "name": "Vanguard S&P 500 ETF",
    "price": 680.6799926757812,
    "pct": 0.6595475844815626,
-   "mentions": 42,
-   "mentions_prev": 37,
-   "mom": "\u2192",
-   "label": "",
+   "mentions": 45,
+   "mentions_prev": 34,
+   "mom": "\u2191",
+   "label": "chatter rising",
    "flags": [
     "squeeze/penny sub"
    ],
@@ -1626,7 +1412,7 @@
      "$578.46 \u2013 $718.47"
     ]
    ],
-   "reason": "42 mentions, flat against yesterday. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "45 mentions, up from 34 yesterday. Price is +0.7% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.22
@@ -1752,198 +1538,12 @@
    }
   },
   {
-   "sym": "AGI",
-   "name": "Alamos Gold",
-   "price": 27.809999465942383,
-   "pct": -0.038462490367301476,
-   "mentions": 40,
-   "mentions_prev": 12,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [
-    "squeeze/penny sub"
-   ],
-   "analyst_rec": "BUY",
-   "analyst_target": 37.66667,
-   "earnings": null,
-   "headlines": [
-    "JPMorgan Unveils Top European Internet Stocks for 2027",
-    "Alamos Gold Inc. (TSX:AGI) Announces Normal Course Issuer Bid",
-    "Implied Volatility Surging for Alamos Gold Stock Options"
-   ],
-   "band": [
-    27.530000686645508,
-    27.860000610351562
-   ],
-   "spark": [
-    27.68000030517578,
-    27.649999618530273,
-    27.530000686645508,
-    27.860000610351562,
-    27.809999465942383
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$11.6B"
-    ],
-    [
-     "Float",
-     "417.1M"
-    ],
-    [
-     "Avg vol",
-     "3.9M"
-    ],
-    [
-     "Vol today",
-     "1.6M"
-    ],
-    [
-     "52w range",
-     "$24.17 \u2013 $55.41"
-    ]
-   ],
-   "reason": "40 mentions today, 3x yesterday's 12. Price is -0.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $37.67 mean target (+35%); the scan flagged squeeze/penny sub.",
-   "tone": {
-    "label": "mixed",
-    "score": 0.07
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "eps_estimate": 0.52,
-    "beat_record": "beat 2 of last 4",
-    "avg_surprise": 4.3,
-    "expect": [
-     "mixed",
-     "Mixed record against estimates"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     40.59,
-     38.24,
-     41.62,
-     38.72,
-     43.22,
-     36.73,
-     39.99,
-     45.05,
-     47.62,
-     53.95,
-     49.66,
-     45.68,
-     38.13,
-     42.38,
-     45.84,
-     48.3,
-     49.17,
-     44.99,
-     39.27,
-     43.22,
-     40.08,
-     38.2,
-     40.65,
-     35.39,
-     35.11,
-     36.25,
-     31.24,
-     31.5,
-     29.39,
-     28.19,
-     29.51,
-     27.76,
-     33.07,
-     33.28,
-     37.77,
-     36.66,
-     36.88,
-     35.87,
-     35.67,
-     34.45,
-     32.41,
-     32.85,
-     32.07,
-     29.9,
-     27.41,
-     31.78,
-     28.57,
-     24.83,
-     27.82,
-     30.16,
-     28.28,
-     27.68,
-     27.81
-    ],
-    "dates": [
-     "2025-12-22",
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14",
-     "2026-12-21"
-    ]
-   }
-  },
-  {
    "sym": "AMD",
    "name": "AMD",
    "price": 481.1000061035156,
    "pct": -1.2669463651284931,
-   "mentions": 37,
-   "mentions_prev": 63,
+   "mentions": 38,
+   "mentions_prev": 54,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -1994,7 +1594,7 @@
      "$188.22 \u2013 $658.52"
     ]
    ],
-   "reason": "37 mentions, cooling from 63. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $643.33 mean target (+34%); the scan flagged squeeze/penny sub.",
+   "reason": "38 mentions, cooling from 54. Price is -1.3% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $643.33 mean target (+34%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.0
@@ -2130,12 +1730,390 @@
    }
   },
   {
+   "sym": "AGI",
+   "name": "Alamos Gold",
+   "price": 27.809999465942383,
+   "pct": -0.038462490367301476,
+   "mentions": 38,
+   "mentions_prev": 12,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [
+    "squeeze/penny sub"
+   ],
+   "analyst_rec": "BUY",
+   "analyst_target": 37.66667,
+   "earnings": null,
+   "headlines": [
+    "JPMorgan Unveils Top European Internet Stocks for 2027",
+    "Alamos Gold Inc. (TSX:AGI) Announces Normal Course Issuer Bid",
+    "Implied Volatility Surging for Alamos Gold Stock Options"
+   ],
+   "band": [
+    27.530000686645508,
+    27.860000610351562
+   ],
+   "spark": [
+    27.68000030517578,
+    27.649999618530273,
+    27.530000686645508,
+    27.860000610351562,
+    27.809999465942383
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$11.6B"
+    ],
+    [
+     "Float",
+     "417.1M"
+    ],
+    [
+     "Avg vol",
+     "3.9M"
+    ],
+    [
+     "Vol today",
+     "1.6M"
+    ],
+    [
+     "52w range",
+     "$24.17 \u2013 $55.41"
+    ]
+   ],
+   "reason": "38 mentions today, 3x yesterday's 12. Price is -0.0% \u2014 the attention has moved further than the price; analyst consensus is buy with a $37.67 mean target (+35%); the scan flagged squeeze/penny sub.",
+   "tone": {
+    "label": "mixed",
+    "score": 0.07
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "eps_estimate": 0.52,
+    "beat_record": "beat 2 of last 4",
+    "avg_surprise": 4.3,
+    "expect": [
+     "mixed",
+     "Mixed record against estimates"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     40.59,
+     38.24,
+     41.62,
+     38.72,
+     43.22,
+     36.73,
+     39.99,
+     45.05,
+     47.62,
+     53.95,
+     49.66,
+     45.68,
+     38.13,
+     42.38,
+     45.84,
+     48.3,
+     49.17,
+     44.99,
+     39.27,
+     43.22,
+     40.08,
+     38.2,
+     40.65,
+     35.39,
+     35.11,
+     36.25,
+     31.24,
+     31.5,
+     29.39,
+     28.19,
+     29.51,
+     27.76,
+     33.07,
+     33.28,
+     37.77,
+     36.66,
+     36.88,
+     35.87,
+     35.67,
+     34.45,
+     32.41,
+     32.85,
+     32.07,
+     29.9,
+     27.41,
+     31.78,
+     28.57,
+     24.83,
+     27.82,
+     30.16,
+     28.28,
+     27.68,
+     27.81
+    ],
+    "dates": [
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14",
+     "2026-12-21"
+    ]
+   }
+  },
+  {
+   "sym": "IT",
+   "name": "Gartner",
+   "price": 175.25,
+   "pct": 2.2999255720954856,
+   "mentions": 36,
+   "mentions_prev": 40,
+   "mom": "\u2192",
+   "label": "",
+   "flags": [
+    "squeeze/penny sub"
+   ],
+   "analyst_rec": "HOLD",
+   "analyst_target": 197.92308,
+   "earnings": null,
+   "headlines": [
+    "HRB Nearly Triples Second Look Volume: Can Retention Benefits Scale?",
+    "Scaling AI requires new cost playbook, Gartner says",
+    "AI Was Supposed to Make Coding Cheaper. Gartner Predicts It Will Cost More Than Human Developers"
+   ],
+   "band": [
+    170.57000732421875,
+    175.25
+   ],
+   "spark": [
+    174.39999389648438,
+    170.57000732421875,
+    172.25,
+    171.25999450683594,
+    175.25
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$11.1B"
+    ],
+    [
+     "Float",
+     "57.3M"
+    ],
+    [
+     "Short interest",
+     "13.9%"
+    ],
+    [
+     "Avg vol",
+     "977.5K"
+    ],
+    [
+     "Vol today",
+     "171.3K"
+    ],
+    [
+     "52w range",
+     "$124.25 \u2013 $255.64"
+    ]
+   ],
+   "reason": "36 mentions, flat against yesterday. Price is +2.3% \u2014 the attention has moved further than the price; analyst consensus is hold with a $197.92 mean target (+13%); the scan flagged squeeze/penny sub.",
+   "tone": {
+    "label": "mixed",
+    "score": 0.13
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "date": "Feb 02",
+    "days_away": 39,
+    "eps_estimate": 3.83,
+    "beat_record": "beat 4 of last 4",
+    "avg_surprise": 17.3,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     252.61,
+     237.03,
+     248.02,
+     230.67,
+     231.76,
+     209.61,
+     156.33,
+     158.58,
+     153.73,
+     157.2,
+     169.0,
+     166.74,
+     161.41,
+     155.42,
+     157.85,
+     143.72,
+     154.62,
+     150.55,
+     146.4,
+     158.65,
+     146.23,
+     160.01,
+     162.2,
+     164.02,
+     148.17,
+     127.49,
+     134.96,
+     136.32,
+     133.24,
+     140.19,
+     140.5,
+     151.02,
+     185.6,
+     181.09,
+     195.9,
+     198.39,
+     186.42,
+     179.59,
+     185.78,
+     187.9,
+     184.8,
+     191.15,
+     205.35,
+     230.28,
+     228.79,
+     190.1,
+     192.15,
+     174.49,
+     186.56,
+     189.74,
+     178.99,
+     174.4,
+     175.25
+    ],
+    "dates": [
+     "2025-12-22",
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14",
+     "2026-12-21"
+    ]
+   }
+  },
+  {
    "sym": "DTE",
    "name": "DTE Energy",
    "price": 137.7899932861328,
    "pct": 1.2194176787870543,
-   "mentions": 32,
-   "mentions_prev": 78,
+   "mentions": 29,
+   "mentions_prev": 75,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -2186,7 +2164,7 @@
      "$119.68 \u2013 $155.75"
     ]
    ],
-   "reason": "32 mentions, cooling from 78. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $153.70 mean target (+12%); the scan flagged squeeze/penny sub.",
+   "reason": "29 mentions, cooling from 75. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is buy with a $153.70 mean target (+12%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.29
@@ -2324,8 +2302,8 @@
    "name": "Alphabet (Google)",
    "price": 289.20001220703125,
    "pct": 1.1613307006545595,
-   "mentions": 31,
-   "mentions_prev": 48,
+   "mentions": 29,
+   "mentions_prev": 44,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -2372,7 +2350,7 @@
      "$255.82 \u2013 $404.47"
     ]
    ],
-   "reason": "31 mentions, cooling from 48. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $389.20 mean target (+35%); the scan flagged squeeze/penny sub.",
+   "reason": "29 mentions, cooling from 44. Price is +1.2% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $389.20 mean target (+35%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": -0.03
@@ -2508,78 +2486,76 @@
    }
   },
   {
-   "sym": "EU",
-   "name": "enCore Energy",
-   "price": 0.41999998688697815,
-   "pct": 4.999996721744532,
-   "mentions": 25,
-   "mentions_prev": 2,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [
-    "penny <$5",
-    "micro-cap",
-    "squeeze/penny sub"
-   ],
-   "analyst_rec": "NONE",
-   "analyst_target": 2.0818632,
+   "sym": "MSTR",
+   "name": "MicroStrategy",
+   "price": 65.9000015258789,
+   "pct": 7.504080792624649,
+   "mentions": 28,
+   "mentions_prev": 50,
+   "mom": "\u2193",
+   "label": "",
+   "flags": [],
+   "analyst_rec": "STRONG_BUY",
+   "analyst_target": 204.66667,
    "earnings": null,
    "headlines": [
-    "EnCore Energy (EU) Stock Sees Fair Value Cut As Analysts Weigh Funding And Timing",
-    "3 Canadian Uranium Stocks With Less Than 1 Year Of Cash Runway",
-    "enCore Energy (EU) Stock Sees Fair Value Falls As Analysts Cut Targets On Production Reset"
+    "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse\u2014I Can\u2019t Stop Buying the Torque",
+    "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here\u2019s What\u2019s Happening",
+    "Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting"
    ],
    "band": [
-    0.3799999952316284,
-    0.41999998688697815
+    57.97999954223633,
+    65.9000015258789
    ],
    "spark": [
-    0.4099999964237213,
-    0.3799999952316284,
-    0.4000000059604645,
-    0.41999998688697815,
-    0.41999998688697815
+    59.150001525878906,
+    57.97999954223633,
+    61.5099983215332,
+    61.40999984741211,
+    65.9000015258789
    ],
    "stats": [
     [
      "Market cap",
-     "$81.3M"
+     "$28.7B"
     ],
     [
      "Float",
-     "191.5M"
+     "402.1M"
     ],
     [
      "Short interest",
-     "15.8%"
+     "7.5%"
     ],
     [
      "Avg vol",
-     "3.4M"
+     "25.7M"
     ],
     [
      "Vol today",
-     "983.7K"
+     "34.3M"
     ],
     [
      "52w range",
-     "$0.34 \u2013 $3.68"
+     "$51.65 \u2013 $197.00"
     ]
    ],
-   "reason": "25 mentions today, 12x yesterday's 2. Price is +5.0% \u2014 the attention has moved further than the price; analyst consensus is none with a $2.08 mean target (+396%); the scan flagged penny <$5, micro-cap, squeeze/penny sub.",
+   "reason": "28 mentions, cooling from 50. Price is +7.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $204.67 mean target (+211%).",
    "tone": {
-    "label": "positive",
-    "score": 0.38
+    "label": "mixed",
+    "score": 0.13
    },
    "read": [
-    "moving with attention",
-    "good",
-    "Up on the day with attention still building."
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
    ],
    "er": {
-    "eps_estimate": -0.1,
-    "beat_record": "beat 0 of last 4",
-    "avg_surprise": -0.9,
+    "date": "Feb 04",
+    "days_away": 41,
+    "eps_estimate": -0.94,
+    "beat_record": "beat 1 of last 4",
+    "avg_surprise": -2.6,
     "expect": [
      "bad",
      "Missed estimates in most recent quarters"
@@ -2588,59 +2564,59 @@
    "chart": {
     "period": "1y",
     "closes": [
-     2.45,
-     2.72,
-     2.77,
-     3.1,
-     3.29,
-     3.18,
-     2.7,
-     2.64,
-     2.62,
-     2.7,
-     1.92,
-     2.05,
-     1.72,
-     1.79,
-     1.9,
-     1.78,
-     2.1,
-     1.94,
-     1.87,
-     1.66,
-     1.52,
-     1.48,
-     1.6,
-     1.38,
-     1.36,
-     1.65,
-     1.35,
-     1.29,
-     1.32,
-     1.15,
-     1.14,
-     1.09,
-     1.25,
-     1.21,
-     1.2,
-     1.28,
-     1.24,
-     1.1,
-     0.9,
-     1.24,
-     1.02,
-     0.97,
-     0.83,
-     0.7,
-     0.71,
-     0.63,
-     0.55,
-     0.45,
-     0.54,
-     0.59,
-     0.36,
-     0.41,
-     0.42
+     158.81,
+     157.16,
+     157.33,
+     173.71,
+     163.11,
+     149.71,
+     134.93,
+     133.88,
+     131.05,
+     129.5,
+     133.53,
+     139.67,
+     135.66,
+     126.03,
+     119.83,
+     128.64,
+     166.52,
+     171.02,
+     177.17,
+     187.59,
+     177.42,
+     159.89,
+     159.09,
+     120.44,
+     123.97,
+     112.53,
+     82.31,
+     100.77,
+     94.64,
+     94.85,
+     91.67,
+     93.28,
+     100.01,
+     93.04,
+     119.25,
+     127.31,
+     142.8,
+     130.97,
+     153.92,
+     158.61,
+     160.01,
+     154.34,
+     136.83,
+     146.01,
+     130.51,
+     128.93,
+     111.62,
+     77.8,
+     81.62,
+     64.4,
+     60.16,
+     59.15,
+     65.9
     ],
     "dates": [
      "2025-12-22",
@@ -2704,8 +2680,8 @@
    "name": "Invesco QQQ ETF",
    "price": 680.8400268554688,
    "pct": 0.40555484603352326,
-   "mentions": 25,
-   "mentions_prev": 141,
+   "mentions": 26,
+   "mentions_prev": 134,
    "mom": "\u2193",
    "label": "",
    "flags": [
@@ -2744,7 +2720,7 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "25 mentions, cooling from 141. Price is +0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "26 mentions, cooling from 134. Price is +0.4% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.13
@@ -3002,22 +2978,13 @@
    "chart": null
   }
  ],
- "standouts": [
-  {
-   "sym": "EU",
-   "name": "enCore Energy",
-   "why": [
-    "up +5% today",
-    "mentions 12x vs yesterday"
-   ]
-  }
- ],
+ "standouts": [],
  "session": {
   "tracked": 10,
   "up": 8,
   "down": 2,
   "flagged": 6,
-  "standouts": 1
+  "standouts": 0
  },
  "history": [
   {
@@ -15804,10 +15771,9 @@
  ],
  "feeds": {
   "Shortsqueeze": 43,
-  "pennystocks": 93,
+  "pennystocks": 94,
   "wallstreetbets": 100,
   "all-stocks": 100,
-  "stocks": 100,
-  "tradingwithcongress": 0
+  "stocks": 100
  }
 }
