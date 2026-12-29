@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T00:49:07.025457+00:00",
+ "generated_at": "2026-12-29T02:52:56.283261+00:00",
  "watch": [
   {
    "sym": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
    "price": 738.5800170898438,
    "pct": -0.1705071843301905,
-   "mentions": 460,
-   "mentions_prev": 88,
+   "mentions": 456,
+   "mentions_prev": 109,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -46,7 +46,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "460 mentions today, 5x yesterday's 88. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "456 mentions today, 4x yesterday's 109. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": -0.07
@@ -170,7 +170,7 @@
      "2026-12-28"
     ]
    },
-   "tag": "5x Reddit mentions",
+   "tag": "4x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -178,8 +178,8 @@
    "name": "NVIDIA",
    "price": 141.85000610351562,
    "pct": 0.7028298335337294,
-   "mentions": 349,
-   "mentions_prev": 93,
+   "mentions": 317,
+   "mentions_prev": 137,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -230,7 +230,7 @@
      "$118.25 \u2013 $243.37"
     ]
    ],
-   "reason": "349 mentions today, 4x yesterday's 93. Price is +0.7% \u2014 the attention has moved further than the price; analyst consensus is buy with a $233.39 mean target (+65%); the scan flagged squeeze/penny sub.",
+   "reason": "317 mentions today, 2x yesterday's 137. Price is +0.7% \u2014 the attention has moved further than the price; analyst consensus is buy with a $233.39 mean target (+65%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.01
@@ -362,7 +362,7 @@
      "2026-12-28"
     ]
    },
-   "tag": "4x Reddit mentions",
+   "tag": "2x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -370,8 +370,8 @@
    "name": "Micron Technology",
    "price": 746.260009765625,
    "pct": -1.4630140008945824,
-   "mentions": 184,
-   "mentions_prev": 18,
+   "mentions": 174,
+   "mentions_prev": 28,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -383,17 +383,17 @@
    "headlines": [
     "Chip stocks are booming, but are they predictable?",
     "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-    "Micron Stock Price Forecast \u2014 What Financial Analysts Expect in 2027"
+    "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China\u2019s Biggest DRAM Supplier From Military Blacklist"
    ],
    "band": [
     746.260009765625,
-    800.0
+    799.8421630859375
    ],
    "spark": [
-    800.0,
-    773.9199829101562,
-    771.030029296875,
-    760.1900024414062,
+    799.8421630859375,
+    773.7672729492188,
+    770.8779296875,
+    760.0400390625,
     746.260009765625
    ],
    "stats": [
@@ -422,10 +422,10 @@
      "$278.50 \u2013 $1255.00"
     ]
    ],
-   "reason": "184 mentions today, 10x yesterday's 18. Price is -1.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,287.37 mean target (+73%); the scan flagged squeeze/penny sub.",
+   "reason": "174 mentions today, 6x yesterday's 28. Price is -1.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,287.37 mean target (+73%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.0
+    "score": -0.05
    },
    "read": [
     "quiet",
@@ -444,58 +444,58 @@
    "chart": {
     "period": "1y",
     "closes": [
-     315.19,
-     344.84,
-     362.48,
-     399.36,
-     414.58,
-     394.4,
-     411.36,
-     427.86,
-     412.07,
-     370.03,
-     425.82,
-     422.59,
-     356.96,
-     366.13,
-     420.46,
-     454.93,
-     496.57,
-     542.04,
-     746.58,
-     724.43,
-     750.77,
-     970.7,
-     863.74,
-     981.3,
-     1133.64,
-     1131.98,
-     975.26,
-     979.15,
-     848.82,
-     920.81,
-     822.9,
-     877.43,
-     971.51,
-     966.63,
-     932.71,
-     1016.43,
-     975.11,
-     1015.64,
-     1082.11,
-     1074.72,
-     1028.84,
-     878.84,
-     877.55,
-     884.74,
-     690.0,
-     778.31,
-     594.51,
-     646.95,
-     727.08,
-     756.75,
-     806.37,
-     760.19,
+     315.13,
+     344.77,
+     362.41,
+     399.28,
+     414.49,
+     394.32,
+     411.28,
+     427.77,
+     411.99,
+     369.96,
+     425.73,
+     422.51,
+     356.89,
+     366.05,
+     420.38,
+     454.84,
+     496.47,
+     541.93,
+     746.43,
+     724.29,
+     750.62,
+     970.51,
+     863.57,
+     981.11,
+     1133.41,
+     1131.75,
+     975.06,
+     978.95,
+     848.65,
+     920.62,
+     822.74,
+     877.26,
+     971.32,
+     966.44,
+     932.53,
+     1016.23,
+     974.91,
+     1015.44,
+     1081.9,
+     1074.51,
+     1028.64,
+     878.67,
+     877.38,
+     884.57,
+     689.86,
+     778.16,
+     594.39,
+     646.82,
+     726.94,
+     756.6,
+     806.21,
+     760.04,
      746.26
     ],
     "dates": [
@@ -554,7 +554,7 @@
      "2026-12-28"
     ]
    },
-   "tag": "10x Reddit mentions",
+   "tag": "6x Reddit mentions",
    "source": "reddit"
   },
   {
@@ -562,8 +562,8 @@
    "name": "Invesco QQQ ETF",
    "price": 678.6699829101562,
    "pct": -0.1587375766413446,
-   "mentions": 84,
-   "mentions_prev": 39,
+   "mentions": 71,
+   "mentions_prev": 48,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -602,7 +602,7 @@
      "$555.60 \u2013 $762.86"
     ]
    ],
-   "reason": "84 mentions today, 2x yesterday's 39. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "71 mentions, up from 48 yesterday. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "negative",
     "score": -0.16
@@ -726,14 +726,14 @@
      "2026-12-28"
     ]
    },
-   "tag": "2x Reddit mentions",
+   "tag": "1x Reddit mentions",
    "source": "reddit"
   },
   {
    "sym": "ANT",
    "name": "Anthropic, PBC",
    "price": 154.16,
-   "pct": -1.8401779,
+   "pct": -1.84018,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -805,7 +805,7 @@
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "price": 87.7,
-   "pct": 0.27440873,
+   "pct": 0.274409,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -816,8 +816,8 @@
    "earnings": null,
    "headlines": [
     "Chip stocks are booming, but are they predictable?",
-    "Semiconductor stocks just had their wildest year since the dot-com bust",
-    "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here\u2019s Why"
+    "Sandisk Stock Was a Laggard Today, Does That Make it a Sell?",
+    "Semiconductor stocks just had their wildest year since the dot-com bust"
    ],
    "band": [
     86.33999633789062,
@@ -859,7 +859,7 @@
    "reason": "Price is +0.3% \u2014 the attention has moved further than the price. Analyst consensus is strong buy with a $220.45 mean target (+151%).",
    "tone": {
     "label": "mixed",
-    "score": -0.05
+    "score": 0.0
    },
    "read": [
     "quiet",
@@ -994,202 +994,10 @@
    "source": "yahoo"
   },
   {
-   "sym": "INTC",
-   "name": "Intel Corporation",
-   "price": 58.44,
-   "pct": 2.4005587,
-   "mentions": null,
-   "mentions_prev": null,
-   "mom": null,
-   "label": "",
-   "flags": [],
-   "analyst_rec": "BUY",
-   "analyst_target": 86.80952,
-   "earnings": null,
-   "headlines": [
-    "Chip stocks are booming, but are they predictable?",
-    "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-    "Uncle Sam's Intel roller coaster: +$52B, -$36B, with a China chip showdown up next \u2014 Chart of the Day"
-   ],
-   "band": [
-    56.869998931884766,
-    59.20000076293945
-   ],
-   "spark": [
-    59.20000076293945,
-    56.869998931884766,
-    58.0,
-    57.06999969482422,
-    58.439998626708984
-   ],
-   "stats": [
-    [
-     "Market cap",
-     "$310.6B"
-    ],
-    [
-     "Float",
-     "4.9B"
-    ],
-    [
-     "Short interest",
-     "3.5%"
-    ],
-    [
-     "Avg vol",
-     "116.1M"
-    ],
-    [
-     "Vol today",
-     "70.4M"
-    ],
-    [
-     "52w range",
-     "$35.82 \u2013 $142.35"
-    ]
-   ],
-   "reason": "Price is +2.4% \u2014 the attention has moved further than the price. Analyst consensus is buy with a $86.81 mean target (+49%).",
-   "tone": {
-    "label": "negative",
-    "score": -0.17
-   },
-   "read": [
-    "quiet",
-    "muted",
-    "No strong pattern between price and attention today."
-   ],
-   "er": {
-    "date": "Jan 28",
-    "days_away": 30,
-    "eps_estimate": 0.25,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 5.8,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
-   "chart": {
-    "period": "1y",
-    "closes": [
-     39.38,
-     45.55,
-     46.96,
-     45.07,
-     46.47,
-     50.59,
-     46.79,
-     44.11,
-     45.61,
-     43.42,
-     45.77,
-     43.87,
-     43.13,
-     50.38,
-     62.38,
-     68.5,
-     82.54,
-     99.62,
-     124.92,
-     108.77,
-     119.84,
-     114.68,
-     99.17,
-     124.57,
-     133.99,
-     128.32,
-     120.35,
-     109.84,
-     95.04,
-     92.32,
-     90.2,
-     101.65,
-     102.5,
-     90.07,
-     89.47,
-     95.8,
-     102.94,
-     108.6,
-     123.0,
-     119.33,
-     104.7,
-     89.85,
-     86.96,
-     65.76,
-     56.28,
-     59.66,
-     51.28,
-     57.4,
-     58.51,
-     54.65,
-     58.8,
-     57.07,
-     58.44
-    ],
-    "dates": [
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14",
-     "2026-12-21",
-     "2026-12-28"
-    ]
-   },
-   "tag": "Yahoo most-active",
-   "source": "yahoo"
-  },
-  {
    "sym": "IREN",
    "name": "IREN LIMITED",
    "price": 13.97,
-   "pct": 1.6739484,
+   "pct": 1.67395,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -1376,6 +1184,198 @@
    },
    "tag": "Yahoo most-active",
    "source": "yahoo"
+  },
+  {
+   "sym": "GRAB",
+   "name": "Grab Holdings Limited",
+   "price": 2.71,
+   "pct": -1.45454,
+   "mentions": null,
+   "mentions_prev": null,
+   "mom": null,
+   "label": "",
+   "flags": [],
+   "analyst_rec": "STRONG_BUY",
+   "analyst_target": 5.36273,
+   "earnings": null,
+   "headlines": [
+    "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
+    "BC-Most Active Stocks",
+    "BC-Most Active Stocks"
+   ],
+   "band": [
+    2.680000066757202,
+    2.75
+   ],
+   "spark": [
+    2.690000057220459,
+    2.7100000381469727,
+    2.680000066757202,
+    2.75,
+    2.7100000381469727
+   ],
+   "stats": [
+    [
+     "Market cap",
+     "$10.9B"
+    ],
+    [
+     "Float",
+     "3.0B"
+    ],
+    [
+     "Short interest",
+     "4.8%"
+    ],
+    [
+     "Avg vol",
+     "72.7M"
+    ],
+    [
+     "Vol today",
+     "63.1M"
+    ],
+    [
+     "52w range",
+     "$2.64 \u2013 $5.36"
+    ]
+   ],
+   "reason": "Price is -1.5% \u2014 the attention has moved further than the price. Analyst consensus is strong buy with a $5.36 mean target (+98%).",
+   "tone": {
+    "label": "positive",
+    "score": 0.37
+   },
+   "read": [
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
+   ],
+   "er": {
+    "date": "Feb 10",
+    "days_away": 43,
+    "eps_estimate": 0.03,
+    "beat_record": "beat 3 of last 4",
+    "avg_surprise": 2.1,
+    "expect": [
+     "good",
+     "Beaten estimates in most recent quarters"
+    ]
+   },
+   "chart": {
+    "period": "1y",
+    "closes": [
+     5.08,
+     4.85,
+     4.38,
+     4.58,
+     4.3,
+     4.27,
+     4.13,
+     4.38,
+     4.22,
+     3.98,
+     3.71,
+     3.56,
+     3.57,
+     3.62,
+     3.68,
+     4.21,
+     3.9,
+     3.67,
+     3.72,
+     3.55,
+     3.51,
+     3.54,
+     3.34,
+     3.3,
+     3.57,
+     3.55,
+     3.9,
+     3.93,
+     3.57,
+     3.31,
+     3.5,
+     3.66,
+     3.62,
+     3.48,
+     3.61,
+     3.42,
+     3.05,
+     2.8,
+     3.13,
+     3.08,
+     3.19,
+     2.94,
+     2.79,
+     2.71,
+     3.41,
+     3.24,
+     2.75,
+     2.87,
+     2.79,
+     2.79,
+     2.72,
+     2.75,
+     2.71
+    ],
+    "dates": [
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14",
+     "2026-12-21",
+     "2026-12-28"
+    ]
+   },
+   "tag": "Yahoo most-active",
+   "source": "yahoo"
   }
  ],
  "buzz": [
@@ -1384,8 +1384,8 @@
    "name": "SPDR S&P 500 ETF Trust",
    "price": 738.5800170898438,
    "pct": -0.1705071843301905,
-   "mentions": 460,
-   "mentions_prev": 88,
+   "mentions": 456,
+   "mentions_prev": 109,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1424,7 +1424,7 @@
      "$629.28 \u2013 $781.62"
     ]
    ],
-   "reason": "460 mentions today, 5x yesterday's 88. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "reason": "456 mentions today, 4x yesterday's 109. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": -0.07
@@ -1554,8 +1554,8 @@
    "name": "NVIDIA",
    "price": 141.85000610351562,
    "pct": 0.7028298335337294,
-   "mentions": 349,
-   "mentions_prev": 93,
+   "mentions": 317,
+   "mentions_prev": 137,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1606,7 +1606,7 @@
      "$118.25 \u2013 $243.37"
     ]
    ],
-   "reason": "349 mentions today, 4x yesterday's 93. Price is +0.7% \u2014 the attention has moved further than the price; analyst consensus is buy with a $233.39 mean target (+65%); the scan flagged squeeze/penny sub.",
+   "reason": "317 mentions today, 2x yesterday's 137. Price is +0.7% \u2014 the attention has moved further than the price; analyst consensus is buy with a $233.39 mean target (+65%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.01
@@ -1744,8 +1744,8 @@
    "name": "Micron Technology",
    "price": 746.260009765625,
    "pct": -1.4630140008945824,
-   "mentions": 184,
-   "mentions_prev": 18,
+   "mentions": 174,
+   "mentions_prev": 28,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -1757,17 +1757,17 @@
    "headlines": [
     "Chip stocks are booming, but are they predictable?",
     "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-    "Micron Stock Price Forecast \u2014 What Financial Analysts Expect in 2027"
+    "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China\u2019s Biggest DRAM Supplier From Military Blacklist"
    ],
    "band": [
     746.260009765625,
-    800.0
+    799.8421630859375
    ],
    "spark": [
-    800.0,
-    773.9199829101562,
-    771.030029296875,
-    760.1900024414062,
+    799.8421630859375,
+    773.7672729492188,
+    770.8779296875,
+    760.0400390625,
     746.260009765625
    ],
    "stats": [
@@ -1796,10 +1796,10 @@
      "$278.50 \u2013 $1255.00"
     ]
    ],
-   "reason": "184 mentions today, 10x yesterday's 18. Price is -1.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,287.37 mean target (+73%); the scan flagged squeeze/penny sub.",
+   "reason": "174 mentions today, 6x yesterday's 28. Price is -1.5% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $1,287.37 mean target (+73%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
-    "score": 0.0
+    "score": -0.05
    },
    "read": [
     "quiet",
@@ -1818,229 +1818,59 @@
    "chart": {
     "period": "1y",
     "closes": [
-     315.19,
-     344.84,
-     362.48,
-     399.36,
-     414.58,
-     394.4,
-     411.36,
-     427.86,
-     412.07,
-     370.03,
-     425.82,
-     422.59,
-     356.96,
-     366.13,
-     420.46,
-     454.93,
-     496.57,
-     542.04,
-     746.58,
-     724.43,
-     750.77,
-     970.7,
-     863.74,
-     981.3,
-     1133.64,
-     1131.98,
-     975.26,
-     979.15,
-     848.82,
-     920.81,
-     822.9,
-     877.43,
-     971.51,
-     966.63,
-     932.71,
-     1016.43,
-     975.11,
-     1015.64,
-     1082.11,
-     1074.72,
-     1028.84,
-     878.84,
-     877.55,
-     884.74,
-     690.0,
-     778.31,
-     594.51,
-     646.95,
-     727.08,
-     756.75,
-     806.37,
-     760.19,
+     315.13,
+     344.77,
+     362.41,
+     399.28,
+     414.49,
+     394.32,
+     411.28,
+     427.77,
+     411.99,
+     369.96,
+     425.73,
+     422.51,
+     356.89,
+     366.05,
+     420.38,
+     454.84,
+     496.47,
+     541.93,
+     746.43,
+     724.29,
+     750.62,
+     970.51,
+     863.57,
+     981.11,
+     1133.41,
+     1131.75,
+     975.06,
+     978.95,
+     848.65,
+     920.62,
+     822.74,
+     877.26,
+     971.32,
+     966.44,
+     932.53,
+     1016.23,
+     974.91,
+     1015.44,
+     1081.9,
+     1074.51,
+     1028.64,
+     878.67,
+     877.38,
+     884.57,
+     689.86,
+     778.16,
+     594.39,
+     646.82,
+     726.94,
+     756.6,
+     806.21,
+     760.04,
      746.26
-    ],
-    "dates": [
-     "2025-12-29",
-     "2026-01-05",
-     "2026-01-12",
-     "2026-01-19",
-     "2026-01-26",
-     "2026-02-02",
-     "2026-02-09",
-     "2026-02-16",
-     "2026-02-23",
-     "2026-03-02",
-     "2026-03-09",
-     "2026-03-16",
-     "2026-03-23",
-     "2026-03-30",
-     "2026-04-06",
-     "2026-04-13",
-     "2026-04-20",
-     "2026-04-27",
-     "2026-05-04",
-     "2026-05-11",
-     "2026-05-18",
-     "2026-05-25",
-     "2026-06-01",
-     "2026-06-08",
-     "2026-06-15",
-     "2026-06-22",
-     "2026-06-29",
-     "2026-07-06",
-     "2026-07-13",
-     "2026-07-20",
-     "2026-07-27",
-     "2026-08-03",
-     "2026-08-10",
-     "2026-08-17",
-     "2026-08-24",
-     "2026-08-31",
-     "2026-09-07",
-     "2026-09-14",
-     "2026-09-21",
-     "2026-09-28",
-     "2026-10-05",
-     "2026-10-12",
-     "2026-10-19",
-     "2026-10-26",
-     "2026-11-02",
-     "2026-11-09",
-     "2026-11-16",
-     "2026-11-23",
-     "2026-11-30",
-     "2026-12-07",
-     "2026-12-14",
-     "2026-12-21",
-     "2026-12-28"
-    ]
-   }
-  },
-  {
-   "sym": "QQQ",
-   "name": "Invesco QQQ ETF",
-   "price": 678.6699829101562,
-   "pct": -0.1587375766413446,
-   "mentions": 84,
-   "mentions_prev": 39,
-   "mom": "\u2191",
-   "label": "chatter rising",
-   "flags": [
-    "squeeze/penny sub"
-   ],
-   "analyst_rec": null,
-   "analyst_target": null,
-   "earnings": null,
-   "headlines": [
-    "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus",
-    "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-    "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000"
-   ],
-   "band": [
-    669.1900024414062,
-    680.8400268554688
-   ],
-   "spark": [
-    677.989990234375,
-    669.1900024414062,
-    677.260009765625,
-    680.8400268554688,
-    678.6699829101562
-   ],
-   "stats": [
-    [
-     "Avg vol",
-     "47.5M"
-    ],
-    [
-     "Vol today",
-     "27.2M"
-    ],
-    [
-     "52w range",
-     "$555.60 \u2013 $762.86"
-    ]
-   ],
-   "reason": "84 mentions today, 2x yesterday's 39. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
-   "tone": {
-    "label": "negative",
-    "score": -0.16
-   },
-   "read": [
-    "negative buzz",
-    "bad",
-    "Attention is rising but the coverage around it is negative."
-   ],
-   "er": null,
-   "chart": {
-    "period": "1y",
-    "closes": [
-     609.97,
-     623.44,
-     618.07,
-     619.53,
-     618.68,
-     606.52,
-     598.83,
-     605.69,
-     604.17,
-     596.67,
-     590.67,
-     579.07,
-     560.4,
-     582.71,
-     608.7,
-     646.34,
-     661.31,
-     671.54,
-     708.47,
-     706.18,
-     714.76,
-     735.45,
-     702.33,
-     718.54,
-     737.75,
-     704.56,
-     710.62,
-     723.49,
-     693.4,
-     682.33,
-     686.08,
-     721.02,
-     729.04,
-     711.46,
-     714.44,
-     716.96,
-     712.89,
-     719.44,
-     743.2,
-     748.27,
-     749.96,
-     708.56,
-     703.17,
-     689.29,
-     654.96,
-     678.71,
-     607.39,
-     649.86,
-     653.27,
-     639.45,
-     676.72,
-     680.84,
-     678.67
     ],
     "dates": [
      "2025-12-29",
@@ -2104,8 +1934,8 @@
    "name": "Xerox",
    "price": 1.7699999809265137,
    "pct": 30.147057421067174,
-   "mentions": 77,
-   "mentions_prev": 3,
+   "mentions": 91,
+   "mentions_prev": 4,
    "mom": "\u2191",
    "label": "\ud83d\udcc8 running today + chatter rising",
    "flags": [
@@ -2160,7 +1990,7 @@
      "$0.51 \u2013 $3.78"
     ]
    ],
-   "reason": "77 mentions today, 26x yesterday's 3. Already up 30% today \u2014 the crowd is arriving after the move; analyst consensus is none with a $1.75 mean target (-1%); the scan flagged penny <$5, micro-cap, already +30% (chasing risk), vol 7x normal, squeeze/penny sub.",
+   "reason": "91 mentions today, 23x yesterday's 4. Already up 30% today \u2014 the crowd is arriving after the move; analyst consensus is none with a $1.75 mean target (-1%); the scan flagged penny <$5, micro-cap, already +30% (chasing risk), vol 7x normal, squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.18
@@ -2296,12 +2126,182 @@
    }
   },
   {
+   "sym": "QQQ",
+   "name": "Invesco QQQ ETF",
+   "price": 678.6699829101562,
+   "pct": -0.1587375766413446,
+   "mentions": 71,
+   "mentions_prev": 48,
+   "mom": "\u2191",
+   "label": "chatter rising",
+   "flags": [
+    "squeeze/penny sub"
+   ],
+   "analyst_rec": null,
+   "analyst_target": null,
+   "earnings": null,
+   "headlines": [
+    "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus",
+    "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+    "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000"
+   ],
+   "band": [
+    669.1900024414062,
+    680.8400268554688
+   ],
+   "spark": [
+    677.989990234375,
+    669.1900024414062,
+    677.260009765625,
+    680.8400268554688,
+    678.6699829101562
+   ],
+   "stats": [
+    [
+     "Avg vol",
+     "47.5M"
+    ],
+    [
+     "Vol today",
+     "27.2M"
+    ],
+    [
+     "52w range",
+     "$555.60 \u2013 $762.86"
+    ]
+   ],
+   "reason": "71 mentions, up from 48 yesterday. Price is -0.2% \u2014 the attention has moved further than the price; the scan flagged squeeze/penny sub.",
+   "tone": {
+    "label": "negative",
+    "score": -0.16
+   },
+   "read": [
+    "negative buzz",
+    "bad",
+    "Attention is rising but the coverage around it is negative."
+   ],
+   "er": null,
+   "chart": {
+    "period": "1y",
+    "closes": [
+     609.97,
+     623.44,
+     618.07,
+     619.53,
+     618.68,
+     606.52,
+     598.83,
+     605.69,
+     604.17,
+     596.67,
+     590.67,
+     579.07,
+     560.4,
+     582.71,
+     608.7,
+     646.34,
+     661.31,
+     671.54,
+     708.47,
+     706.18,
+     714.76,
+     735.45,
+     702.33,
+     718.54,
+     737.75,
+     704.56,
+     710.62,
+     723.49,
+     693.4,
+     682.33,
+     686.08,
+     721.02,
+     729.04,
+     711.46,
+     714.44,
+     716.96,
+     712.89,
+     719.44,
+     743.2,
+     748.27,
+     749.96,
+     708.56,
+     703.17,
+     689.29,
+     654.96,
+     678.71,
+     607.39,
+     649.86,
+     653.27,
+     639.45,
+     676.72,
+     680.84,
+     678.67
+    ],
+    "dates": [
+     "2025-12-29",
+     "2026-01-05",
+     "2026-01-12",
+     "2026-01-19",
+     "2026-01-26",
+     "2026-02-02",
+     "2026-02-09",
+     "2026-02-16",
+     "2026-02-23",
+     "2026-03-02",
+     "2026-03-09",
+     "2026-03-16",
+     "2026-03-23",
+     "2026-03-30",
+     "2026-04-06",
+     "2026-04-13",
+     "2026-04-20",
+     "2026-04-27",
+     "2026-05-04",
+     "2026-05-11",
+     "2026-05-18",
+     "2026-05-25",
+     "2026-06-01",
+     "2026-06-08",
+     "2026-06-15",
+     "2026-06-22",
+     "2026-06-29",
+     "2026-07-06",
+     "2026-07-13",
+     "2026-07-20",
+     "2026-07-27",
+     "2026-08-03",
+     "2026-08-10",
+     "2026-08-17",
+     "2026-08-24",
+     "2026-08-31",
+     "2026-09-07",
+     "2026-09-14",
+     "2026-09-21",
+     "2026-09-28",
+     "2026-10-05",
+     "2026-10-12",
+     "2026-10-19",
+     "2026-10-26",
+     "2026-11-02",
+     "2026-11-09",
+     "2026-11-16",
+     "2026-11-23",
+     "2026-11-30",
+     "2026-12-07",
+     "2026-12-14",
+     "2026-12-21",
+     "2026-12-28"
+    ]
+   }
+  },
+  {
    "sym": "AMZN",
    "name": "Amazon",
    "price": 274.0400085449219,
    "pct": 0.07716815108198986,
    "mentions": 62,
-   "mentions_prev": 4,
+   "mentions_prev": 2,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2352,7 +2352,7 @@
      "$196.00 \u2013 $287.20"
     ]
    ],
-   "reason": "62 mentions today, 16x yesterday's 4. Price is +0.1% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $327.20 mean target (+19%); the scan flagged squeeze/penny sub.",
+   "reason": "62 mentions today, 31x yesterday's 2. Price is +0.1% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $327.20 mean target (+19%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "mixed",
     "score": 0.03
@@ -2493,7 +2493,7 @@
    "price": 137.4199981689453,
    "pct": -0.2685210357904389,
    "mentions": 55,
-   "mentions_prev": 17,
+   "mentions_prev": 15,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2544,7 +2544,7 @@
      "$119.68 \u2013 $155.75"
     ]
    ],
-   "reason": "55 mentions today, 3x yesterday's 17. Price is -0.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $153.70 mean target (+12%); the scan flagged squeeze/penny sub.",
+   "reason": "55 mentions today, 4x yesterday's 15. Price is -0.3% \u2014 the attention has moved further than the price; analyst consensus is buy with a $153.70 mean target (+12%); the scan flagged squeeze/penny sub.",
    "tone": {
     "label": "positive",
     "score": 0.29
@@ -2678,139 +2678,116 @@
    }
   },
   {
-   "sym": "AMD",
-   "name": "AMD",
-   "price": 484.1300048828125,
-   "pct": 0.9234948682119057,
-   "mentions": 43,
-   "mentions_prev": 17,
+   "sym": "MAGA",
+   "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
+   "price": 55.72200012207031,
+   "pct": 0.01651514545652737,
+   "mentions": 40,
+   "mentions_prev": 6,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
+    "vol 3x normal",
     "squeeze/penny sub"
    ],
-   "analyst_rec": "STRONG_BUY",
-   "analyst_target": 643.3347,
+   "analyst_rec": null,
+   "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal",
-    "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
-    "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here\u2019s Why"
+    "Beloved burger chain goes full MAGA, and sales are soaring. Can you make money on the Trump Train? 3 stocks to bet on"
    ],
    "band": [
-    475.6400146484375,
-    504.94000244140625
+    54.69514846801758,
+    55.72200012207031
    ],
    "spark": [
-    504.94000244140625,
-    475.6400146484375,
-    487.6199951171875,
-    481.1000061035156,
-    484.1300048828125
+    54.69514846801758,
+    54.86600112915039,
+    55.255001068115234,
+    55.7130012512207,
+    55.72200012207031
    ],
    "stats": [
     [
-     "Market cap",
-     "$801.3B"
-    ],
-    [
-     "Float",
-     "1.6B"
-    ],
-    [
-     "Short interest",
-     "2.5%"
-    ],
-    [
      "Avg vol",
-     "30.1M"
+     "837"
     ],
     [
      "Vol today",
-     "14.7M"
+     "2.8K"
     ],
     [
      "52w range",
-     "$188.22 \u2013 $658.52"
+     "$51.38 \u2013 $58.96"
     ]
    ],
-   "reason": "43 mentions today, 3x yesterday's 17. Price is +0.9% \u2014 the attention has moved further than the price; analyst consensus is strong buy with a $643.33 mean target (+33%); the scan flagged squeeze/penny sub.",
+   "reason": "40 mentions today, 7x yesterday's 6. Price is +0.0% \u2014 the attention has moved further than the price; the scan flagged vol 3x normal, squeeze/penny sub.",
    "tone": {
-    "label": "mixed",
-    "score": -0.1
+    "label": "positive",
+    "score": 0.51
    },
    "read": [
     "quiet",
     "muted",
     "No strong pattern between price and attention today."
    ],
-   "er": {
-    "date": "Feb 02",
-    "days_away": 35,
-    "eps_estimate": 2.94,
-    "beat_record": "beat 4 of last 4",
-    "avg_surprise": 8.0,
-    "expect": [
-     "good",
-     "Beaten estimates in most recent quarters"
-    ]
-   },
+   "er": null,
    "chart": {
     "period": "1y",
     "closes": [
-     223.47,
-     203.17,
-     231.83,
-     259.68,
-     236.73,
-     208.44,
-     207.32,
-     200.15,
-     200.21,
-     192.43,
-     193.39,
-     201.33,
-     201.99,
-     217.5,
-     245.04,
-     278.39,
-     347.81,
-     360.54,
-     455.19,
-     424.1,
-     467.51,
-     516.1,
-     466.38,
-     511.57,
-     537.37,
-     521.58,
-     517.82,
-     557.89,
-     495.76,
-     521.95,
-     476.15,
-     483.36,
-     514.39,
-     473.25,
-     465.58,
-     477.57,
-     516.13,
-     559.82,
-     630.63,
-     633.91,
-     608.1,
-     528.75,
-     516.79,
-     504.8,
-     449.04,
-     534.06,
-     424.39,
-     424.54,
-     451.14,
-     420.28,
-     512.84,
-     481.1,
-     484.13
+     51.17,
+     52.45,
+     53.22,
+     52.93,
+     52.82,
+     54.81,
+     55.1,
+     55.31,
+     55.29,
+     53.81,
+     52.67,
+     51.62,
+     52.3,
+     53.0,
+     53.63,
+     54.43,
+     54.17,
+     54.42,
+     53.5,
+     52.96,
+     53.81,
+     53.81,
+     54.08,
+     54.9,
+     54.21,
+     55.49,
+     55.99,
+     55.65,
+     55.95,
+     56.3,
+     55.86,
+     56.71,
+     57.73,
+     57.22,
+     56.5,
+     56.54,
+     55.42,
+     54.34,
+     53.82,
+     53.39,
+     54.2,
+     55.03,
+     55.63,
+     56.51,
+     55.29,
+     56.62,
+     53.33,
+     56.11,
+     56.54,
+     54.17,
+     54.47,
+     55.71,
+     55.72
     ],
     "dates": [
      "2025-12-29",
@@ -2874,8 +2851,8 @@
    "name": "USA Rare Earth",
    "price": 6.894999980926514,
    "pct": 7.065217095132194,
-   "mentions": 42,
-   "mentions_prev": 2,
+   "mentions": 39,
+   "mentions_prev": 4,
    "mom": "\u2191",
    "label": "chatter rising",
    "flags": [
@@ -2926,7 +2903,7 @@
      "$4.37 \u2013 $32.80"
     ]
    ],
-   "reason": "42 mentions today, 21x yesterday's 2. Price is +7.1% \u2014 the attention has moved further than the price; analyst consensus is buy with a $20.34 mean target (+195%); the scan flagged vol 7x normal.",
+   "reason": "39 mentions today, 10x yesterday's 4. Price is +7.1% \u2014 the attention has moved further than the price; analyst consensus is buy with a $20.34 mean target (+195%); the scan flagged vol 7x normal.",
    "tone": {
     "label": "negative",
     "score": -0.17
@@ -3060,78 +3037,82 @@
    }
   },
   {
-   "sym": "EU",
-   "name": "enCore Energy",
-   "price": 0.36550000309944153,
-   "pct": -10.875395489041328,
-   "mentions": 41,
-   "mentions_prev": 14,
-   "mom": "\u2191",
-   "label": "\ud83d\udd3b already dumped today (crowd still piling in)",
+   "sym": "GPRO",
+   "name": "GoPro",
+   "price": 0.8960000276565552,
+   "pct": 25.66620303738502,
+   "mentions": 38,
+   "mentions_prev": 0,
+   "mom": "\u2726",
+   "label": "\ud83d\udcc8 running today",
    "flags": [
     "penny <$5",
     "micro-cap",
+    "already +26% (chasing risk)",
+    "vol 23x normal",
     "squeeze/penny sub"
    ],
    "analyst_rec": "NONE",
-   "analyst_target": 2.0821536,
+   "analyst_target": 0.45,
    "earnings": null,
    "headlines": [
-    "EnCore Energy (EU) Stock Sees Fair Value Cut As Analysts Weigh Funding And Timing",
-    "3 Canadian Uranium Stocks With Less Than 1 Year Of Cash Runway",
-    "enCore Energy (EU) Stock Sees Fair Value Falls As Analysts Cut Targets On Production Reset"
+    "GoPro captures new meme stock momentum after doubling in the past week",
+    "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+    "BC-Most Active Stocks"
    ],
    "band": [
-    0.36550000309944153,
-    0.41999998688697815
+    0.46799999475479126,
+    0.8960000276565552
    ],
    "spark": [
-    0.3799999952316284,
-    0.4000000059604645,
-    0.41999998688697815,
-    0.41999998688697815,
-    0.36550000309944153
+    0.4830000102519989,
+    0.46799999475479126,
+    0.7300000190734863,
+    0.7120000123977661,
+    0.8960000276565552
    ],
    "stats": [
     [
      "Market cap",
-     "$71.5M"
+     "$198.0M"
     ],
     [
      "Float",
-     "191.5M"
+     "169.0M"
     ],
     [
      "Short interest",
-     "12.9%"
+     "13.9%"
     ],
     [
      "Avg vol",
-     "3.4M"
+     "12.3M"
     ],
     [
      "Vol today",
-     "2.1M"
+     "285.0M"
     ],
     [
      "52w range",
-     "$0.34 \u2013 $3.68"
+     "$0.45 \u2013 $2.05"
     ]
    ],
-   "reason": "41 mentions today, 3x yesterday's 14. Down 11% today while chatter keeps climbing; analyst consensus is none with a $2.08 mean target (+470%); the scan flagged penny <$5, micro-cap, squeeze/penny sub.",
+   "reason": "38 mentions and new to the board. Already up 26% today \u2014 the crowd is arriving after the move; analyst consensus is none with a $0.45 mean target (-50%); the scan flagged penny <$5, micro-cap, already +26% (chasing risk), vol 23x normal, squeeze/penny sub.",
    "tone": {
-    "label": "positive",
-    "score": 0.38
+    "label": "mixed",
+    "score": 0.0
    },
    "read": [
-    "falling knife",
-    "bad",
-    "Price is dropping while chatter climbs \u2014 the crowd is arriving into a decline."
+    "quiet",
+    "muted",
+    "No strong pattern between price and attention today."
    ],
    "er": {
-    "eps_estimate": -0.1,
-    "beat_record": "beat 0 of last 4",
-    "avg_surprise": -0.9,
+    "date": "Feb 03",
+    "days_away": 36,
+    "eps_estimate": -0.14,
+    "beat_record": "beat 0 of last 2",
+    "avg_surprise": -1.1,
     "expect": [
      "bad",
      "Missed estimates in most recent quarters"
@@ -3140,59 +3121,59 @@
    "chart": {
     "period": "1y",
     "closes": [
-     2.72,
-     2.77,
-     3.1,
-     3.29,
-     3.18,
-     2.7,
-     2.64,
-     2.62,
-     2.7,
-     1.92,
-     2.05,
-     1.72,
-     1.79,
-     1.9,
-     1.78,
-     2.1,
-     1.94,
-     1.87,
-     1.66,
-     1.52,
-     1.48,
-     1.6,
-     1.38,
-     1.36,
-     1.65,
-     1.35,
-     1.29,
-     1.32,
-     1.15,
-     1.14,
-     1.09,
-     1.25,
-     1.21,
-     1.2,
-     1.28,
-     1.24,
-     1.1,
-     0.9,
-     1.24,
-     1.02,
+     1.46,
+     1.46,
+     1.37,
+     1.3,
+     1.16,
+     1.0,
+     0.86,
+     0.81,
      0.97,
-     0.83,
-     0.7,
-     0.71,
+     0.76,
+     0.72,
      0.63,
-     0.55,
-     0.45,
-     0.54,
-     0.59,
-     0.36,
-     0.41,
-     0.42,
-     0.37
+     0.64,
+     0.77,
+     0.77,
+     1.28,
+     1.33,
+     1.73,
+     1.37,
+     1.11,
+     1.0,
+     1.25,
+     0.9,
+     0.77,
+     0.79,
+     0.75,
+     0.72,
+     0.76,
+     0.66,
+     0.67,
+     0.75,
+     0.73,
+     0.6,
+     0.63,
+     0.6,
+     1.7,
+     1.38,
+     1.31,
+     1.29,
+     1.35,
+     1.19,
+     1.05,
+     1.01,
+     0.93,
+     0.9,
+     0.63,
+     0.51,
+     0.53,
+     0.56,
+     0.48,
+     0.46,
+     0.71,
+     0.9
     ],
     "dates": [
      "2025-12-29",
@@ -3257,7 +3238,7 @@
    "sym": "NLST",
    "name": "Netlist, Inc.",
    "price": 6.25,
-   "pct": 17.041195,
+   "pct": 17.0412,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3267,8 +3248,8 @@
    "analyst_target": null,
    "earnings": null,
    "headlines": [
-    "Netlist (NLST) Stock Looks Fully Priced As Earnings Face A Durability Test",
-    "Netlist Stock Is Up 510% in 2026. Here\u2019s How You Should Play the Winning Tech Name in 2027."
+    "Little known AI memory stock with Micron in its corner surges 17%",
+    "Netlist (NLST) Stock Looks Fully Priced As Earnings Face A Durability Test"
    ],
    "band": null,
    "spark": [],
@@ -3283,7 +3264,7 @@
    "sym": "USAR",
    "name": "USA Rare Earth, Inc.",
    "price": 6.895,
-   "pct": 13.125517,
+   "pct": 13.1255,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3309,7 +3290,7 @@
    "sym": "PLBL",
    "name": "Polibeli Group Ltd",
    "price": 7.86,
-   "pct": 8.2644615,
+   "pct": 8.26446,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3346,7 +3327,7 @@
    "earnings": null,
    "headlines": [
     "CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",
-    "Clear Secure (YOU) Stock Still Looks Below Fair Value On Cash Flow"
+    "Nextdoor Holdings, Inc. (NXDR) Hit a 52 Week High, Can the Run Continue?"
    ],
    "band": null,
    "spark": [],
@@ -3361,7 +3342,7 @@
    "sym": "CIFR",
    "name": "Cipher Digital Inc.",
    "price": 7.28,
-   "pct": 5.6603823,
+   "pct": 5.66038,
    "mentions": null,
    "mentions_prev": null,
    "mom": null,
@@ -3390,7 +3371,7 @@
    "name": "Xerox",
    "why": [
     "up +30% today",
-    "mentions 26x vs yesterday"
+    "mentions 23x vs yesterday"
    ]
   },
   {
@@ -3398,15 +3379,15 @@
    "name": "USA Rare Earth",
    "why": [
     "up +7% today",
-    "mentions 21x vs yesterday",
+    "mentions 10x vs yesterday",
     "also a top market gainer"
    ]
   }
  ],
  "session": {
   "tracked": 10,
-  "up": 5,
-  "down": 5,
+  "up": 6,
+  "down": 4,
   "flagged": 8,
   "standouts": 2
  },
@@ -3493,10 +3474,21 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 58.44,
-   "last_price": 58.44,
-   "pct": 0.0,
+   "last_price": 58.439998626708984,
+   "pct": -2.3499161761657482e-06,
    "outcome": "flat",
    "note": "Chip stocks are booming, but are they predictable?",
+   "age_days": 1
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "GRAB",
+   "name": "Grab Holdings Limited",
+   "flag_price": 2.71,
+   "last_price": 2.71,
+   "pct": 0.0,
+   "outcome": "flat",
+   "note": "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full",
    "age_days": 1
   },
   {
@@ -3570,8 +3562,8 @@
    "sym": "EU",
    "name": "enCore Energy",
    "flag_price": 0.41999998688697815,
-   "last_price": 0.36550000309944153,
-   "pct": -12.976187021215917,
+   "last_price": 0.3700000047683716,
+   "pct": -11.90475801897145,
    "outcome": "faded",
    "note": "EnCore Energy (EU) Stock Sees Fair Value Cut As Analysts Weigh Funding And Timing",
    "age_days": 4
@@ -3746,8 +3738,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 58.0,
-   "last_price": 58.44,
-   "pct": 0.7586206896551685,
+   "last_price": 58.439998626708984,
+   "pct": 0.758618321912042,
    "outcome": "flat",
    "note": "Is Too Much Of Your Money In Intel Stock?",
    "age_days": 6
@@ -3757,8 +3749,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.68,
-   "last_price": 2.7100000381469727,
-   "pct": 1.119404408469123,
+   "last_price": 2.71,
+   "pct": 1.1194029850746194,
    "outcome": "flat",
    "note": "BC-Most Active Stocks",
    "age_days": 6
@@ -3867,8 +3859,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 55.7793,
-   "last_price": 58.44,
-   "pct": 4.77004910423759,
+   "last_price": 58.439998626708984,
+   "pct": 4.77004664222926,
    "outcome": "flat",
    "note": "A $93 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
    "age_days": 7
@@ -3878,8 +3870,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.7,
-   "last_price": 2.7100000381469727,
-   "pct": 0.3703717832212029,
+   "last_price": 2.71,
+   "pct": 0.37037037037036247,
    "outcome": "flat",
    "note": "BC-Most Active Stocks",
    "age_days": 7
@@ -3977,8 +3969,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 57.9851,
-   "last_price": 58.44,
-   "pct": 0.7845118832251646,
+   "last_price": 58.439998626708984,
+   "pct": 0.7845095148736169,
    "outcome": "flat",
    "note": "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?",
    "age_days": 8
@@ -4109,8 +4101,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 57.715,
-   "last_price": 58.44,
-   "pct": 1.2561725721216224,
+   "last_price": 58.439998626708984,
+   "pct": 1.2561701926864435,
    "outcome": "flat",
    "note": "Is Intel Stock Still Telling You The Same Thing?",
    "age_days": 11
@@ -4230,8 +4222,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 58.59,
-   "last_price": 58.44,
-   "pct": -0.25601638504865276,
+   "last_price": 58.439998626708984,
+   "pct": -0.2560187289486585,
    "outcome": "flat",
    "note": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
    "age_days": 12
@@ -4362,8 +4354,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 54.2,
-   "last_price": 58.44,
-   "pct": 7.822878228782278,
+   "last_price": 58.439998626708984,
+   "pct": 7.822875695035021,
    "outcome": "flat",
    "note": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
    "age_days": 13
@@ -4505,8 +4497,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 51.86,
-   "last_price": 58.44,
-   "pct": 12.688006170458923,
+   "last_price": 58.439998626708984,
+   "pct": 12.688003522385237,
    "outcome": "worked",
    "note": "US stock futures up as Oracle results boost AI sentiment",
    "age_days": 14
@@ -4978,8 +4970,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.78,
-   "last_price": 2.7100000381469727,
-   "pct": -2.517984239317524,
+   "last_price": 2.71,
+   "pct": -2.517985611510786,
    "outcome": "flat",
    "note": "BC-Most Active Stocks",
    "age_days": 21
@@ -5077,8 +5069,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.78,
-   "last_price": 2.7100000381469727,
-   "pct": -2.517984239317524,
+   "last_price": 2.71,
+   "pct": -2.517985611510786,
    "outcome": "flat",
    "note": "BC-Most Active Stocks",
    "age_days": 22
@@ -5209,8 +5201,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.79,
-   "last_price": 2.7100000381469727,
-   "pct": -2.8673821452697985,
+   "last_price": 2.71,
+   "pct": -2.8673835125448055,
    "outcome": "flat",
    "note": "Can Grab (GRAB) Turn Its Lending Expansion Into Lasting Profits?",
    "age_days": 25
@@ -5605,8 +5597,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.86,
-   "last_price": 2.7100000381469727,
-   "pct": -5.2447539109450085,
+   "last_price": 2.71,
+   "pct": -5.244755244755242,
    "outcome": "flat",
    "note": "The Zacks Analyst Blog Highlights Uber, Lyft and Grab",
    "age_days": 28
@@ -5693,8 +5685,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.86,
-   "last_price": 2.7100000381469727,
-   "pct": -5.2447539109450085,
+   "last_price": 2.71,
+   "pct": -5.244755244755242,
    "outcome": "flat",
    "note": "The Zacks Analyst Blog Highlights Uber, Lyft and Grab",
    "age_days": 29
@@ -5935,8 +5927,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.84,
-   "last_price": 2.7100000381469727,
-   "pct": -4.577463445529127,
+   "last_price": 2.71,
+   "pct": -4.577464788732391,
    "outcome": "flat",
    "note": "5 Must-Buy Penny Stocks for 2027",
    "age_days": 34
@@ -6243,8 +6235,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.8136,
-   "last_price": 2.7100000381469727,
-   "pct": -3.682114083488323,
+   "last_price": 2.71,
+   "pct": -3.6821154392948587,
    "outcome": "flat",
    "note": "BC-Most Active Stocks",
    "age_days": 39
@@ -6320,8 +6312,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.98,
-   "last_price": 2.7100000381469727,
-   "pct": -9.060401404464004,
+   "last_price": 2.71,
+   "pct": -9.060402684563758,
    "outcome": "flat",
    "note": "BC-Most Active Stocks",
    "age_days": 40
@@ -6408,8 +6400,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.17,
-   "last_price": 2.7100000381469727,
-   "pct": -14.511039806089187,
+   "last_price": 2.71,
+   "pct": -14.511041009463721,
    "outcome": "faded",
    "note": "BC-Most Active Stocks",
    "age_days": 41
@@ -6562,8 +6554,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.225,
-   "last_price": 2.7100000381469727,
-   "pct": -15.968991065210153,
+   "last_price": 2.71,
+   "pct": -15.968992248062019,
    "outcome": "faded",
    "note": "BC-Most Active Stocks",
    "age_days": 42
@@ -6672,8 +6664,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.21,
-   "last_price": 2.7100000381469727,
-   "pct": -15.576322799159728,
+   "last_price": 2.71,
+   "pct": -15.57632398753894,
    "outcome": "faded",
    "note": "Lower Oil Prices Could Lift Uber Stock And Other Travel Names",
    "age_days": 43
@@ -6848,8 +6840,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.2318,
-   "last_price": 2.7100000381469727,
-   "pct": -16.14579992119027,
+   "last_price": 2.71,
+   "pct": -16.14580110155331,
    "outcome": "faded",
    "note": "SoftBank Group (TSE:9984) Lands Malaysia AI Deal, But Is The Valuation Opportunity Real",
    "age_days": 47
@@ -6980,8 +6972,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.36,
-   "last_price": 2.7100000381469727,
-   "pct": -19.345236959911524,
+   "last_price": 2.71,
+   "pct": -19.345238095238095,
    "outcome": "faded",
    "note": "SoftBank Group (TSE:9984) Commits $1 Billion To Malaysia AI Infrastructure",
    "age_days": 48
@@ -7101,8 +7093,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.3323,
-   "last_price": 2.7100000381469727,
-   "pct": -18.674788039883186,
+   "last_price": 2.71,
+   "pct": -18.674789184647242,
    "outcome": "faded",
    "note": "BC-Most Active Stocks",
    "age_days": 49
@@ -7189,8 +7181,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.44,
-   "last_price": 2.7100000381469727,
-   "pct": -21.220929123634512,
+   "last_price": 2.71,
+   "pct": -21.22093023255814,
    "outcome": "faded",
    "note": "BC-Most Active Stocks",
    "age_days": 50
@@ -7288,8 +7280,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.41,
-   "last_price": 2.7100000381469727,
-   "pct": -20.527858118857107,
+   "last_price": 2.71,
+   "pct": -20.52785923753666,
    "outcome": "faded",
    "note": "Grab Stock Jumped 28% This Week. Its CFO Says AI Use Rose 60% Without Denting Margins",
    "age_days": 53
@@ -7420,8 +7412,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.44,
-   "last_price": 2.7100000381469727,
-   "pct": -21.220929123634512,
+   "last_price": 2.71,
+   "pct": -21.22093023255814,
    "outcome": "faded",
    "note": "BC-Most Active Stocks",
    "age_days": 54
@@ -7519,8 +7511,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.37,
-   "last_price": 2.7100000381469727,
-   "pct": -19.58456860098004,
+   "last_price": 2.71,
+   "pct": -19.58456973293769,
    "outcome": "faded",
    "note": "Uber Climbs 7% Despite Soft Profit Outlook as Delivery Strength Shines; Lyft Jumps 11%, Do",
    "age_days": 55
@@ -7640,8 +7632,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.1787,
-   "last_price": 2.7100000381469727,
-   "pct": -14.745020349609192,
+   "last_price": 2.71,
+   "pct": -14.74502154969013,
    "outcome": "faded",
    "note": "",
    "age_days": 56
@@ -7794,8 +7786,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.86,
-   "last_price": 2.7100000381469727,
-   "pct": -5.2447539109450085,
+   "last_price": 2.71,
+   "pct": -5.244755244755242,
    "outcome": "flat",
    "note": "",
    "age_days": 57
@@ -7904,8 +7896,8 @@
    "sym": "INTC",
    "name": "Intel",
    "flag_price": 64.24500274658203,
-   "last_price": 58.44,
-   "pct": -9.035726513204752,
+   "last_price": 58.439998626708984,
+   "pct": -9.03572865078893,
    "outcome": "flat",
    "note": "",
    "age_days": 60
@@ -7981,8 +7973,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.12,
-   "last_price": 58.44,
-   "pct": -36.56100738167608,
+   "last_price": 58.439998626708984,
+   "pct": -36.56100887243923,
    "outcome": "faded",
    "note": "",
    "age_days": 61
@@ -8113,8 +8105,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 95.53,
-   "last_price": 58.44,
-   "pct": -38.825499842981266,
+   "last_price": 58.439998626708984,
+   "pct": -38.82550128053074,
    "outcome": "faded",
    "note": "",
    "age_days": 62
@@ -8234,8 +8226,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 93.6,
-   "last_price": 58.44,
-   "pct": -37.56410256410256,
+   "last_price": 58.439998626708984,
+   "pct": -37.564104031293816,
    "outcome": "faded",
    "note": "",
    "age_days": 63
@@ -8366,8 +8358,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 91.355,
-   "last_price": 58.44,
-   "pct": -36.02977395873243,
+   "last_price": 58.439998626708984,
+   "pct": -36.02977546197911,
    "outcome": "faded",
    "note": "",
    "age_days": 64
@@ -8487,8 +8479,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 87.475,
-   "last_price": 58.44,
-   "pct": -33.192340668762505,
+   "last_price": 58.439998626708984,
+   "pct": -33.19234223868649,
    "outcome": "faded",
    "note": "",
    "age_days": 67
@@ -8608,8 +8600,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 87.705,
-   "last_price": 58.44,
-   "pct": -33.36753890884214,
+   "last_price": 58.439998626708984,
+   "pct": -33.367540474649125,
    "outcome": "faded",
    "note": "",
    "age_days": 68
@@ -8718,8 +8710,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.735,
-   "last_price": 58.44,
-   "pct": -36.98172211139268,
+   "last_price": 58.439998626708984,
+   "pct": -36.98172359226939,
    "outcome": "faded",
    "note": "",
    "age_days": 69
@@ -8861,8 +8853,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.88,
-   "last_price": 58.44,
-   "pct": -37.08010335917313,
+   "last_price": 58.439998626708984,
+   "pct": -37.080104837737956,
    "outcome": "faded",
    "note": "",
    "age_days": 70
@@ -8971,8 +8963,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 92.255,
-   "last_price": 58.44,
-   "pct": -36.65383990027641,
+   "last_price": 58.439998626708984,
+   "pct": -36.65384138885807,
    "outcome": "faded",
    "note": "",
    "age_days": 71
@@ -9048,8 +9040,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 91.82,
-   "last_price": 58.44,
-   "pct": -36.35373556959268,
+   "last_price": 58.439998626708984,
+   "pct": -36.35373706522655,
    "outcome": "faded",
    "note": "",
    "age_days": 74
@@ -9158,8 +9150,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 93.96,
-   "last_price": 58.44,
-   "pct": -37.80332056194125,
+   "last_price": 58.439998626708984,
+   "pct": -37.80332202351108,
    "outcome": "faded",
    "note": "",
    "age_days": 75
@@ -9257,8 +9249,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 99.345,
-   "last_price": 58.44,
-   "pct": -41.17469424731995,
+   "last_price": 58.439998626708984,
+   "pct": -41.17469562966532,
    "outcome": "faded",
    "note": "",
    "age_days": 76
@@ -9424,8 +9416,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 102.135,
-   "last_price": 58.44,
-   "pct": -42.78161257159642,
+   "last_price": 58.439998626708984,
+   "pct": -42.78161391618056,
    "outcome": "faded",
    "note": "",
    "age_days": 77
@@ -9547,8 +9539,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 101.35,
-   "last_price": 58.44,
-   "pct": -42.338431179082384,
+   "last_price": 58.439998626708984,
+   "pct": -42.33843253408092,
    "outcome": "faded",
    "note": "",
    "age_days": 78
@@ -9635,8 +9627,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 105.59,
-   "last_price": 58.44,
-   "pct": -44.65384979638224,
+   "last_price": 58.439998626708984,
+   "pct": -44.65385109697038,
    "outcome": "faded",
    "note": "",
    "age_days": 81
@@ -9756,8 +9748,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 105.76,
-   "last_price": 58.44,
-   "pct": -44.7428139183056,
+   "last_price": 58.439998626708984,
+   "pct": -44.74281521680316,
    "outcome": "faded",
    "note": "",
    "age_days": 82
@@ -9879,8 +9871,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 112.74,
-   "last_price": 58.44,
-   "pct": -48.163916977115484,
+   "last_price": 58.439998626708984,
+   "pct": -48.163918195219985,
    "outcome": "faded",
    "note": "",
    "age_days": 83
@@ -9901,8 +9893,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.08,
-   "last_price": 2.7100000381469727,
-   "pct": -12.012985774448943,
+   "last_price": 2.71,
+   "pct": -12.012987012987015,
    "outcome": "faded",
    "note": "",
    "age_days": 83
@@ -10011,8 +10003,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 114.04,
-   "last_price": 58.44,
-   "pct": -48.75482286916872,
+   "last_price": 58.439998626708984,
+   "pct": -48.754824073387425,
    "outcome": "faded",
    "note": "",
    "age_days": 84
@@ -10033,8 +10025,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.07,
-   "last_price": 2.7100000381469727,
-   "pct": -11.726383122248443,
+   "last_price": 2.71,
+   "pct": -11.726384364820843,
    "outcome": "faded",
    "note": "",
    "age_days": 84
@@ -10132,8 +10124,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 116.0764,
-   "last_price": 58.44,
-   "pct": -49.653848672081494,
+   "last_price": 58.439998626708984,
+   "pct": -49.653849855173846,
    "outcome": "faded",
    "note": "",
    "age_days": 85
@@ -10143,8 +10135,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.18,
-   "last_price": 2.7100000381469727,
-   "pct": -14.779873014246148,
+   "last_price": 2.71,
+   "pct": -14.779874213836482,
    "outcome": "faded",
    "note": "",
    "age_days": 85
@@ -10255,8 +10247,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 121.3503,
-   "last_price": 58.44,
-   "pct": -51.84189903115196,
+   "last_price": 58.439998626708984,
+   "pct": -51.841900162826974,
    "outcome": "faded",
    "note": "",
    "age_days": 88
@@ -10354,8 +10346,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 121.99,
-   "last_price": 58.44,
-   "pct": -52.094433969997546,
+   "last_price": 58.439998626708984,
+   "pct": -52.09443509573819,
    "outcome": "faded",
    "note": "Intel (INTC) Rides AI Optimism But Is It Already Fully Valued",
    "age_days": 89
@@ -10464,8 +10456,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 119.5164,
-   "last_price": 58.44,
-   "pct": -51.102944867817314,
+   "last_price": 58.439998626708984,
+   "pct": -51.10294601685712,
    "outcome": "faded",
    "note": "Intel Rises 3% as Chip Contender Caps Off Surprisingly Strong September; NVIDIA Ticks Up, ",
    "age_days": 90
@@ -10574,8 +10566,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 115.95,
-   "last_price": 58.44,
-   "pct": -49.59896507115136,
+   "last_price": 58.439998626708984,
+   "pct": -49.59896625553343,
    "outcome": "faded",
    "note": "",
    "age_days": 91
@@ -10673,8 +10665,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 115.2882,
-   "last_price": 58.44,
-   "pct": -49.309643137805956,
+   "last_price": 58.439998626708984,
+   "pct": -49.30964432898685,
    "outcome": "faded",
    "note": "Chip stocks fall as AI breach fuels safety concerns, but Nvidia bucks the trend: Chart of ",
    "age_days": 92
@@ -10684,8 +10676,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.095,
-   "last_price": 2.7100000381469727,
-   "pct": -12.439417184265833,
+   "last_price": 2.71,
+   "pct": -12.4394184168013,
    "outcome": "faded",
    "note": "NIO And 2 Other Penny Stocks To Watch",
    "age_days": 92
@@ -10796,8 +10788,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 123.12,
-   "last_price": 58.44,
-   "pct": -52.53411306042886,
+   "last_price": 58.439998626708984,
+   "pct": -52.53411417583741,
    "outcome": "faded",
    "note": "AMD Shares Are About to Become Even More Valuable And That Keeps Me Buying",
    "age_days": 95
@@ -10807,8 +10799,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.19,
-   "last_price": 2.7100000381469727,
-   "pct": -15.047020747743803,
+   "last_price": 2.71,
+   "pct": -15.047021943573668,
    "outcome": "faded",
    "note": "Grab is Spending $1.49 Billion to Get Bigger in Lending. Will the Atome Bet Pay Off?",
    "age_days": 95
@@ -10930,8 +10922,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 122.6331,
-   "last_price": 58.44,
-   "pct": -52.345655455174835,
+   "last_price": 58.439998626708984,
+   "pct": -52.34565657501198,
    "outcome": "faded",
    "note": "How Qualcomm is targeting agentic AI with its 2 new smartphone chips",
    "age_days": 96
@@ -11062,8 +11054,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 121.1099,
-   "last_price": 58.44,
-   "pct": -51.74630645389022,
+   "last_price": 58.439998626708984,
+   "pct": -51.74630758781158,
    "outcome": "faded",
    "note": "What Changed In AMD's Story?",
    "age_days": 97
@@ -11084,8 +11076,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.165,
-   "last_price": 2.7100000381469727,
-   "pct": -14.375986156493756,
+   "last_price": 2.71,
+   "pct": -14.375987361769354,
    "outcome": "faded",
    "note": "NIO Stock And 2 Penny Stocks To Watch",
    "age_days": 97
@@ -11227,8 +11219,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 123.91,
-   "last_price": 58.44,
-   "pct": -52.836736340892585,
+   "last_price": 58.439998626708984,
+   "pct": -52.83673744918974,
    "outcome": "faded",
    "note": "Intel stock up 25% in last 5 days on CPU demand as AI agents gain traction",
    "age_days": 98
@@ -11238,8 +11230,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.145,
-   "last_price": 2.7100000381469727,
-   "pct": -13.831477324420582,
+   "last_price": 2.71,
+   "pct": -13.831478537360892,
    "outcome": "faded",
    "note": "Grab Holdings Limited (GRAB) Is a Trending Stock: Facts to Know Before Betting on It",
    "age_days": 98
@@ -11359,8 +11351,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.91,
-   "last_price": 2.7100000381469727,
-   "pct": -6.87285092278445,
+   "last_price": 2.71,
+   "pct": -6.872852233676982,
    "outcome": "flat",
    "note": "Priced By the People: inDrive CFO on Scaling Affordable Mobility",
    "age_days": 99
@@ -11471,8 +11463,8 @@
    "sym": "INTC",
    "name": "Intel",
    "flag_price": 107.37999725341797,
-   "last_price": 58.44,
-   "pct": -45.57645604881051,
+   "last_price": 58.439998626708984,
+   "pct": -45.576457327718174,
    "outcome": "faded",
    "note": "Netflix, Nucor, On Holding, StubHub, Xenon, Coinbase, and More Stocks That Explain Today\u2019s",
    "age_days": 102
@@ -11482,8 +11474,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.77,
-   "last_price": 2.7100000381469727,
-   "pct": -2.1660636048024315,
+   "last_price": 2.71,
+   "pct": -2.1660649819494604,
    "outcome": "flat",
    "note": "Grab Cheers Investors With Share Repurchase Completion Plans",
    "age_days": 102
@@ -11625,8 +11617,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 110.12,
-   "last_price": 58.44,
-   "pct": -46.930621140573926,
+   "last_price": 58.439998626708984,
+   "pct": -46.930622387659845,
    "outcome": "faded",
    "note": "Cerebras Drops 19% in 3 Months: Buy, Sell or Hold the Stock?",
    "age_days": 103
@@ -11746,8 +11738,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 102.04,
-   "last_price": 58.44,
-   "pct": -42.72834182673462,
+   "last_price": 58.439998626708984,
+   "pct": -42.72834317257058,
    "outcome": "faded",
    "note": "SK Hynix stock jumps as memory maker responds to report of potential deal with Intel",
    "age_days": 104
@@ -11757,8 +11749,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.964,
-   "last_price": 2.7100000381469727,
-   "pct": -8.569499387753957,
+   "last_price": 2.71,
+   "pct": -8.569500674763834,
    "outcome": "flat",
    "note": "Grab Holdings Limited (GRAB) Sees a More Significant Dip Than Broader Market: Some Facts t",
    "age_days": 104
@@ -11878,8 +11870,8 @@
    "sym": "IQ",
    "name": "iQIYI",
    "flag_price": 1.0174000263214111,
-   "last_price": 0.4377000033855438,
-   "pct": -56.97857361296469,
+   "last_price": 0.43799999356269836,
+   "pct": -56.949087651750474,
    "outcome": "faded",
    "note": "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
    "age_days": 105
@@ -11889,8 +11881,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 98.3,
-   "last_price": 58.44,
-   "pct": -40.54933875890132,
+   "last_price": 58.439998626708984,
+   "pct": -40.549340155942026,
    "outcome": "faded",
    "note": "Stocks pop when the Trump administration invests, but the gains often fade fast",
    "age_days": 105
@@ -11900,8 +11892,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 2.9632,
-   "last_price": 2.7100000381469727,
-   "pct": -8.544815127329489,
+   "last_price": 2.71,
+   "pct": -8.544816414686828,
    "outcome": "flat",
    "note": "Grab Agrees to Acquire 60% of Buy-Now, Pay-Later Platform Atome For $1.49 Billion",
    "age_days": 105
@@ -12010,8 +12002,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 98.12,
-   "last_price": 58.44,
-   "pct": -40.440277211577666,
+   "last_price": 58.439998626708984,
+   "pct": -40.44027861118123,
    "outcome": "faded",
    "note": "Oracle, Corning, Alphabet, GE Vernova, CrowdStrike, SpaceX, and More Stocks That Explain T",
    "age_days": 106
@@ -12133,8 +12125,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 103.095,
-   "last_price": 58.44,
-   "pct": -43.31441873999709,
+   "last_price": 58.439998626708984,
+   "pct": -43.314420072060734,
    "outcome": "faded",
    "note": "Prediction: This AI Stock Could Be the Next One to Shock Wall Street",
    "age_days": 109
@@ -12254,8 +12246,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 101.94,
-   "last_price": 58.44,
-   "pct": -42.672160094173044,
+   "last_price": 58.439998626708984,
+   "pct": -42.67216144132922,
    "outcome": "faded",
    "note": "Piper Sandler Says AMD Is About to Enter Its Biggest Growth Phase Yet",
    "age_days": 110
@@ -12265,8 +12257,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.025,
-   "last_price": 2.7100000381469727,
-   "pct": -10.413221879438918,
+   "last_price": 2.71,
+   "pct": -10.413223140495868,
    "outcome": "faded",
    "note": "Uber Continues Its Free Fall: One Pro Analyst Says It Will Double in the Near Future",
    "age_days": 110
@@ -12287,8 +12279,8 @@
    "sym": "AVAV",
    "name": "AeroVironment",
    "flag_price": 155.8699951171875,
-   "last_price": 130.61500549316406,
-   "pct": -16.20259858546606,
+   "last_price": 130.6199951171875,
+   "pct": -16.199397440807214,
    "outcome": "faded",
    "note": "AVAV Q1 Earnings Call Centers on LOCUST Scale-Up & Second-Half Ramp-Up",
    "age_days": 110
@@ -12397,8 +12389,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 104.99,
-   "last_price": 58.44,
-   "pct": -44.33755595771026,
+   "last_price": 58.439998626708984,
+   "pct": -44.337557265731036,
    "outcome": "faded",
    "note": "AMD Rises 3% as CFO Lifts AI Chip Market Forecast Toward $3 Trillion; Intel Ticks Up",
    "age_days": 111
@@ -12408,8 +12400,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.07,
-   "last_price": 2.7100000381469727,
-   "pct": -11.726383122248443,
+   "last_price": 2.71,
+   "pct": -11.726384364820843,
    "outcome": "faded",
    "note": "Is Grab  (GRAB) a Buy as Wall Street Analysts Look Optimistic?",
    "age_days": 111
@@ -12564,8 +12556,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 104.0399,
-   "last_price": 58.44,
-   "pct": -43.82924243487355,
+   "last_price": 58.439998626708984,
+   "pct": -43.82924375483926,
    "outcome": "faded",
    "note": "Why Rigetti Computing Popped Today",
    "age_days": 112
@@ -12663,8 +12655,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 95.8,
-   "last_price": 58.44,
-   "pct": -38.99791231732777,
+   "last_price": 58.439998626708984,
+   "pct": -38.99791375082569,
    "outcome": "faded",
    "note": "Prediction: Intel Stock Is Up Big in 2026. But the Best May Still Be Ahead",
    "age_days": 113
@@ -12797,8 +12789,8 @@
    "sym": "INTC",
    "name": "Intel Corporation",
    "flag_price": 94.4401,
-   "last_price": 58.44,
-   "pct": -38.11950643847265,
+   "last_price": 58.439998626708984,
+   "pct": -38.11950789261237,
    "outcome": "faded",
    "note": "Lone Star JV Acquires 2M SF Of R&D Space In Silicon Valley",
    "age_days": 116
@@ -15472,8 +15464,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.74,
-   "last_price": 2.7100000381469727,
-   "pct": -27.540105931899134,
+   "last_price": 2.71,
+   "pct": -27.540106951871664,
    "outcome": "faded",
    "note": "Grab Holdings (GRAB) Raises 2026 Guidance, Is The Stock Still Below Fair Value?",
    "age_days": 145
@@ -15606,8 +15598,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.72,
-   "last_price": 2.7100000381469727,
-   "pct": -27.150536608952354,
+   "last_price": 2.71,
+   "pct": -27.150537634408607,
    "outcome": "faded",
    "note": "Grab Holdings Limited Q2 2026 Earnings Call Summary",
    "age_days": 146
@@ -15738,8 +15730,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.67,
-   "last_price": 2.7100000381469727,
-   "pct": -26.15803710771192,
+   "last_price": 2.71,
+   "pct": -26.158038147138964,
    "outcome": "faded",
    "note": "Grab Holdings Limited (GRAB) Exceeds Market Returns: Some Facts to Consider",
    "age_days": 147
@@ -15905,8 +15897,8 @@
    "sym": "GRAB",
    "name": "Grab Holdings Limited",
    "flag_price": 3.67,
-   "last_price": 2.7100000381469727,
-   "pct": -26.15803710771192,
+   "last_price": 2.71,
+   "pct": -26.158038147138964,
    "outcome": "faded",
    "note": "Grab Holdings Limited (GRAB) Exceeds Market Returns: Some Facts to Consider",
    "age_days": 148
@@ -16220,8 +16212,8 @@
    "sym": "OTLK",
    "name": "",
    "flag_price": 1.67,
-   "last_price": 0.36980000138282776,
-   "pct": -77.85628734234564,
+   "last_price": 0.3700000047683716,
+   "pct": -77.84431109171427,
    "outcome": "faded",
    "simulated": true,
    "note": "judged by hand to fit the rule \u2014 never sent, not re-derived",
@@ -16284,8 +16276,8 @@
    "sym": "CTM",
    "name": "",
    "flag_price": 0.68,
-   "last_price": 0.46230000257492065,
-   "pct": -32.01470550368815,
+   "last_price": 0.4620000123977661,
+   "pct": -32.05882170621087,
    "outcome": "faded",
    "simulated": true,
    "note": "judged by hand to fit the rule \u2014 never sent, not re-derived",
@@ -16294,7 +16286,7 @@
  ],
  "feeds": {
   "Shortsqueeze": 38,
-  "pennystocks": 72,
+  "pennystocks": 71,
   "wallstreetbets": 100,
   "all-stocks": 100,
   "stocks": 100,
